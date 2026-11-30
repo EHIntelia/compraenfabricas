@@ -18,3 +18,11 @@ Reglas:
 - No dupliques: antes de insertar, busca con `ilike` sobre `titulo`.
 - No borres tareas de otras personas; no toques las recurrentes (WhatsApp, atender clientes, editar videos, SEO).
 - Si el conector de Lovable no está disponible en la sesión, dilo al usuario al final en vez de omitirlo en silencio.
+
+## Clientes atendidos en el panel (obligatorio)
+
+Cada vez que se escriba o actualice un reporte en `atencion/AAAA-MM-DD.md`, hay que registrar también esos clientes en la tabla `atenciones` del panel. Si no, la tarjeta "Clientes atendidos" del panel sale vacía.
+
+- Una fila por cliente: `tipo = 'cliente'`, `canal` (`whatsapp` | `messenger` | `instagram` | `tiktok` | `otro`), `nota` corta (empieza con `canal: …`), `registrado_por = 'Claude (reporte en el repo)'` y `created_at` del día del reporte en hora de México (ej. `timestamptz '2026-11-30 12:00-06'`).
+- "WhatsApp contestados" se calcula solo con las filas de canal `whatsapp`: no insertes filas con `tipo = 'whatsapp'`.
+- Antes de insertar, cuenta lo que ya hay de ese día por canal y agrega solo la diferencia, para no duplicar si el reporte se actualiza.
