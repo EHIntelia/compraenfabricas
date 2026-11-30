@@ -17,7 +17,7 @@ CAJAS = [
     ("CF-018", "D8", "Cámara para auto (dashcam)", 100, 33776, 337.75928),
     ("CF-024", "QY77", "Micrófono 4 en 1", 100, 33776, 337.75928),
     ("CF-020", "F118", "Ventilador multifunción", 16, 9212, 575.726046),
-    ("CF-008", "Q8", "Cámara deportiva", 40, 24564, 614.107782),
+    ("CF-008", "Q8", "Cámara deportiva", 20, 12282.16, 614.107782),  # 30 nov 2026: Ricardo Ayala se llevó 20 de 40
     ("CF-001", "TK70", "Reloj inteligente", 50, 34544, 690.871255),
     ("CF-011", "S85 Pro", "Traductor con IA", 100, 101712, 1017.116015),
     ("CF-007", "Pocket 4K", "Cámara de bolsillo 4K", 40, 45290, 1132.261224),
@@ -27,7 +27,7 @@ def m(n):
     return "$" + f"{round(n):,}"
 
 # Cajas que se vendieron después de hacer los creativos: se quedan en el diseño, tachadas con sello VENDIDO
-VENDIDAS = {"CF-001"}  # TK70 Reloj inteligente (26 nov 2026)
+VENDIDAS = {"CF-001", "CF-022"}  # TK70 Reloj inteligente (26 nov 2026) · CH-M802 Mochila (30 nov 2026, Ricardo Ayala)
 
 def info(c):
     code, model, name, pz, total, pp = c
