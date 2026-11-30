@@ -30,6 +30,6 @@
 | Sistema | Estado |
 |---|---|
 | **Repo** | Hecho: esta ficha, la tabla de `README.md` y los creativos (`contenido/creativos-cajas-disponibles/generar.py`: CH-M802 como vendida y Q8 con 20 piezas). |
-| **Panel de eduardohernandez.com** (Lovable "Eduardo Hernández") | **Pendiente.** El 30 nov la base de datos respondió "no tienes acceso a las conexiones de este proyecto" (403). El SQL listo para correr está en [`sql/CF-2026-009_panel.sql`](./sql/CF-2026-009_panel.sql). |
+| **Panel de eduardohernandez.com** (Lovable "Eduardo Hernández") | **Hecho el 30 nov.** Tabla `cajas`: CF-022 (50 pzs, $7,868.00) y CF-008 (20 pzs, $12,282.16), estado `vendida`. El trigger creó las ventas `caja-CF-022` y `caja-CF-008` (pagadas), con cliente "Ricardo Ayala (cliente frío)". SQL en [`sql/CF-2026-009_panel.sql`](./sql/CF-2026-009_panel.sql). Las tareas de Martín Castillo quedaron como canceladas. |
 | **compraenfabricas.com** (Lovable "China Direct Connect", `src/lib/cajas.ts`) | **Pendiente:** marcar CF-022 como `vendida: true` y cambiar CF-008 a 20 piezas / $12,282.16. |
 | **Facebook Marketplace** | **Pendiente:** quitar la caja y el paquete de 10 de la mochila CH-M802, y actualizar la Q8 a 20 piezas. |
