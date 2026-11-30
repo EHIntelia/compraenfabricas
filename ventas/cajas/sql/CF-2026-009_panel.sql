@@ -1,6 +1,6 @@
 -- Venta CF-2026-009 · Ricardo Ayala (cliente FRÍO) · Mochilas CH-M802 caja completa + 20 cámaras Q8
--- PENDIENTE DE CORRER en Lovable Cloud del proyecto "Eduardo Hernández" (panel de eduardohernandez.com).
--- El 30-nov-2026 la base respondió 403 "no tienes acceso a las conexiones de este proyecto".
+-- Ejecutado el 30-nov-2026 en Lovable Cloud del proyecto "Eduardo Hernández" (panel de eduardohernandez.com).
+-- (Antes, ese mismo día, la base respondió 403 por un problema de acceso que ya se resolvió.)
 -- Antes de correrlo: revisar las columnas de `cajas` y `ventas` (pueden haber cambiado) y si ya existe
 -- una fila para CF-022 (Martín Castillo, CF-2026-008, que NO depositó: su orden queda cancelada).
 -- Recordatorio: el trigger sync_caja_venta crea/reescribe la venta ligada (external_id = caja-<codigo>),
