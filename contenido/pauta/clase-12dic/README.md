@@ -1,5 +1,7 @@
 # Piezas gráficas · Campaña DIC (clase del sábado 12 dic 2026, 11 am CDMX)
 
+Conjunto caliente: video #1 + estáticos 3A y 3B + carrusel (decidido el 1 dic; el 3C pasó a ser el carrusel).
+
 Fichas y textos: [`pauta/estrategia-meta-whatsapp-clase-12dic-9ene.md`](../../../pauta/estrategia-meta-whatsapp-clase-12dic-9ene.md), sección 8.
 Vista rápida de todas: `hoja-de-contacto-dic.jpg`.
 
@@ -7,7 +9,7 @@ Vista rápida de todas: `hoja-de-contacto-dic.jpg`.
 |---|---|---|
 | `meta-caliente-3A-feed` / `-story` | Meta, conjunto caliente, estático 3A (confianza: 26 años, 2 bancarrotas) | 1080×1350 / 1080×1920 |
 | `meta-caliente-3B-feed` / `-story` | Meta, caliente, 3B (fecha: "la próxima es hasta enero") | 1080×1350 / 1080×1920 |
-| `meta-caliente-3C-feed` / `-story` | Meta, caliente, 3C (qué incluye tu lugar, $990) | 1080×1350 / 1080×1920 |
+| `meta-caliente-carrusel-1` … `-6` | Meta, caliente, carrusel `DIC-CA-C` "Todo lo que incluye tu lugar" (portada, clase en vivo, grabación, plantillas, 5 proveedores, cierre) | 1080×1080 c/u |
 | `video-tarjeta-final-1` | Últimos 3–4 s del reel #1 | 1080×1920 |
 | `video-letrero` | Letrero fijo arriba en los reels (fondo transparente) | 1080×200 |
 | `wa-plantilla-A` … `D` | Imagen de encabezado de cada plantilla de WhatsApp | 1080×1080 |

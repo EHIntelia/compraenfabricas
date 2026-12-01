@@ -10,7 +10,7 @@ Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **V
 > | Corre | Del lanzamiento (2–4 dic) al 12 dic a las 10:30 am | Del 14 dic al 9 ene a las 10:30 am |
 > | Nombre en Meta | `DIC12 · Clase · Ventas` | `ENE09 · Clase · Ventas` |
 > | Conjuntos | 1: **Caliente** | 2: **Frío** y **Caliente** |
-> | Anuncios | 4 (1 video + 3 estáticos) | 12 (Frío: 2 videos + 6 estáticos · Caliente: 1 video + 3 estáticos) |
+> | Anuncios | 4 (1 video + 2 estáticos + 1 carrusel) | 8 (Frío: 2 videos + 1 estático + 1 carrusel · Caliente: 1 video + 2 estáticos + 1 carrusel) |
 > | WhatsApp | Etiquetas `wa12d_*` | Etiquetas `wa9e_*` |
 > | Presupuesto Meta | ~$1,700 | ~$6,200 |
 >
@@ -24,7 +24,7 @@ Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **V
 ## 1. Resumen ejecutivo
 
 1. **No hace falta $500 al día, y menos al principio.** DIC arranca con **$200/día** y ENE con **$250/día**. $500 es un tope que solo se toca del 4 al 8 ene, y solo si el costo por venta sale ≤ $350. Gasto total en Meta: **~$7,900** (antes ~$9,300).
-2. **Mejor 2 conjuntos que 3.** Los fríos "quiero empezar" y "ya vendo" se juntan en **un solo conjunto frío con 8 anuncios** (los dos ángulos adentro). Con $100 cada uno, ninguno junta señal; juntos, con $180, juntan el doble. La comparación entre ángulos se sigue leyendo **por anuncio**, con UTM. Así no perdemos nada.
+2. **Mejor 2 conjuntos que 3.** Los fríos "quiero empezar" y "ya vendo" se juntan en **un solo conjunto frío** (los dos ángulos adentro: 2 videos, 1 estático y 1 carrusel). Con $100 cada uno, ninguno junta señal; juntos, con $180, juntan el doble. La comparación entre ángulos se sigue leyendo **por anuncio**, con UTM. Así no perdemos nada.
 3. **Dos campañas separadas en Meta** (DIC12 y ENE09) para no mezclar números ni fechas.
 4. **El Pixel no registra compras.** Revisé el código del sitio: manda `InitiateCheckout` cuando alguien da clic al pago de Stripe, pero **no existe ningún evento `Purchase`**, ni en `/gracias-compra` ni en ningún lado. Sin esto Meta no puede optimizar por venta ni decirnos qué anuncio vendió. El arreglo está en la sección 4.
 5. **Evento de optimización:** si el `Purchase` queda funcionando antes del lanzamiento, optimizamos por **compra**. Si no, por **inicio de pago** (`InitiateCheckout`), que ya funciona.
@@ -128,7 +128,7 @@ Dato útil de la documentación de Stripe: los Payment Links **aceptan `utm_sour
 | Prueba social real | Solo la que existe: comentarios reales de los posts, años de experiencia. **No hay testimonios grabados → no se inventan.** | Regla del brief |
 | Comparativa de precio | Funciona para quien ya revende (frío, ángulo B). Solo con precios del brief: bocina $31/pieza, consola G28 $748 puesta en México. | Opinión |
 | Estático vs. Reels | Los estáticos rinden menos en Reels/Stories. Mitigación: versión 9:16 de cada estático y, si se puede, **exportarla como MP4 animado de 5–7 s** (ya tenemos el script de MP4 para los diseños). | Práctica |
-| Carrusel | No para esta prueba (pocos anuncios por conjunto). | Opinión |
+| Carrusel | **Sí, 1 por conjunto** (decidido el 1 dic). Cuenta distinto a un estático y le da a Andromeda otro formato para elegir. En el caliente reemplaza al estático 3C; en el frío junta en tarjetas los dolores que antes eran 5 estáticos. | Opinión |
 
 Referencia de video: **hook rate** = reproducciones de 3 s ÷ impresiones. Promedio en anuncios de venta en Meta ~25 %, bueno 30 %+, élite 40 %+. **Hold rate** (ThruPlay ÷ 3 s): 40–50 % es normal. Son benchmarks de proveedores; vale más nuestra propia línea base. Fuentes: [Topgrowth](https://topgrowthmarketing.com/?p=48825), [Motion](https://motionapp.com/blog/key-creative-performance-metrics), [Billo](https://billo.app/blog/hook-rate-to-hold-rate).
 
@@ -315,7 +315,7 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | Conjunto | `DIC12-Caliente` · Evento: **`Purchase`** si el nivel 1 del Pixel (4.2) funciona antes del lanzamiento; si no, **`InitiateCheckout`** |
 | Audiencia | **Incluye:** interacción con la página de FB 365 d, interacción con IG 365 d, vio 50 %+ de cualquier video 365 d, visitas al sitio 180 d, quien escribió a la página por Messenger/IG/WhatsApp 365 d, **lista de clientes con los 5,988 teléfonos de WhatsApp de ManyChat**. **Excluye:** compradores de la clase (lista de Stripe + `Purchase` 180 d cuando exista), equipo. Sin Advantage+ audiencia (que se quede en caliente). Edad 21–65. Solo México. |
 | Ubicaciones | Advantage+ **sin Audience Network**; 4:5 en feeds, 9:16 en Stories/Reels |
-| Anuncios | 4: `DIC-CA-V1` (video #1), `DIC-CA-E3A`, `DIC-CA-E3B`, `DIC-CA-E3C` (detalle en 6.3) |
+| Anuncios | 4: `DIC-CA-V1` (video #1), `DIC-CA-E3A`, `DIC-CA-E3B` y el carrusel `DIC-CA-C` (detalle en 6.3) |
 | UTM | `utm_campaign=clase12d` · `utm_content=DIC-CA-V1` (etc.) |
 
 ### 6.2 Presupuesto y calendario Meta
@@ -345,7 +345,9 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | Titular | Que comprar en China no sea apuesta |
 | Botón | Registrarte |
 
-| | **DIC-CA-E3A** | **DIC-CA-E3B** | **DIC-CA-E3C** |
+> **Cambio del 1 dic:** el 3C ya no se pauta como estático. Su contenido (qué incluye tu lugar) pasa al carrusel `DIC-CA-C`, abajo. Se deja su copy porque el carrusel lo usa.
+
+| | **DIC-CA-E3A** | **DIC-CA-E3B** | **DIC-CA-E3C** (ahora carrusel) |
 |---|---|---|---|
 | Dolor | "¿Esto es verdad? ¿Quién es este señor?" (confianza en Eduardo; fue la única duda escrita en WA-01) | "Lo dejo para después" (fecha) | "¿Qué me llevo por $990?" (valor) |
 | Texto en imagen | **26 años importando. 2 bancarrotas. Sigue aquí.** | **Este sábado 12 dic. La próxima es hasta enero.** (12 dic) / **Sábado 9 de enero. Aparta tu lugar.** (9 ene) | **Clase + grabación + plantillas + 5 proveedores** |
@@ -356,6 +358,21 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | Botón | Registrarte | Registrarte | Registrarte |
 
 **Versión para ENE (se usa en 7.4):** mismos textos cambiando "este sábado 12 de diciembre" por "sábado 9 de enero", y en E3B "la próxima es hasta enero" por "empieza el año con un plan".
+
+#### Carrusel `DIC-CA-C` · "Todo lo que incluye tu lugar" (1080×1080, 6 tarjetas)
+
+| # | Imagen de la tarjeta | Titular de la tarjeta (Meta) | Descripción |
+|---|---|---|---|
+| 1 | Portada: "Todo lo que te llevas por $990", foto de Eduardo, "Desliza →" | Clase en vivo · $990 | Este sábado 12 dic |
+| 2 | "Clase en vivo con Eduardo": 26 años importando, le preguntas en vivo | Clase en vivo con Eduardo | 26 años importando |
+| 3 | "La grabación": para repasarla las veces que quieras | Queda grabada | Repásala cuando quieras |
+| 4 | "Plantillas": para tus primeras compras | Plantillas incluidas | Para tus primeras compras |
+| 5 | "5 proveedores de regalo": 2 de electrónica · 3 de surtido general de Yiwu | 5 proveedores de regalo | 2 electrónica · 3 Yiwu |
+| 6 | Cierre: calendario "Este sábado 12 dic · 11 am CDMX" + "Aparta tu lugar" | Aparta tu lugar | Sábado 12 dic · 11 am |
+
+- **Texto principal:** el copy largo del 3C (arriba).
+- **Botón:** Registrarte. Todas las tarjetas llevan al mismo link, con `utm_content=DIC-CA-C`.
+- **Versión ENE:** mismas tarjetas con "sábado 9 de enero" (`ENE-CA-C`).
 
 ### 6.4 WhatsApp DIC: calendario
 
@@ -434,8 +451,8 @@ USD 0.046 por plantilla (~$0.85 MXN).
 | Evento | **Se decide el 13 dic y no se cambia:** `Purchase` si el Pixel registró ≥ 10 compras en los últimos 28 días (las de DIC cuentan); si no, `InitiateCheckout` en el frío y `Purchase` en el caliente |
 | **Conjunto `ENE-Frío`** | **Advantage+ audiencia** con sugerencias de los dos ángulos: emprendimiento, negocio propio, importación, Alibaba, AliExpress, venta por catálogo, pequeña empresa, Mercado Libre, Marketplace, mayoreo. Edad mínima **25** (control). Solo México. **Excluye:** toda la audiencia caliente + compradores |
 | **Conjunto `ENE-Caliente`** | La misma audiencia que DIC + **quien vio 50 %+ de los videos de ENE-Frío** (se va llenando sola desde el 14 dic). **Excluye:** compradores de cualquier clase, incluida la del 12 dic |
-| Anuncios Frío (8) | Ángulo A "quiero empezar": `ENE-FR-A-V` (video #2) + `ENE-FR-A-E1A`, `E1B`, `E1C`. Ángulo B "ya vendo": `ENE-FR-B-V` (video #4) + `ENE-FR-B-E2A`, `E2B`, `E2C` |
-| Anuncios Caliente (4) | `ENE-CA-V` (el video que gane en DIC: #1, o #3 si el #1 ya se cansó) + `ENE-CA-E3A`, `E3B`, `E3C` con fecha de enero |
+| Anuncios Frío (4) | `ENE-FR-A-V` (video #2, ángulo "quiero empezar"), `ENE-FR-B-V` (video #4, ángulo "ya vendo"), el estático `ENE-FR-B-E2A` (el intermediario se queda con tu ganancia) y el carrusel `ENE-FR-C` ("¿Qué te frena para comprar en China?") |
+| Anuncios Caliente (4) | `ENE-CA-V` (el video que gane en DIC: #1, o #3 si el #1 ya se cansó) + `ENE-CA-E3A`, `ENE-CA-E3B` con fecha de enero + el carrusel `ENE-CA-C` |
 | UTM | `utm_campaign=clase9e` · `utm_content` = nombre del anuncio |
 
 **Por qué el frío tiene 2 videos:** así se resuelve el riesgo de "1 solo video por conjunto". En Reels y Stories los videos rinden más que los estáticos, y con dos ángulos distintos Meta tiene de dónde escoger.
@@ -466,7 +483,9 @@ USD 0.046 por plantilla (~$0.85 MXN).
 - **Compradores del 12 dic:** se excluyen de todo ENE.
 - **El video no cambia entre fechas:** solo la tarjeta final y el letrero.
 
-### 7.4 Los 12 anuncios de ENE
+### 7.4 Los 8 anuncios de ENE
+
+> **Cambio del 1 dic:** el frío queda con 4 anuncios: los 2 videos, el estático **E2A** y el carrusel **ENE-FR-C**. Los estáticos E1A, E1B, E1C, E2B y E2C ya no se pautan solos: sus dolores se vuelven tarjetas del carrusel (ver al final de 7.4). Sus copys se quedan abajo porque el carrusel los usa.
 
 #### Conjunto Frío · ángulo A "quiero emprender y no sé por dónde empezar" (4 de sus 8 anuncios)
 
@@ -522,7 +541,22 @@ USD 0.046 por plantilla (~$0.85 MXN).
 
 #### Conjunto Caliente (ENE)
 
-Los mismos 4 anuncios de 6.3 (video + E3A, E3B, E3C), con la **versión de enero**: "sábado 9 de enero" en vez de "este sábado 12 de diciembre" y, en E3B, "empieza el año con un plan" en vez de "la próxima es hasta enero". Nombres: `ENE-CA-V`, `ENE-CA-E3A`, `ENE-CA-E3B`, `ENE-CA-E3C`.
+Los mismos 4 anuncios de 6.3 (video + E3A, E3B y el carrusel), con la **versión de enero**: "sábado 9 de enero" en vez de "este sábado 12 de diciembre" y, en E3B, "empieza el año con un plan" en vez de "la próxima es hasta enero". Nombres: `ENE-CA-V`, `ENE-CA-E3A`, `ENE-CA-E3B`, `ENE-CA-C`.
+
+#### Carrusel `ENE-FR-C` · "¿Qué te frena para comprar en China?" (1080×1080, 6 tarjetas)
+
+| # | Dolor (viene de) | Imagen de la tarjeta | Titular de la tarjeta (Meta) |
+|---|---|---|---|
+| 1 | Portada | "¿Qué te frena para comprar directo en China?" + "Desliza →" | Comprar directo en China |
+| 2 | Capital (E1A) | "¿Contenedor completo? No hace falta." Bocina a **$31 por pieza puesta en México** | Empieza sin contenedor |
+| 3 | Aduana (E2B) | "¿Aduana e impuestos? Se aprende, no se adivina." | Trae tu mercancía sin sorpresas |
+| 4 | Mismo surtido (E2C) | "Si compras donde todos, vendes lo que todos." Lentes con IA, relojes, consolas, drones | Vende lo que nadie tiene |
+| 5 | Tiempo y dudas (E1B + E1C) | "Un sábado, en vivo, y queda grabada. Le preguntas directo a Eduardo." | Un sábado y queda grabada |
+| 6 | Cierre | "Clase en vivo con Eduardo · sábado 9 de enero · 11 am · $990" + "Aparta tu lugar" | Aparta tu lugar |
+
+- **Texto principal:** "Lo que más frena a la gente para comprar directo en China no es el dinero: es no saber cómo. En la clase en vivo Eduardo, con 26 años importando, te enseña a encontrar fábrica, pagar seguro y traer tu mercancía a México. Incluye grabación, plantillas y 5 proveedores de regalo. 📅 Sábado 9 de enero · 11 am (CDMX) · $990 MXN. Toca el botón."
+- **Botón:** Registrarte · `utm_content=ENE-FR-C`.
+- Cada tarjeta sale de un dolor distinto, así que en la vista por tarjeta se ve qué dolor jala más clics.
 
 ### 7.5 WhatsApp ENE: calendario
 
@@ -619,15 +653,19 @@ En 1920 se deja libre el 14 % de arriba y el 20 % de abajo (interfaz de Stories/
 
 | Grupo | Piezas | × tamaños | × fechas | **Total** |
 |---|---:|---:|---:|---:|
-| Caliente 3A, 3B, 3C (DIC + ENE) | 3 | 2 | 2 | **12** |
-| Frío 1A–1C, 2A–2C (solo ENE) | 6 | 2 | 1 (ene) | **12** |
+| Caliente 3A, 3B (DIC + ENE) | 2 | 2 | 2 | **8** |
+| Frío 2A (solo ENE) | 1 | 2 | 1 (ene) | **2** |
+| Carrusel caliente "Todo lo que incluye" (DIC + ENE), 1080×1080 | 6 tarjetas | 1 | 2 | **12** |
+| Carrusel frío "¿Qué te frena?" (solo ENE), 1080×1080 | 6 tarjetas | 1 | 1 | **6** |
 | Tarjetas finales de video (F-V-3 dic+ene, F-V-1 y F-V-2 ene) + letrero (dic+ene) | — | 1 | — | **6** |
 | WhatsApp plantillas (A, B, C, D) | 4 | 1 | 2 | **8** |
 | WhatsApp mañana / hoy | 2 | 1 | 2 | **4** |
 | Estado / historia | 1 | 1 | 2 | **2** |
-| **Total** | | | | **44 piezas** |
+| **Total** | | | | **48 piezas** |
 
-Opcional: MP4 animados de 5–7 s de los 9 estáticos en 9:16 (+12 si se hacen las dos fechas del caliente y la de enero del frío).
+Opcional: MP4 animados de 5–7 s de los estáticos 3A, 3B y 2A en 9:16.
+
+> **Cambio del 1 dic:** 3C, 1A–1C, 2B y 2C ya no se producen como estáticos; sus textos se usan en los carruseles. Las fichas de 8.1 se dejan como referencia.
 
 ---
 

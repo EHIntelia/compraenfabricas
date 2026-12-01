@@ -258,13 +258,80 @@ def estado(f):
 </div>""")
 
 
+
+# ---------- Meta: carrusel del caliente "Todo lo que incluye tu lugar" (1080×1080) ----------
+
+def _car(f, n, cuerpo):
+    return doc(1080, 1080, f"""
+<img class="logo" src="{LOGO}" style="position:absolute;left:72px;top:64px;height:54px">
+<div style="position:absolute;right:72px;top:72px;font-size:26px;font-weight:700;color:#C2410C">{n}/6</div>
+{cuerpo}
+<div style="position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center">
+  <div class="legal" style="font-size:22px">Clase en vivo con Eduardo · {f['corta']} · {f['hora']}</div>
+  {'<div style="font-size:28px;font-weight:700;color:#EA580C">Desliza →</div>' if n < 6 else ''}
+</div>""")
+
+
+def _icono(svg):
+    return f'<div style="width:220px;height:220px;border-radius:50%;background:linear-gradient(135deg,#F97316,#EA580C);display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(234,88,12,.30)">{svg}</div>'
+
+
+def car1(f):
+    return _car(f, 1, f"""
+<div class="badge badge-g" style="position:absolute;left:72px;top:190px;padding:14px 26px;font-size:24px"><span class="dot"></span>CLASE EN VIVO</div>
+<div style="position:absolute;left:72px;top:280px;width:560px">
+  <div class="h" style="font-size:96px">Todo lo que te llevas por <span class="g">$990</span></div>
+  <div style="font-size:34px;color:#6B6B6B;margin-top:26px">{f['relativo']} {f['corta'].split(' ',1)[1].lower()} · {f['hora']}</div>
+</div>
+<div class="foto" style="position:absolute;right:72px;top:190px;width:340px;height:700px;background-image:url('{FOTO_EXT}');background-size:300%;background-position:50% 12%"></div>""")
+
+
+def car_item(n, titulo, sub, svg):
+    def fn(f):
+        return _car(f, n, f"""
+<div style="position:absolute;left:72px;top:230px">{_icono(svg)}</div>
+<div style="position:absolute;left:72px;right:72px;top:520px">
+  <div class="h" style="font-size:92px">{titulo}</div>
+  <div style="font-size:40px;color:#6B6B6B;margin-top:22px;line-height:1.3">{sub}</div>
+</div>""")
+    return fn
+
+
+SVG_PERSONA = '<svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg>'
+SVG_PLAY = '<svg width="110" height="110" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>'
+SVG_DOC = '<svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>'
+SVG_CAJA = '<svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>'
+
+car2 = car_item(2, 'Clase en vivo <span class="g">con Eduardo</span>', '26 años importando de China. Le haces tus preguntas ahí mismo.', SVG_PERSONA)
+car3 = car_item(3, 'Queda <span class="g">grabada</span>', 'Para repasarla las veces que quieras.', SVG_PLAY)
+car4 = car_item(4, '<span class="g">Plantillas</span> incluidas', 'Para tus primeras compras directo de fábrica.', SVG_DOC)
+car5 = car_item(5, '5 proveedores <span class="g">de regalo</span>', '2 de electrónica · 3 de surtido general de Yiwu.', SVG_CAJA)
+
+
+def car6(f):
+    return _car(f, 6, f"""
+<div style="position:absolute;left:72px;top:200px;width:380px;border-radius:32px;overflow:hidden;background:#fff;border:2px solid #F3DDCF;box-shadow:0 24px 60px rgba(26,26,26,.12)">
+  <div style="background:linear-gradient(90deg,#F97316,#EA580C);color:#fff;text-align:center;padding:22px 0;font-size:30px;font-weight:700;letter-spacing:.1em">{f['relativo'].upper()}</div>
+  <div style="text-align:center;padding:18px 0 30px"><div class="h g" style="font-size:200px;line-height:.9">{f['dia']}</div><div class="h" style="font-size:64px">{f['mes']}</div><div style="font-size:30px;font-weight:700;color:#C2410C;margin-top:10px">{f['hora']}</div></div>
+</div>
+<div style="position:absolute;left:500px;right:72px;top:230px">
+  <div class="h" style="font-size:78px">Aparta tu <span class="g">lugar.</span></div>
+  <div style="font-size:34px;color:#6B6B6B;margin-top:20px;line-height:1.3">Clase en vivo + grabación + plantillas + 5 proveedores de regalo.</div>
+  <div class="cta" style="font-size:36px;padding:26px 44px;margin-top:36px">$990 · Registrarte</div>
+</div>
+<div class="legal" style="position:absolute;left:72px;right:72px;bottom:120px;font-size:20px">{LEGAL}</div>""")
+
 PIEZAS = [
     ("meta-caliente-3A-feed", lambda f: e3a(f, 1080, 1350)),
     ("meta-caliente-3A-story", lambda f: e3a(f, 1080, 1920)),
     ("meta-caliente-3B-feed", lambda f: e3b(f, 1080, 1350)),
     ("meta-caliente-3B-story", lambda f: e3b(f, 1080, 1920)),
-    ("meta-caliente-3C-feed", lambda f: e3c(f, 1080, 1350)),
-    ("meta-caliente-3C-story", lambda f: e3c(f, 1080, 1920)),
+    ("meta-caliente-carrusel-1", car1),
+    ("meta-caliente-carrusel-2", car2),
+    ("meta-caliente-carrusel-3", car3),
+    ("meta-caliente-carrusel-4", car4),
+    ("meta-caliente-carrusel-5", car5),
+    ("meta-caliente-carrusel-6", car6),
     ("video-tarjeta-final-1", tarjeta_final),
     ("video-letrero", letrero),
     ("wa-plantilla-A", wa_a),
