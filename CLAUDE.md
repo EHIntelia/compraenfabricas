@@ -26,3 +26,7 @@ Cada vez que se escriba o actualice un reporte en `atencion/AAAA-MM-DD.md`, hay 
 - Una fila por cliente: `tipo = 'cliente'`, `canal` (`whatsapp` | `messenger` | `instagram` | `tiktok` | `otro`), `nota` corta (empieza con `canal: …`), `registrado_por = 'Claude (reporte en el repo)'` y `created_at` del día del reporte en hora de México (ej. `timestamptz '2026-11-30 12:00-06'`).
 - "WhatsApp contestados" se calcula solo con las filas de canal `whatsapp`: no insertes filas con `tipo = 'whatsapp'`.
 - Antes de insertar, cuenta lo que ya hay de ese día por canal y agrega solo la diferencia, para no duplicar si el reporte se actualiza.
+
+## Revisar el repo y actualizar el panel
+
+Cuando pidan "revisa el repo", "qué pendientes se completaron" o "actualiza el panel", usa la skill `actualizar-panel` (`.claude/skills/actualizar-panel/`). Su script resume lo nuevo en pocas líneas para no gastar contexto, y la marca de la última revisión queda en el panel (`integraciones_log`, fuente `repo_sync`).
