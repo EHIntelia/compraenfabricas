@@ -25,4 +25,4 @@ python3 generar.py dic      # o: ene
 node render.js src/dic png/dic
 ```
 
-Las fechas viven en `FECHAS` dentro de `generar.py`. La versión de enero cambia "Este sábado 12 dic" por "Sábado 9 ene" y en 3B "La próxima es hasta enero." por "Empieza el año con un plan.". Fuente: Arial (en Linux se renderiza con Liberation Sans, misma métrica). Marca: solo naranjas (`#F97316 → #EA580C`), texto `#1A1A1A`, fondo crema `#FFF8F5`.
+Las fechas viven en `FECHAS` dentro de `generar.py`. La versión de enero cambia "Este sábado 12 dic" por "Sábado 16 ene" y en 3B "La próxima es hasta enero." por "Empieza el año con un plan.". Fuente: Arial (en Linux se renderiza con Liberation Sans, misma métrica). Marca: solo naranjas (`#F97316 → #EA580C`), texto `#1A1A1A`, fondo crema `#FFF8F5`.

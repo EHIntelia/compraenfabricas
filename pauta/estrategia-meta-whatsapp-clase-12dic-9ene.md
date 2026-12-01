@@ -1,4 +1,4 @@
-# Pauta Meta + WhatsApp · Clase en vivo $990 · 12 dic 2026 y 9 ene 2027
+# Pauta Meta + WhatsApp · Clase en vivo $990 · 12 dic 2026 y 16 ene 2027
 
 Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **Versión 2 (26 nov 2026).** Cambios: dos campañas separadas, el frío de enero pasa a un solo conjunto, nuevo presupuesto y diagnóstico del Pixel.
 
@@ -6,13 +6,13 @@ Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **V
 >
 > | | 🟧 **CAMPAÑA DIC** | 🟦 **CAMPAÑA ENE** |
 > |---|---|---|
-> | Clase | Sábado **12 de diciembre**, 11:00 am CDMX | Sábado **9 de enero**, 11:00 am CDMX |
-> | Corre | Del lanzamiento (2–4 dic) al 12 dic a las 10:30 am | Del 14 dic al 9 ene a las 10:30 am |
-> | Nombre en Meta | `DIC12 · Clase · Ventas` | `ENE09 · Clase · Ventas` |
+> | Clase | Sábado **12 de diciembre**, 11:00 am CDMX | Sábado **16 de enero**, 11:00 am CDMX |
+> | Corre | Del lanzamiento (2–4 dic) al 12 dic a las 10:30 am | Del 14 dic al 16 ene a las 10:30 am |
+> | Nombre en Meta | `DIC12 · Clase · Ventas` | `ENE16 · Clase · Ventas` |
 > | Conjuntos | 1: **Caliente** | 2: **Frío** y **Caliente** |
 > | Anuncios | 4 (1 video + 2 estáticos + 1 carrusel) | 8 (Frío: 2 videos + 1 estático + 1 carrusel · Caliente: 1 video + 2 estáticos + 1 carrusel) |
-> | WhatsApp | Etiquetas `wa12d_*` | Etiquetas `wa9e_*` |
-> | Presupuesto Meta | ~$1,700 | ~$6,200 |
+> | WhatsApp | Etiquetas `wa12d_*` | Etiquetas `wa16e_*` |
+> | Presupuesto Meta (sin IVA) | ~$2,100 | $7,800 a $8,650 |
 >
 > Las secciones 1 a 5 aplican a las dos campañas. La **6 es solo DIC**, la **7 es solo ENE**.
 
@@ -23,9 +23,9 @@ Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **V
 
 ## 1. Resumen ejecutivo
 
-1. **No hace falta $500 al día, y menos al principio.** DIC arranca con **$200/día** y ENE con **$250/día**. $500 es un tope que solo se toca del 4 al 8 ene, y solo si el costo por venta sale ≤ $350. Gasto total en Meta: **~$7,900** (antes ~$9,300).
+1. **No hace falta $500 al día, y menos al principio.** DIC arranca con **$200/día** y ENE con **$250/día**. $500 es un tope que solo se toca del 11 al 15 ene, y solo si el costo por venta sale ≤ $350. Gasto total en Meta: **~$7,900** (antes ~$9,300).
 2. **Mejor 2 conjuntos que 3.** Los fríos "quiero empezar" y "ya vendo" se juntan en **un solo conjunto frío** (los dos ángulos adentro: 2 videos, 1 estático y 1 carrusel). Con $100 cada uno, ninguno junta señal; juntos, con $180, juntan el doble. La comparación entre ángulos se sigue leyendo **por anuncio**, con UTM. Así no perdemos nada.
-3. **Dos campañas separadas en Meta** (DIC12 y ENE09) para no mezclar números ni fechas.
+3. **Dos campañas separadas en Meta** (DIC12 y ENE16) para no mezclar números ni fechas.
 4. **El Pixel no registra compras.** Revisé el código del sitio: manda `InitiateCheckout` cuando alguien da clic al pago de Stripe, pero **no existe ningún evento `Purchase`**, ni en `/gracias-compra` ni en ningún lado. Sin esto Meta no puede optimizar por venta ni decirnos qué anuncio vendió. El arreglo está en la sección 4.
 5. **Evento de optimización:** si el `Purchase` queda funcionando antes del lanzamiento, optimizamos por **compra**. Si no, por **inicio de pago** (`InitiateCheckout`), que ya funciona.
 6. **WhatsApp sigue siendo el motor de DIC:** es el canal con la venta más barata ($72 MXN → 1 venta en WA-01).
@@ -50,8 +50,19 @@ Respuesta al brief [`prompt-estrategia-meta.md`](prompt-estrategia-meta.md). **V
 | 🟧 DIC | Lanzamiento → 12 dic | — | 200 | **200** |
 | 🟦 ENE | 14–22 dic (siembra) | 180 | 70 | **250** |
 | 🟦 ENE | 23 dic – 1 ene (fiestas) | 80 | 40 | **120** |
-| 🟦 ENE | 2–3 ene (regreso) | 180 | 120 | **300** |
-| 🟦 ENE | 4–8 ene (empuje, solo si va bien) | +25 % al que gane | +25 % | **375 → 450** (500 solo si el costo por venta ≤ $350) |
+| 🟦 ENE | 2–10 ene (regreso) | 180 | 120 | **300** |
+| 🟦 ENE | 11–15 ene (empuje, solo si va bien) | +25 % al que gane | +25 % | **375 → 450** (500 solo si el costo por venta ≤ $350) |
+
+**Total estimado (1 dic, con la clase de enero el 16):**
+
+| Concepto | Mínimo | Máximo |
+|---|---:|---:|
+| Meta DIC (2–12 dic) | $2,100 | $2,100 |
+| Meta ENE (14 dic – 16 ene) | $7,800 | $8,650 |
+| WhatsApp DIC (~730 plantillas) | $620 | $620 |
+| WhatsApp ENE (~3,600 plantillas) | $3,070 | $3,070 |
+| **Total sin IVA** | **$13,590** | **$14,440** |
+| **Con IVA de Meta (16 %)** | **~$15,180** | **~$16,160** |
 
 **¿Por qué $200 en DIC y no $150?** El caliente es grande (172 mil seguidores en FB, 2.15 millones de vistas al mes, 5,988 teléfonos de WhatsApp) y solo hay ~8 días. Con $150 llegaríamos a menos gente justo cuando la fecha está encima. Bajar a $150 también es defendible: si quieres ahorrar, ahí es donde menos se pierde.
 
@@ -196,7 +207,7 @@ No publiques: avísame cuando esté listo para revisarlo.
 ### 4.4 Cómo queda la atribución de cada venta (las dos campañas)
 
 1. **Stripe:** con el arreglo de 4.2, el link de pago lleva los UTM y el `client_reference_id`; la venta llega a `/gracias-compra` y al webhook con el anuncio que la trajo.
-2. **Panel:** cada venta se registra con `campana_id` = `utm_campaign` + `utm_content` (ej. `clase9e/ENE-FR-B-E2A`). Si llega sin UTM: buscar el teléfono de Stripe en ManyChat y ver su última etiqueta (`ads_fra/ads_frb/ads_ca`, `wa12d_*`, `wa9e_*`). Si no aparece en ningún lado, es **orgánica**. Es el mismo método del cruce de WA-01.
+2. **Panel:** cada venta se registra con `campana_id` = `utm_campaign` + `utm_content` (ej. `clase16e/ENE-FR-B-E2A`). Si llega sin UTM: buscar el teléfono de Stripe en ManyChat y ver su última etiqueta (`ads_fra/ads_frb/ads_ca`, `wa12d_*`, `wa16e_*`). Si no aparece en ningún lado, es **orgánica**. Es el mismo método del cruce de WA-01.
 3. **Ventas por WhatsApp o transferencia:** quien entra por un anuncio y escribe queda etiquetado (palabra de comentario o etiqueta del flujo). Al cerrar por transferencia, se registra en el panel con su `campana_id` y, cuando haya CAPI, se manda a Meta como `Purchase` offline.
 4. **Ventana:** se da crédito al último toque pagado (anuncio o plantilla) en los **7 días anteriores** a la compra. Si tiene los dos, cuenta para WhatsApp si el clic a la plantilla fue en las últimas 24 h; si no, para Meta.
 
@@ -214,7 +225,7 @@ No publiques: avísame cuando esté listo para revisarlo.
 ?utm_source=meta&utm_medium=paid&utm_campaign=clase12d&utm_content=DIC-CA-V1&utm_term={{adset.name}}&utm_id={{ad.id}}
 ```
 
-`utm_campaign` = `clase12d` o `clase9e`. `utm_content` = nombre corto del anuncio. Ese par es el **`campana_id`** del panel.
+`utm_campaign` = `clase12d` o `clase16e`. `utm_content` = nombre corto del anuncio. Ese par es el **`campana_id`** del panel.
 
 **Palabra para comentarios** (ManyChat, disparador por comentario en los posts de anuncio, pone etiqueta y manda el link con UTM al DM): Frío ángulo A = **EMPEZAR** (`ads_fra`), Frío ángulo B = **DIRECTO** (`ads_frb`), Caliente = **CLASE** (`ads_ca`). No se pide en el copy (el CTA es el botón), pero la gente comenta igual; así no se pierde la atribución.
 
@@ -252,13 +263,13 @@ No publiques: avísame cuando esté listo para revisarlo.
 | **Objetivo** | **≤ $450 por venta** (ROAS ~2.2 en la clase sola) |
 | Máximo para seguir pautando | $900 |
 | ¿Pagar más por el valor de después (cajas $15,500, Skool, joyería)? | **Hoy no**: no sabemos cuántos alumnos compraron cajas ni con qué margen. Si el cruce muestra, por ejemplo (hipotético), que 1 de cada 10 alumnos compra una caja con $3,000 de utilidad, el valor de cada alumno sube ~$300 y el máximo podría ir a ~$1,200. **Dato que necesitamos.** |
-| Expectativa (estimación) | Con ~$7,900 de gasto y costo por venta de $400–700 → **11–20 ventas por Meta**. Más WhatsApp, más orgánico. |
+| Expectativa (estimación) | Con ~$9,900–10,750 de gasto en Meta y costo por venta de $400–700 → **14–26 ventas por Meta**. Más WhatsApp, más orgánico. |
 
 ### 5.4 WhatsApp: reglas y segmentos
 
 - **Límite:** 250 conversaciones iniciadas por la empresa cada 24 h, contadas **por persona**. Todo el calendario respeta ≤ 240 al día (margen para seguimientos con plantilla).
 - **Máximo por persona por clase: 2 plantillas** (invitación + 1 recordatorio, este solo a quien mostró interés) **+ mensajes libres** solo si la persona escribió o tocó un botón en las últimas 24 h.
-- **Antes de cada envío:** apagar la bienvenida automática (`china-bienvenida-v2`) para quien responda a la campaña. Condición en el disparador: "no tiene etiqueta `wa12d_env` / `wa9e_env`".
+- **Antes de cada envío:** apagar la bienvenida automática (`china-bienvenida-v2`) para quien responda a la campaña. Condición en el disparador: "no tiene etiqueta `wa12d_env` / `wa16e_env`".
 - **Recargar el monedero** antes del 7 dic: ~USD 40 para la clase del 12 dic y ~USD 160 antes del 14 dic para la de enero.
 - **Respuesta humana:** quien toque "Quiero mi lugar" o "Tengo una duda" recibe respuesta automática en el momento y, **en menos de 2 horas**, un mensaje escrito por alguien del equipo. WA-01 mostró que el freno es la confianza, y eso lo resuelve una persona.
 - **Horario de envío:** martes a jueves, 7:30–8:30 pm. Por la noche la gente lee el celular con calma; la venta de WA-01 llegó 12 minutos después del envío. Opinión: probar mediodía en un lote D para comparar.
@@ -285,9 +296,9 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 
 | Botón | Respuesta automática | Etiqueta | Link |
 |---|---|---|---|
-| `Quiero mi lugar` | "¡Va! Aquí apartas tu lugar con tarjeta, pago seguro con Stripe: [LINK]. Si prefieres que alguien del equipo te ayude, contesta este mensaje." + **aviso al equipo** | `wa12d_quiere` / `wa9e_quiere` | `compraenfabricas.com/clase?utm_source=whatsapp&utm_medium=plantilla&utm_campaign=clase12d&utm_content=wa-A` (cambia `wa-A/B/C/D` y `clase9e`) |
-| `Tengo una duda` | "Claro, escríbenos tu duda y alguien del equipo te contesta en un rato (no es robot)." + **aviso al equipo** | `wa12d_duda` / `wa9e_duda` | — |
-| `Ahora no` | "Sin problema, {{nombre}}. Gracias por avisarnos." | `wa12d_no` / `wa9e_no` (excluye de esa clase) | — |
+| `Quiero mi lugar` | "¡Va! Aquí apartas tu lugar con tarjeta, pago seguro con Stripe: [LINK]. Si prefieres que alguien del equipo te ayude, contesta este mensaje." + **aviso al equipo** | `wa12d_quiere` / `wa16e_quiere` | `compraenfabricas.com/clase?utm_source=whatsapp&utm_medium=plantilla&utm_campaign=clase12d&utm_content=wa-A` (cambia `wa-A/B/C/D` y `clase16e`) |
+| `Tengo una duda` | "Claro, escríbenos tu duda y alguien del equipo te contesta en un rato (no es robot)." + **aviso al equipo** | `wa12d_duda` / `wa16e_duda` | — |
+| `Ahora no` | "Sin problema, {{nombre}}. Gracias por avisarnos." | `wa12d_no` / `wa16e_no` (excluye de esa clase) | — |
 
 > Botón "Ya tengo mi lugar" de WA-01: se quita. Casi nadie lo usa y la exclusión de compradores ya la hacemos con Stripe.
 
@@ -297,9 +308,9 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 - **Hoy es la clase (9:00):** "Hoy a las 11 am (CDMX) es la clase en vivo con Eduardo. Si todavía quieres entrar, aquí está el link: [LINK]. Queda grabada."
 
 **Medición:**
-- **Etiquetas por clase:** `wa12d_env_A|B|C|D1|D2|D3`, `wa12d_quiere`, `wa12d_duda`, `wa12d_no`, `wa12d_clic_pago` (clic en el link), `compro_clase_12dic`; lo mismo con `wa9e_`.
+- **Etiquetas por clase:** `wa12d_env_A|B|C|D1|D2|D3`, `wa12d_quiere`, `wa12d_duda`, `wa12d_no`, `wa12d_clic_pago` (clic en el link), `compro_clase_12dic`; lo mismo con `wa16e_`.
 - **UTM por plantilla:** `utm_source=whatsapp&utm_medium=plantilla&utm_campaign=clase12d&utm_content=wa-A` (B, C, D1…).
-- **Panel:** `campanas` → una fila por clase y canal (`WA-12D`, `WA-9E`). `campana_segmentos` → una por segmento y lote con enviados, entregados, leídos, clics, "quiero" y ventas. `campana_cortes` → cortes a las 24 h, al día de la clase y 2 días después, con el mismo cruce manual Stripe ↔ ManyChat de WA-01.
+- **Panel:** `campanas` → una fila por clase y canal (`WA-12D`, `WA-16E`). `campana_segmentos` → una por segmento y lote con enviados, entregados, leídos, clics, "quiero" y ventas. `campana_cortes` → cortes a las 24 h, al día de la clase y 2 días después, con el mismo cruce manual Stripe ↔ ManyChat de WA-01.
 
 ---
 
@@ -328,7 +339,7 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | Sáb 12 dic, 10:30 am | — | — | **Apagar la campaña** |
 | Dom 13 dic | — | **Corte DIC:** cruce Stripe ↔ UTM ↔ ManyChat; costo por venta de Meta y de cada segmento de WhatsApp | Qué estático y qué video pasan a ENE; evento de optimización de ENE |
 
-**Total Meta DIC:** ~8.5 días × $200 ≈ **$1,700**.
+**Total Meta DIC:** lanzando el 2 dic, 10.5 días × $200 ≈ **$2,100** (más IVA). Si se lanza el 4 dic, ~$1,700.
 
 ### 6.3 Los 4 anuncios de DIC (conjunto Caliente)
 
@@ -339,7 +350,7 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | Por qué | Es el que más vendió (coincide con la mejor semana: 7 clases del 2 al 8 oct) y ataca el miedo número uno. Para gente que ya conoce a Eduardo es el empujón de confianza. **Asignación correcta.** |
 | Respaldo | #3 ("¿tienes miedo de que te estafen?"). **No correrlos al mismo tiempo**: es el mismo ángulo y Andromeda los trataría como uno. El #3 entra **solo como reemplazo** cuando el #1 se fatigue (frecuencia 7 d > 3.5 y CTR 30 % abajo de su primera semana), o en enero para refrescar. |
 | Gancho 0–3 s | Se deja "Comprar en China no tiene por qué ser una apuesta". Texto en pantalla: **"Las 3 cosas que reviso antes de pagarle a un proveedor"**. Es una promesa concreta y retiene más. |
-| Edición | La historia del dinero prestado se queda (es la conexión). Los 3 puntos se quedan. Tarjeta final con fecha. **Versión 12 dic:** letrero "Este sábado 12 dic". **Versión 9 ene:** "Sábado 9 de enero". |
+| Edición | La historia del dinero prestado se queda (es la conexión). Los 3 puntos se quedan. Tarjeta final con fecha. **Versión 12 dic:** letrero "Este sábado 12 dic". **Versión 16 ene:** "Sábado 16 de enero". |
 | Copy corto (12 dic) | Hace 26 años Eduardo le mandó dinero prestado a un proveedor que no conocía. Hoy revisa 3 cosas antes de pagar, y en la clase en vivo te enseña el proceso completo. **Este sábado 12 de diciembre.** 👉 Toca el botón. |
 | Copy largo | Comprar en China da miedo por una razón: mandar tu dinero a alguien que no conoces.<br><br>Eduardo lo vivió. Hace 26 años mandó dinero prestado a un proveedor que no conocía. Desde entonces ha importado para 5 negocios propios y ha asesorado a más de 300 empresas y emprendedores.<br><br>En la clase en vivo te enseña cómo encontrar fábrica, cómo pagar sin arriesgar tu dinero y cómo traer tu mercancía a México.<br>Incluye grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 12 de diciembre · 11 am (CDMX) · $990 MXN. Toca el botón. |
 | Titular | Que comprar en China no sea apuesta |
@@ -350,14 +361,14 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 | | **DIC-CA-E3A** | **DIC-CA-E3B** | **DIC-CA-E3C** (ahora carrusel) |
 |---|---|---|---|
 | Dolor | "¿Esto es verdad? ¿Quién es este señor?" (confianza en Eduardo; fue la única duda escrita en WA-01) | "Lo dejo para después" (fecha) | "¿Qué me llevo por $990?" (valor) |
-| Texto en imagen | **26 años importando. 2 bancarrotas. Sigue aquí.** | **Este sábado 12 dic. La próxima es hasta enero.** (12 dic) / **Sábado 9 de enero. Aparta tu lugar.** (9 ene) | **Clase + grabación + plantillas + 5 proveedores** |
+| Texto en imagen | **26 años importando. 2 bancarrotas. Sigue aquí.** | **Este sábado 12 dic. La próxima es hasta enero.** (12 dic) / **Sábado 16 de enero. Aparta tu lugar.** (9 ene) | **Clase + grabación + plantillas + 5 proveedores** |
 | Visual | Foto de Eduardo (retrato serio y cercano), tres datos en tarjetas: 26+ años · 5 negocios propios · 300+ asesorados. "Sigue aquí" en degradado. | Hoja de calendario gigante con la fecha en degradado naranja y la hora debajo. Solo tipografía. Es la más simple y la más directa. | "Caja" abierta (estilo unboxing) de la que salen 4 tarjetas: Clase en vivo, Grabación, Plantillas, 5 proveedores (2 electrónica + 3 Yiwu). Precio $990 en grande. |
 | Copy corto | No es un gurú de internet: Eduardo lleva 26 años importando de China, tiene 5 negocios propios y se ha caído dos veces. En la clase en vivo te enseña lo que funciona y lo que no. Sábado 12 de diciembre. | Si llevas tiempo viendo los videos de Eduardo y pensando "luego", la clase es este sábado 12 de diciembre y la siguiente es hasta enero. Toca el botón. | Por $990 te llevas la clase en vivo con Eduardo, la grabación, las plantillas y 5 proveedores de regalo: 2 de electrónica y 3 de surtido general de Yiwu. Sábado 12 de diciembre. |
 | Copy largo (PAS) | **P:** Ves muchos "expertos en China" y no sabes a quién creerle.<br>**A:** Eduardo tiene 49 años y lleva más de 26 importando de China. Tiene 5 negocios propios y equipo en China. Pasó por dos bancarrotas y se levantó. No te va a vender humo, porque ya le costó caro aprender.<br>**S:** En la clase en vivo te enseña su proceso para comprar directo de fábrica y le haces tus preguntas ahí mismo. Pago seguro con tarjeta.<br>📅 Sábado 12 de diciembre · $990 MXN. Toca el botón. | **P:** "Lo veo después" es lo que más negocios ha frenado. Pasa diciembre, pasa enero, y sigues comprándole al intermediario.<br>**A:** Eduardo da esta clase en vivo pocas veces. La de diciembre es este sábado.<br>**S:** Te llevas la grabación, plantillas y 5 proveedores de regalo, para que empieces en enero ya con un plan.<br>📅 Sábado 12 de diciembre · $990 MXN. Toca el botón. | **P:** $990 es dinero, y quieres saber qué te llevas antes de pagar.<br>**A:** Esto es lo que incluye: clase en vivo con Eduardo (26 años importando), grabación para repasarla, plantillas para tus primeras compras y 5 proveedores de regalo.<br>**S:** Un solo error comprando a ciegas cuesta más que la clase.<br>📅 Sábado 12 de diciembre · $990 MXN. Toca el botón. |
 | Titular | 26 años comprando en China | Este sábado 12 de diciembre | Todo lo que incluye tu lugar |
 | Botón | Registrarte | Registrarte | Registrarte |
 
-**Versión para ENE (se usa en 7.4):** mismos textos cambiando "este sábado 12 de diciembre" por "sábado 9 de enero", y en E3B "la próxima es hasta enero" por "empieza el año con un plan".
+**Versión para ENE (se usa en 7.4):** mismos textos cambiando "este sábado 12 de diciembre" por "sábado 16 de enero", y en E3B "la próxima es hasta enero" por "empieza el año con un plan".
 
 #### Carrusel `DIC-CA-C` · "Todo lo que incluye tu lugar" (1080×1080, 6 tarjetas)
 
@@ -372,7 +383,7 @@ Formato común: **encabezado con imagen** (pieza F-W) · cuerpo con `{{1}}` = no
 
 - **Texto principal:** el copy largo del 3C (arriba).
 - **Botón:** Registrarte. Todas las tarjetas llevan al mismo link, con `utm_content=DIC-CA-C`.
-- **Versión ENE:** mismas tarjetas con "sábado 9 de enero" (`ENE-CA-C`).
+- **Versión ENE:** mismas tarjetas con "sábado 16 de enero" (`ENE-CA-C`).
 
 ### 6.4 WhatsApp DIC: calendario
 
@@ -421,7 +432,7 @@ Formato y botones en 5.5.
 >
 > Incluye grabación y 5 proveedores de regalo. $990 MXN. ¿Te interesa?
 
-**`clase12d_manana` / `clase9e_manana` · recordatorio con plantilla (solo si no hay ventana abierta)**
+**`clase12d_manana` / `clase16e_manana` · recordatorio con plantilla (solo si no hay ventana abierta)**
 > {{1}}, mañana a las 11 am (CDMX) es la clase en vivo con Eduardo. Si todavía quieres tu lugar, toca el botón y te mandamos el link.
 
 ### 6.6 WhatsApp DIC: costo y ventas esperadas
@@ -439,7 +450,7 @@ USD 0.046 por plantilla (~$0.85 MXN).
 
 ---
 
-## 7. 🟦 CAMPAÑA ENE · Clase del sábado 9 de enero
+## 7. 🟦 CAMPAÑA ENE · Clase del sábado 16 de enero
 
 **Objetivo:** la pauta completa. Siembra en diciembre, se sostiene en fiestas y empuja del 2 al 8 de enero.
 
@@ -447,17 +458,19 @@ USD 0.046 por plantilla (~$0.85 MXN).
 
 | Nivel | Configuración |
 |---|---|
-| Campaña | `ENE09 · Clase · Ventas` · Objetivo **Ventas** · sitio web · **Presupuesto por conjunto (ABO)**: así el caliente no se come todo el dinero y el frío sí recibe gasto |
+| Campaña | `ENE16 · Clase · Ventas` · Objetivo **Ventas** · sitio web · **Presupuesto por conjunto (ABO)**: así el caliente no se come todo el dinero y el frío sí recibe gasto |
 | Evento | **Se decide el 13 dic y no se cambia:** `Purchase` si el Pixel registró ≥ 10 compras en los últimos 28 días (las de DIC cuentan); si no, `InitiateCheckout` en el frío y `Purchase` en el caliente |
 | **Conjunto `ENE-Frío`** | **Advantage+ audiencia** con sugerencias de los dos ángulos: emprendimiento, negocio propio, importación, Alibaba, AliExpress, venta por catálogo, pequeña empresa, Mercado Libre, Marketplace, mayoreo. Edad mínima **25** (control). Solo México. **Excluye:** toda la audiencia caliente + compradores |
 | **Conjunto `ENE-Caliente`** | La misma audiencia que DIC + **quien vio 50 %+ de los videos de ENE-Frío** (se va llenando sola desde el 14 dic). **Excluye:** compradores de cualquier clase, incluida la del 12 dic |
 | Anuncios Frío (4) | `ENE-FR-A-V` (video #2, ángulo "quiero empezar"), `ENE-FR-B-V` (video #4, ángulo "ya vendo"), el estático `ENE-FR-B-E2A` (el intermediario se queda con tu ganancia) y el carrusel `ENE-FR-C` ("¿Qué te frena para comprar en China?") |
 | Anuncios Caliente (4) | `ENE-CA-V` (el video que gane en DIC: #1, o #3 si el #1 ya se cansó) + `ENE-CA-E3A`, `ENE-CA-E3B` con fecha de enero + el carrusel `ENE-CA-C` |
-| UTM | `utm_campaign=clase9e` · `utm_content` = nombre del anuncio |
+| UTM | `utm_campaign=clase16e` · `utm_content` = nombre del anuncio |
 
 **Por qué el frío tiene 2 videos:** así se resuelve el riesgo de "1 solo video por conjunto". En Reels y Stories los videos rinden más que los estáticos, y con dos ángulos distintos Meta tiene de dónde escoger.
 
 ### 7.2 Presupuesto y calendario Meta
+
+> **Cambio del 1 dic:** la clase de enero pasa del sábado 9 al **sábado 16 de enero** (11 am CDMX). Así hay dos semanas completas después de fiestas para empujar, y la clase cae justo después de la quincena del 15.
 
 | Fecha | Frío | Caliente | Total/día | Qué se revisa | Decisión |
 |---|---:|---:|---:|---|---|
@@ -465,15 +478,15 @@ USD 0.046 por plantilla (~$0.85 MXN).
 | 17 dic (día 3) | 180 | 70 | 250 | CTR por anuncio, costo por visita | Apagar anuncio con ≥ $150 y CTR < 0.5 % |
 | 21 dic (día 7) | 180 | 70 | 250 | Costo por inicio de pago por anuncio y por ángulo | Ángulo B: ¿cambiar video #4 por #5? (si hook < 20 % o 0 inicios de pago con ≥ $400) |
 | 23 dic – 1 ene | 80 | 40 | 120 | Solo el 28 dic: que no haya rechazos ni gasto raro | **No tocar** |
-| 2–3 ene | 180 | 120 | 300 | Costo por venta diario (panel: Meta + WhatsApp) | — |
-| 4 ene | +25 % al ganador | | ~375 | Costo por venta de los últimos 3 días | Subir solo si ≤ $450 y ≥ 2 ventas atribuidas a ese conjunto desde el 14 dic |
-| 6 ene | +25 % otra vez | | ~450 | ídem | Llegar a **$500 solo si** el costo por venta ≤ $350 |
-| Sáb 9 ene, 10:30 am | — | — | — | — | **Apagar** |
-| 10–11 ene | — | — | — | **Corte ENE:** reporte por anuncio, ángulo, conjunto y segmento de WhatsApp | Ganadores → campaña Advantage+ de ventas para la clase de febrero |
+| 2–10 ene | 180 | 120 | 300 | Costo por venta diario (panel: Meta + WhatsApp) | — |
+| 11 ene | +25 % al ganador | | ~375 | Costo por venta de los últimos 3 días | Subir solo si ≤ $450 y ≥ 2 ventas atribuidas a ese conjunto desde el 14 dic |
+| 13 ene | +25 % otra vez | | ~450 | ídem | Llegar a **$500 solo si** el costo por venta ≤ $350 |
+| Sáb 16 ene, 10:30 am | — | — | — | — | **Apagar** |
+| 17–18 ene | — | — | — | **Corte ENE:** reporte por anuncio, ángulo, conjunto y segmento de WhatsApp | Ganadores → campaña Advantage+ de ventas para la clase de febrero |
 
 **Si el costo por venta va entre $450 y $900:** se queda en $300. **Si pasa de $900, o un conjunto lleva $1,000 gastados sin venta:** baja a $50 o se apaga, y su dinero pasa al otro.
 
-**Total Meta ENE:** 14–22 dic $2,250 + fiestas $1,200 + 2–3 ene $600 + 4–8 ene ~$1,900 + 9 ene ~$200 ≈ **$6,150**.
+**Total Meta ENE:** 14–22 dic $2,250 + fiestas $1,200 + 2–10 ene $2,700 + 11–15 ene $750–2,100 + 16 ene ~$150–225 ≈ **$7,800 (sin escalar) a $8,650 (con tope de $500)**, más IVA.
 
 ### 7.3 Cómo pasa lo aprendido de DIC a ENE
 
@@ -495,11 +508,11 @@ USD 0.046 por plantilla (~$0.85 MXN).
 |---|---|
 | Por qué | Su ángulo es exactamente el de la audiencia (por dónde empiezo) y trae historia (empezó con dinero prestado). 226 comentarios de intención en IG con solo 37 mil vistas: es el que mejor convierte vistas en intención después del #1. **Asignación correcta.** |
 | Gancho 0–3 s | Se deja la frase "Si mañana tuviera que empezar de cero comprando en China, haría esto". Texto en pantalla: **"Empezar de cero comprando en China: 5 pasos"**. Si el video tarda más de 1 s en arrancar, se recorta el silencio inicial. |
-| Edición | Mantener los 5 pasos (son la promesa). Cortar la mención directa a "mi negocio de joyería" **solo si suena a pitch**. Como historia está bien y siembra joyería. Tarjeta final con fecha 9 ene. Duración ideal ≤ 60 s. |
-| Copy corto | Empezar a comprar en China sin saber por dónde le entras es aventar tu dinero. Eduardo empezó así, con dinero prestado. En la clase en vivo te enseña el camino completo, paso a paso. Sábado 9 de enero. 👉 Toca el botón y aparta tu lugar. |
-| Copy largo | ¿Quieres traer mercancía de China pero no sabes ni por dónde empezar? Es normal: hay mil videos sueltos y nadie te dice el orden.<br><br>Eduardo lleva 26 años importando. Empezó con dinero prestado, se cayó dos veces y se volvió a levantar. Hoy enseña lo que le hubiera gustado saber al principio.<br><br>En la clase en vivo aprendes:<br>✔ Cómo encontrar fábrica, no intermediario<br>✔ Cómo pagar sin arriesgar tu dinero<br>✔ Cómo traer tu mercancía a México<br><br>Incluye grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 9 de enero · 11 am (CDMX) · $990 MXN<br>Toca el botón y aparta tu lugar. |
+| Edición | Mantener los 5 pasos (son la promesa). Cortar la mención directa a "mi negocio de joyería" **solo si suena a pitch**. Como historia está bien y siembra joyería. Tarjeta final con fecha 16 ene. Duración ideal ≤ 60 s. |
+| Copy corto | Empezar a comprar en China sin saber por dónde le entras es aventar tu dinero. Eduardo empezó así, con dinero prestado. En la clase en vivo te enseña el camino completo, paso a paso. Sábado 16 de enero. 👉 Toca el botón y aparta tu lugar. |
+| Copy largo | ¿Quieres traer mercancía de China pero no sabes ni por dónde empezar? Es normal: hay mil videos sueltos y nadie te dice el orden.<br><br>Eduardo lleva 26 años importando. Empezó con dinero prestado, se cayó dos veces y se volvió a levantar. Hoy enseña lo que le hubiera gustado saber al principio.<br><br>En la clase en vivo aprendes:<br>✔ Cómo encontrar fábrica, no intermediario<br>✔ Cómo pagar sin arriesgar tu dinero<br>✔ Cómo traer tu mercancía a México<br><br>Incluye grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 16 de enero · 11 am (CDMX) · $990 MXN<br>Toca el botón y aparta tu lugar. |
 | Titular | Clase en vivo: comprar directo en China |
-| Descripción | Sábado 9 ene · Incluye grabación |
+| Descripción | Sábado 16 ene · Incluye grabación |
 | Botón | Registrarte |
 
 | | **ENE-FR-A-E1A** | **ENE-FR-A-E1B** | **ENE-FR-A-E1C** |
@@ -508,8 +521,8 @@ USD 0.046 por plantilla (~$0.85 MXN).
 | Dolor | "Creo que necesito mucho dinero o un contenedor completo" | "Trabajo toda la semana, no tengo tiempo para aprender" | "Aprendo solo con videos sueltos y nadie me contesta mis dudas" |
 | Texto en imagen | **¿Contenedor completo? No hace falta.** | **Un sábado. Una clase. Y queda grabada.** | **Videos sueltos no contestan preguntas. Eduardo sí.** |
 | Visual | Bocina chica en primer plano sobre fondo crema, etiqueta grande "$31 por pieza puesta en México", con "$31" en degradado naranja. Detrás, caja de cartón abierta (no contenedor). | Calendario de escritorio con el sábado 9 marcado con círculo naranja, taza de café, laptop con la cara de Eduardo en pantalla. "Queda grabada" en degradado. | Foto de Eduardo a cámara (banco del design system), globos de chat con preguntas ("¿cómo le pago?", "¿cuánto de envío?") y uno grande naranja que dice "En vivo". |
-| Copy corto | Mucha gente no empieza porque cree que necesita un contenedor. La bocina más barata que ha traído Eduardo salió en $31 pesos por pieza puesta en México. En la clase te explica cómo empezar con lo que tienes. Sábado 9 de enero. | Si trabajas toda la semana, no necesitas otro curso de meses. Es una clase en vivo, un sábado, y te queda la grabación para verla las veces que quieras. Sábado 9 de enero. | En YouTube aprendes pedacitos y nadie te contesta. En la clase en vivo le preguntas directo a Eduardo, que lleva 26 años comprando en China. Sábado 9 de enero. |
-| Copy largo (PAS) | **P:** "Para importar necesitas un contenedor y mucho dinero." Eso escuchas siempre, y por eso nunca empiezas.<br>**A:** No es así. Hay fábricas que te venden por caja, no por contenedor. Ejemplo real: la bocina más barata que ha traído Eduardo salió en $31 pesos por pieza, ya puesta en México.<br>**S:** En la clase en vivo te enseña cómo encontrar fábrica, pagar seguro y traer tu mercancía sin intermediarios. Incluye grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. | **P:** Trabajas toda la semana y la idea de "meterle horas a aprender a importar" se queda en idea.<br>**A:** Esta no es una maestría. Es una clase en vivo con alguien que lleva 26 años haciéndolo y que ya se equivocó por ti (dos bancarrotas incluidas).<br>**S:** Un sábado en la mañana, y si no puedes conectarte completo, te queda la grabación con las plantillas y 5 proveedores de regalo.<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. | **P:** Ya viste 20 videos de "cómo importar de China" y sigues con las mismas dudas, porque un video no te contesta.<br>**A:** Eduardo lleva 26 años comprando directo en fábrica y ha asesorado a más de 300 empresas y emprendedores.<br>**S:** En la clase en vivo llevas tus preguntas y te las contesta ahí mismo. Te quedas con la grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. |
+| Copy corto | Mucha gente no empieza porque cree que necesita un contenedor. La bocina más barata que ha traído Eduardo salió en $31 pesos por pieza puesta en México. En la clase te explica cómo empezar con lo que tienes. Sábado 16 de enero. | Si trabajas toda la semana, no necesitas otro curso de meses. Es una clase en vivo, un sábado, y te queda la grabación para verla las veces que quieras. Sábado 16 de enero. | En YouTube aprendes pedacitos y nadie te contesta. En la clase en vivo le preguntas directo a Eduardo, que lleva 26 años comprando en China. Sábado 16 de enero. |
+| Copy largo (PAS) | **P:** "Para importar necesitas un contenedor y mucho dinero." Eso escuchas siempre, y por eso nunca empiezas.<br>**A:** No es así. Hay fábricas que te venden por caja, no por contenedor. Ejemplo real: la bocina más barata que ha traído Eduardo salió en $31 pesos por pieza, ya puesta en México.<br>**S:** En la clase en vivo te enseña cómo encontrar fábrica, pagar seguro y traer tu mercancía sin intermediarios. Incluye grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. | **P:** Trabajas toda la semana y la idea de "meterle horas a aprender a importar" se queda en idea.<br>**A:** Esta no es una maestría. Es una clase en vivo con alguien que lleva 26 años haciéndolo y que ya se equivocó por ti (dos bancarrotas incluidas).<br>**S:** Un sábado en la mañana, y si no puedes conectarte completo, te queda la grabación con las plantillas y 5 proveedores de regalo.<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. | **P:** Ya viste 20 videos de "cómo importar de China" y sigues con las mismas dudas, porque un video no te contesta.<br>**A:** Eduardo lleva 26 años comprando directo en fábrica y ha asesorado a más de 300 empresas y emprendedores.<br>**S:** En la clase en vivo llevas tus preguntas y te las contesta ahí mismo. Te quedas con la grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. |
 | Titular | Empieza sin contenedor | Un sábado y queda grabada | Pregúntale directo a Eduardo |
 | Botón | Registrarte | Registrarte | Registrarte |
 
@@ -522,8 +535,8 @@ USD 0.046 por plantilla (~$0.85 MXN).
 | Por qué | Le habla a quien ya buscó en Alibaba o ya tiene un contacto: es quien ya vende. Tiene la **mejor tasa de interacción** (3.2 %) y un precio concreto (consola G28, $748 puesta en México). **Riesgo:** es el de menos alcance (14 mil vistas), así que está menos probado para vender. **Asignación correcta, con respaldo #5** (walkie-talkies, "43 cajas"): si a los 7 días el #4 tiene hook rate < 20 % o cero inicios de pago con ≥ $400 gastados, se cambia por el #5. |
 | Gancho 0–3 s | Arrancar con **la consola en mano** y el texto "Consola puesta en México: $748". La frase del proveedor va a continuación. Si en el original el unboxing va después, se reordena el corte (el producto engancha más que la frase). |
 | Edición | Subtítulos, letrero de fecha y tarjeta final. Sin "comenta". |
-| Copy corto | Tener el WhatsApp de un proveedor chino no es saber comprar. Falta lo que más duele: cómo pagarle sin riesgo y cómo traerlo. Eso es lo que Eduardo enseña en la clase en vivo. Sábado 9 de enero. 👉 Toca el botón. |
-| Copy largo | Ya encontraste proveedor. ¿Y luego? ¿Cómo sabes que es fábrica y no otro intermediario? ¿Cómo le pagas? ¿Cómo llega a México?<br><br>Eduardo lleva 26 años comprando directo en fábrica para sus propios negocios. En el video ves una consola que salió en $748 puesta en México.<br><br>En la clase en vivo te enseña el proceso completo, de la fábrica a tu negocio. Incluye grabación, plantillas y 5 proveedores de regalo (2 de electrónica y 3 de surtido general de Yiwu).<br>📅 Sábado 9 de enero · 11 am (CDMX) · $990 MXN. Toca el botón. |
+| Copy corto | Tener el WhatsApp de un proveedor chino no es saber comprar. Falta lo que más duele: cómo pagarle sin riesgo y cómo traerlo. Eso es lo que Eduardo enseña en la clase en vivo. Sábado 16 de enero. 👉 Toca el botón. |
+| Copy largo | Ya encontraste proveedor. ¿Y luego? ¿Cómo sabes que es fábrica y no otro intermediario? ¿Cómo le pagas? ¿Cómo llega a México?<br><br>Eduardo lleva 26 años comprando directo en fábrica para sus propios negocios. En el video ves una consola que salió en $748 puesta en México.<br><br>En la clase en vivo te enseña el proceso completo, de la fábrica a tu negocio. Incluye grabación, plantillas y 5 proveedores de regalo (2 de electrónica y 3 de surtido general de Yiwu).<br>📅 Sábado 16 de enero · 11 am (CDMX) · $990 MXN. Toca el botón. |
 | Titular | Ya tienes proveedor. Falta lo demás |
 | Botón | Registrarte |
 
@@ -532,8 +545,8 @@ USD 0.046 por plantilla (~$0.85 MXN).
 | Dolor | "El intermediario se queda con mi ganancia" | "La aduana y los impuestos me dan miedo" | "Le compro al mismo mayorista que mi competencia: vendo lo mismo que todos" |
 | Texto en imagen | **Cada intermediario se queda con un pedazo de tu ganancia.** | **¿Aduana e impuestos? Se aprende, no se adivina.** | **Si compras donde todos, vendes lo que todos.** |
 | Visual | Diagrama simple de cadena: Fábrica → intermediario → intermediario → tu tienda, con cada intermediario en gris y una flecha naranja directa "Fábrica → tú". Sin precios inventados. | Caja de cartón con etiqueta de envío, sello de "revisado", tipografía grande. "Se aprende" en degradado naranja. | Dos repisas: la de la izquierda gris, con el mismo producto repetido; la de la derecha con lentes con IA, smartwatch y dron, resaltada con el degradado. Rótulo: "tecnología que todavía no llega a México". |
-| Copy corto | Si le compras al que le compró al que le compró a la fábrica, cada uno se quedó con su parte, y esa parte salió de tu ganancia. En la clase en vivo Eduardo te enseña a comprar directo. Sábado 9 de enero. | La aduana asusta porque nadie te la explica. En la clase en vivo Eduardo te enseña cómo traer tu mercancía a México sin sorpresas. Sábado 9 de enero. | Si tu surtido es el mismo que el del puesto de al lado, solo te queda competir por precio. En la clase aprendes a comprar directo, incluida tecnología que todavía no llega a México. Sábado 9 de enero. |
-| Copy largo (PAS) | **P:** Tu margen se va entre el mayorista, el distribuidor y el revendedor. Tú pones la tienda y ellos se llevan la ganancia.<br>**A:** Eduardo lleva 26 años comprando directo en fábrica para sus 5 negocios. El enemigo no es tu proveedor: es el sistema de intermediarios.<br>**S:** En la clase en vivo aprendes a encontrar fábrica, pagar seguro y traer tu mercancía. Grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. | **P:** Te imaginas tu mercancía detenida en aduana, o pagando impuestos que no esperabas, y mejor sigues comprándole al de siempre.<br>**A:** Eduardo lleva 26 años trayendo mercancía de China. Ya pasó por los errores (dos bancarrotas incluidas) para que tú no tengas que repetirlos.<br>**S:** En la clase en vivo te explica el proceso para traer tu mercancía a México, con plantillas y grabación para que lo repases.<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. | **P:** Compras donde compran todos, vendes lo mismo que todos y terminas bajando tu precio para vender.<br>**A:** Comprando directo en fábrica puedes traer cosas que todavía no llegan a México: lentes con IA, relojes, consolas, drones.<br>**S:** En la clase en vivo Eduardo te enseña cómo encontrar esas fábricas y comprarles seguro. Incluye 5 proveedores de regalo (2 de electrónica).<br>📅 Sábado 9 de enero · $990 MXN. Toca el botón. |
+| Copy corto | Si le compras al que le compró al que le compró a la fábrica, cada uno se quedó con su parte, y esa parte salió de tu ganancia. En la clase en vivo Eduardo te enseña a comprar directo. Sábado 16 de enero. | La aduana asusta porque nadie te la explica. En la clase en vivo Eduardo te enseña cómo traer tu mercancía a México sin sorpresas. Sábado 16 de enero. | Si tu surtido es el mismo que el del puesto de al lado, solo te queda competir por precio. En la clase aprendes a comprar directo, incluida tecnología que todavía no llega a México. Sábado 16 de enero. |
+| Copy largo (PAS) | **P:** Tu margen se va entre el mayorista, el distribuidor y el revendedor. Tú pones la tienda y ellos se llevan la ganancia.<br>**A:** Eduardo lleva 26 años comprando directo en fábrica para sus 5 negocios. El enemigo no es tu proveedor: es el sistema de intermediarios.<br>**S:** En la clase en vivo aprendes a encontrar fábrica, pagar seguro y traer tu mercancía. Grabación, plantillas y 5 proveedores de regalo.<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. | **P:** Te imaginas tu mercancía detenida en aduana, o pagando impuestos que no esperabas, y mejor sigues comprándole al de siempre.<br>**A:** Eduardo lleva 26 años trayendo mercancía de China. Ya pasó por los errores (dos bancarrotas incluidas) para que tú no tengas que repetirlos.<br>**S:** En la clase en vivo te explica el proceso para traer tu mercancía a México, con plantillas y grabación para que lo repases.<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. | **P:** Compras donde compran todos, vendes lo mismo que todos y terminas bajando tu precio para vender.<br>**A:** Comprando directo en fábrica puedes traer cosas que todavía no llegan a México: lentes con IA, relojes, consolas, drones.<br>**S:** En la clase en vivo Eduardo te enseña cómo encontrar esas fábricas y comprarles seguro. Incluye 5 proveedores de regalo (2 de electrónica).<br>📅 Sábado 16 de enero · $990 MXN. Toca el botón. |
 | Titular | Compra directo de fábrica | Trae tu mercancía sin sorpresas | Vende lo que nadie tiene |
 | Botón | Registrarte | Registrarte | Registrarte |
 
@@ -541,7 +554,7 @@ USD 0.046 por plantilla (~$0.85 MXN).
 
 #### Conjunto Caliente (ENE)
 
-Los mismos 4 anuncios de 6.3 (video + E3A, E3B y el carrusel), con la **versión de enero**: "sábado 9 de enero" en vez de "este sábado 12 de diciembre" y, en E3B, "empieza el año con un plan" en vez de "la próxima es hasta enero". Nombres: `ENE-CA-V`, `ENE-CA-E3A`, `ENE-CA-E3B`, `ENE-CA-C`.
+Los mismos 4 anuncios de 6.3 (video + E3A, E3B y el carrusel), con la **versión de enero**: "sábado 16 de enero" en vez de "este sábado 12 de diciembre" y, en E3B, "empieza el año con un plan" en vez de "la próxima es hasta enero". Nombres: `ENE-CA-V`, `ENE-CA-E3A`, `ENE-CA-E3B`, `ENE-CA-C`.
 
 #### Carrusel `ENE-FR-C` · "¿Qué te frena para comprar en China?" (1080×1080, 6 tarjetas)
 
@@ -552,9 +565,9 @@ Los mismos 4 anuncios de 6.3 (video + E3A, E3B y el carrusel), con la **versión
 | 3 | Aduana (E2B) | "¿Aduana e impuestos? Se aprende, no se adivina." | Trae tu mercancía sin sorpresas |
 | 4 | Mismo surtido (E2C) | "Si compras donde todos, vendes lo que todos." Lentes con IA, relojes, consolas, drones | Vende lo que nadie tiene |
 | 5 | Tiempo y dudas (E1B + E1C) | "Un sábado, en vivo, y queda grabada. Le preguntas directo a Eduardo." | Un sábado y queda grabada |
-| 6 | Cierre | "Clase en vivo con Eduardo · sábado 9 de enero · 11 am · $990" + "Aparta tu lugar" | Aparta tu lugar |
+| 6 | Cierre | "Clase en vivo con Eduardo · sábado 16 de enero · 11 am · $990" + "Aparta tu lugar" | Aparta tu lugar |
 
-- **Texto principal:** "Lo que más frena a la gente para comprar directo en China no es el dinero: es no saber cómo. En la clase en vivo Eduardo, con 26 años importando, te enseña a encontrar fábrica, pagar seguro y traer tu mercancía a México. Incluye grabación, plantillas y 5 proveedores de regalo. 📅 Sábado 9 de enero · 11 am (CDMX) · $990 MXN. Toca el botón."
+- **Texto principal:** "Lo que más frena a la gente para comprar directo en China no es el dinero: es no saber cómo. En la clase en vivo Eduardo, con 26 años importando, te enseña a encontrar fábrica, pagar seguro y traer tu mercancía a México. Incluye grabación, plantillas y 5 proveedores de regalo. 📅 Sábado 16 de enero · 11 am (CDMX) · $990 MXN. Toca el botón."
 - **Botón:** Registrarte · `utm_content=ENE-FR-C`.
 - Cada tarjeta sale de un dolor distinto, así que en la vista por tarjeta se ve qué dolor jala más clics.
 
@@ -562,38 +575,36 @@ Los mismos 4 anuncios de 6.3 (video + E3A, E3B y el carrusel), con la **versión
 
 | Día | Segmento | Plantilla | Envíos |
 |---|---|---|---:|
-| 14–22 dic (lun–vie, 8 pm), ~230/día | D4 en adelante, más recientes primero, **solo si D pasó en diciembre** | `clase9e_d_fria` (ángulo: "empieza el año con un plan") | ~1,600 |
+| 14–22 dic (lun–vie, 8 pm), ~230/día | D4 en adelante, más recientes primero, **solo si D pasó en diciembre** | `clase16e_d_fria` (ángulo: "empieza el año con un plan") | ~1,600 |
 | 23 dic – 1 ene | **Nada** (fiestas; plantillas de marketing en Nochebuena y Año Nuevo queman la base) | — | 0 |
-| Sáb 2 ene | C (nuevos desde el 8 dic) + compradores del 12 dic **no** | `clase9e_c_nuevos` | ~100 |
-| Dom 3 ene | D (siguiente lote) | `clase9e_d_fria` | ~230 |
-| Lun 4 ene | D (siguiente lote) | `clase9e_d_fria` | ~230 |
-| Mar 5 ene | D (siguiente lote) | `clase9e_d_fria` | ~230 |
-| Mié 6 ene | A + B (todos los que no compraron el 12 dic, incluidos los que tocaron "Quiero" en dic) | `clase9e_a_ultima` / `clase9e_b_aguinaldo` | ~150 |
-| Mié 6 ene | Respuestas positivas de D (tocaron "Quiero"/"Duda" en dic) | `clase9e_a_ultima` | ~80 |
-| Jue 7 ene | D (último lote del periodo) | `clase9e_d_fria` | ~230 |
-| Vie 8 ene | Tocaron "Quiero" en enero y no compraron | Libre (< 24 h) o `clase9e_manana` | ~60–100 |
-| Sáb 9 ene | Inscritos / interesados del 8 | Libre: "Hoy es la clase" | — |
+| Sáb 2 ene | C (nuevos desde el 8 dic) + compradores del 12 dic **no** | `clase16e_c_nuevos` | ~100 |
+| Lun 4 → vie 8 ene (8 pm) | D, siguientes lotes de ~230 | `clase16e_d_fria` | ~1,150 |
+| Lun 11 → mar 12 ene (8 pm) | D, últimos lotes de ~230 | `clase16e_d_fria` | ~460 |
+| Mié 13 ene | A + B (todos los que no compraron el 12 dic, incluidos los que tocaron "Quiero" en dic) | `clase16e_a_ultima` / `clase16e_b_aguinaldo` | ~150 |
+| Mié 13 ene | Respuestas positivas de D (tocaron "Quiero"/"Duda") | `clase16e_a_ultima` | ~80 |
+| Vie 15 ene | Tocaron "Quiero" en enero y no compraron | Libre (< 24 h) o `clase16e_manana` | ~60–100 |
+| Sáb 16 ene | Inscritos / interesados del 15 | Libre: "Hoy es la clase" | — |
 
-**Cobertura:** ~2,700–3,000 de los ~5,600 de D entre las dos clases. Para recorrer toda la base hace falta **verificar la empresa** en Meta (tarea pendiente en el panel): sube el límite diario.
+**Cobertura:** ~3,600 de los ~5,600 de D entre las dos clases. Para recorrer toda la base hace falta **verificar la empresa** en Meta (tarea pendiente en el panel): sube el límite diario.
 
 ### 7.6 WhatsApp ENE: plantillas
 
-Formato y botones en 5.5. Recordatorio `clase9e_manana`: el mismo texto de `clase12d_manana` (6.5).
+Formato y botones en 5.5. Recordatorio `clase16e_manana`: el mismo texto de `clase12d_manana` (6.5).
 
-- `clase9e_d_fria`: "Hola {{1}}, si en 2027 quieres dejar de comprarle al intermediario, el sábado 9 de enero Eduardo da una clase en vivo para aprender a comprar directo de fábrica en China. Incluye grabación y 5 proveedores de regalo. $990 MXN. ¿Te interesa?"
-- `clase9e_c_nuevos`: igual que `clase12d_c_nuevos` con la fecha nueva.
-- `clase9e_b_aguinaldo`: "Hola {{1}}, empezar el año con un plan sale más barato que empezarlo a ciegas. El sábado 9 de enero Eduardo enseña, en vivo, cómo comprar directo en fábricas de China. Grabación, plantillas y 5 proveedores de regalo. $990 MXN." Ojo: no decir "usa tu aguinaldo" (podría leerse como afirmar algo de su dinero); el nombre interno puede quedarse.
-- `clase9e_a_ultima`: "Hola {{1}}, en diciembre te interesó la clase de Eduardo. La próxima es este sábado 9 de enero a las 11 am (CDMX). Incluye grabación, plantillas y 5 proveedores de regalo. ¿Te apartamos tu lugar?"
+- `clase16e_d_fria`: "Hola {{1}}, si en 2027 quieres dejar de comprarle al intermediario, el sábado 16 de enero Eduardo da una clase en vivo para aprender a comprar directo de fábrica en China. Incluye grabación y 5 proveedores de regalo. $990 MXN. ¿Te interesa?"
+- `clase16e_c_nuevos`: igual que `clase12d_c_nuevos` con la fecha nueva.
+- `clase16e_b_aguinaldo`: "Hola {{1}}, empezar el año con un plan sale más barato que empezarlo a ciegas. El sábado 16 de enero Eduardo enseña, en vivo, cómo comprar directo en fábricas de China. Grabación, plantillas y 5 proveedores de regalo. $990 MXN." Ojo: no decir "usa tu aguinaldo" (podría leerse como afirmar algo de su dinero); el nombre interno puede quedarse.
+- `clase16e_a_ultima`: "Hola {{1}}, en diciembre te interesó la clase de Eduardo. La próxima es este sábado 16 de enero a las 11 am (CDMX). Incluye grabación, plantillas y 5 proveedores de regalo. ¿Te apartamos tu lugar?"
 
 ### 7.7 WhatsApp ENE: costo y ventas esperadas
 
 | Clase | Segmento | Envíos | Costo USD | Costo MXN | Ventas esperadas (referencia WA-01) |
 |---|---|---:|---:|---:|---|
-| 9 ene | D (dic + ene) | ~2,500 | 115 | 2,125 | 2–8 (hipótesis 0.1–0.3 %) |
-| 9 ene | A + B + respuestas D | ~230 | 10.6 | 196 | 1–3 |
-| 9 ene | C | ~100 | 4.6 | 85 | 0–1 |
-| 9 ene | Recordatorios plantilla | ~80 | 3.7 | 68 | incluido |
-| **9 ene total** | | **~2,900** | **~134** | **~2,470** | **~3–12** |
+| 16 ene | D (dic + ene) | ~3,200 | 147 | 2,720 | 3–10 (hipótesis 0.1–0.3 %) |
+| 16 ene | A + B + respuestas D | ~230 | 10.6 | 196 | 1–3 |
+| 16 ene | C | ~100 | 4.6 | 85 | 0–1 |
+| 16 ene | Recordatorios plantilla | ~80 | 3.7 | 68 | incluido |
+| **16 ene total** | | **~3,600** | **~166** | **~3,070** | **~4–14** |
 
 Con un costo por venta de WhatsApp de ~$150–600, WhatsApp sigue siendo **el canal más barato por venta**. Por eso es el motor del 12 dic.
 
@@ -603,7 +614,7 @@ Con un costo por venta de WhatsApp de ~$150–600, WhatsApp sigue siendo **el ca
 
 **Marca:** solo naranjas, degradado `#F97316 → #EA580C`, texto `#1A1A1A`, fondo crema `#FFF8F5`, **sin rojos**. Ojo: los diseños de WhatsApp del 21 nov usaban rojo `#DC2626` (`WarmUp5_Rojo`), así que esos no se reutilizan tal cual. Tipografía display del design system. Logo horizontal abajo. Fotos de Eduardo desde `design-system/artefacto/assets/photos/`.
 
-**Variables para que enero sea solo cambiar datos:** `{FECHA_LARGA}` ("sábado 12 de diciembre" / "sábado 9 de enero"), `{FECHA_CORTA}` ("SÁB 12 DIC" / "SÁB 9 ENE"), `{RELATIVO}` ("Este sábado" en dic / "Sábado" en ene), `{HORA}` ("11 am CDMX"), `{CUPO}` (vacío salvo que haya cupo real).
+**Variables para que enero sea solo cambiar datos:** `{FECHA_LARGA}` ("sábado 12 de diciembre" / "sábado 16 de enero"), `{FECHA_CORTA}` ("SÁB 12 DIC" / "SÁB 16 ENE"), `{RELATIVO}` ("Este sábado" en dic / "Sábado" en ene), `{HORA}` ("11 am CDMX"), `{CUPO}` (vacío salvo que haya cupo real).
 
 **Texto legal mínimo (todas las de Meta):** "Clase en línea en vivo · $990 MXN · Incluye grabación. Los resultados dependen de cada persona."
 
@@ -620,7 +631,7 @@ En 1920 se deja libre el 14 % de arriba y el 20 % de abajo (interfaz de Stories/
 | F-M-2B | ENE Frío B | ¿Aduana e impuestos? Se aprende, no se adivina. | El proceso completo, de la fábrica a tu negocio | — | Aparta tu lugar · {FECHA_CORTA} | Caja de cartón con etiqueta de envío | "Se aprende" | Solo ene |
 | F-M-2C | ENE Frío B | Si compras donde todos, vendes lo que todos. | Tecnología que todavía no llega a México | Lentes con IA · relojes · consolas · drones | Aparta tu lugar · {FECHA_CORTA} | Dos repisas: gris repetido vs. productos tech | Repisa derecha | Solo ene |
 | F-M-3A | DIC + ENE Caliente | 26 años importando. 2 bancarrotas. Sigue aquí. | Clase en vivo con Eduardo | 26+ años · 5 negocios propios · 300+ asesorados | {RELATIVO} {FECHA_CORTA} | Retrato de Eduardo + 3 tarjetas | "Sigue aquí" | Dic + ene |
-| F-M-3B | DIC + ENE Caliente | Dic: Este sábado 12 dic. La próxima es hasta enero. / Ene: Sábado 9 de enero. Aparta tu lugar. | Clase en vivo · {HORA} | {CUPO} si existe | Aparta tu lugar | Solo tipografía: hoja de calendario gigante | La fecha | Dic + ene |
+| F-M-3B | DIC + ENE Caliente | Dic: Este sábado 12 dic. La próxima es hasta enero. / Ene: Sábado 16 de enero. Aparta tu lugar. | Clase en vivo · {HORA} | {CUPO} si existe | Aparta tu lugar | Solo tipografía: hoja de calendario gigante | La fecha | Dic + ene |
 | F-M-3C | DIC + ENE Caliente | Clase + grabación + plantillas + 5 proveedores | Todo por $990 MXN | 2 de electrónica · 3 de surtido general de Yiwu | {RELATIVO} {FECHA_CORTA} | "Caja" abierta con 4 tarjetas saliendo | "$990" | Dic + ene |
 
 ### 8.2 Meta · tarjetas finales de video (1080×1920, 3–4 s, se montan al final del reel)

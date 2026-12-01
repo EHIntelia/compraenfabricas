@@ -19,8 +19,8 @@ FOTO_INT = f"file://{DS}/photos/eduardo-interior.jpg"
 FECHAS = {
     "dic": dict(larga="sábado 12 de diciembre", corta="SÁB 12 DIC", relativo="Este sábado",
                 dia="12", mes="DIC", hora="11 am CDMX", siguiente="La próxima es hasta enero."),
-    "ene": dict(larga="sábado 9 de enero", corta="SÁB 9 ENE", relativo="Sábado",
-                dia="9", mes="ENE", hora="11 am CDMX", siguiente="Empieza el año con un plan."),
+    "ene": dict(larga="sábado 16 de enero", corta="SÁB 16 ENE", relativo="Sábado",
+                dia="16", mes="ENE", hora="11 am CDMX", siguiente="Empieza el año con un plan."),
 }
 LEGAL = "Clase en línea en vivo · $990 MXN · Incluye grabación. Los resultados dependen de cada persona."
 
