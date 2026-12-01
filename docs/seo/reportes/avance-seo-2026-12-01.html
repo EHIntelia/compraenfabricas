@@ -1,0 +1,212 @@
+<title>Avance SEO Compra en Fábricas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE work: status report for the owner and team
+   IDEA an audit report: finding first, before/after ledger, evidence below
+   PICTURE daily Google impressions Nov 10-29 as columns, split at the Nov 24 baseline
+   COLOUR white / ink #101418, warm yellow slab only behind the key figure, slate for "before"
+   TYPE Manrope 800 display + Manrope text
+   LAYOUT laptop: title + key figures left, chart right; phone: title, chart, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6672,#9aa5b1);--line:light-dark(#e3e6ea,#26303a);--soft:light-dark(#f4f6f8,#18212a);--old:light-dark(#c9ced4,#3a4652);--yel:#ffd84a;--yelink:#101418;--good:light-dark(#0f7a43,#4fd18b);--warn:light-dark(#a15c00,#ffb547);--bad:light-dark(#b42318,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(22px,2.4vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.lede{font-size:17px;color:var(--mute);max-width:62ch;margin:0}
+.meta{font-size:13px;color:var(--mute);margin:0 0 18px}
+.top{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.key{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.key.hero{background:var(--yel);border-color:var(--yel);color:var(--yelink)}
+.key b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.key span{display:block;font-size:14px;margin-top:6px}
+.key small{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.key.hero small{color:#3d3a2a}
+.chartbox{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}
+.chartbox h3{font-size:16px;margin:0;font-weight:700}
+.chartbox p{font-size:13px;color:var(--mute);margin:2px 0 8px}
+.fig{position:relative;flex:1;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Manrope,system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.alt{background:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:700;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.up{color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent)}
+.flat{color:var(--warn);background:color-mix(in srgb,var(--warn) 16%,transparent)}
+.down{color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
+.two{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0 0 8px}
+blockquote{margin:8px 0;padding:10px 14px;border-left:3px solid var(--old);color:var(--ink);font-size:15px}
+ol.steps{margin:0;padding-left:22px}
+ol.steps li{margin-bottom:12px}
+ol.steps b{display:block}
+.who{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}.keys{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+
+<section class="band"><div class="wrap top">
+  <div>
+    <p class="meta">Reporte de avance SEO · compraenfabricas.com · 1 dic 2026 · punto de partida: 24 nov 2026</p>
+    <h1>Google ya tiene 41 páginas del sitio y nos muestra 3 veces más; las ventas todavía vienen de redes</h1>
+    <p class="lede">En una semana pasamos de 8 a 41 páginas indexadas y de 60 a 181 impresiones. ChatGPT ya no dice solo "precaución". Lo que falta para que Google traiga clientes: enlaces de otros sitios, reseñas fuera del sitio y el perfil de Google de JAICO.</p>
+    <div class="keys" id="keys"></div>
+  </div>
+  <div class="chartbox">
+    <h3>Impresiones en Google por día</h3>
+    <p>Del 10 al 29 nov 2026 (Search Console va 2 o 3 días atrasado). La línea marca el punto de partida del 24 nov.</p>
+    <div class="fig" id="fig"></div>
+    <div class="legend"><span><i style="background:var(--old)"></i>Antes del 24 nov</span><span><i style="background:var(--ink)"></i>Desde el 24 nov</span><span><i style="background:var(--yel);border-radius:50%"></i>Días con clics</span></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Antes y ahora</h2>
+  <p class="lede" style="margin-bottom:16px">Mismos indicadores medidos el 24 nov y el 1 dic. Periodo de 28 días: del 2 al 29 nov.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Indicador</th><th>24 nov</th><th>1 dic</th><th>Estado</th><th>Qué significa</th></tr></thead><tbody id="ledger"></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Ya salimos en 7 de 14 búsquedas importantes</h2>
+  <p class="lede" style="margin-bottom:16px">Revisado en Google México el 1 dic. Las posiciones cambian según quién busca y desde dónde; tómalas como referencia.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Búsqueda</th><th>Dónde salimos</th><th>La IA de Google nos menciona</th></tr></thead><tbody id="serp"></tbody></table></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Qué dicen las IAs de nosotros</h2>
+  <p class="lede" style="margin-bottom:16px">La página /quienes-somos ya cambió la respuesta. Lo que todas piden ahora es evidencia de fuera del sitio.</p>
+  <div class="two">
+    <div class="card"><h3>ChatGPT: "¿Es confiable compraenfabricas.com?"</h3>
+      <p><span class="chip down">24 nov</span> "Tendría precaución antes de pagarles."</p>
+      <p><span class="chip up">1 dic</span> Reconoce responsable legal, ubicación, pagos por Stripe, políticas públicas y opiniones.</p>
+      <blockquote>"Hay elementos positivos de legitimidad, pero todavía no hay suficiente evidencia externa… Yo empezaría con una compra pequeña."</blockquote>
+      <p class="note">Le falta: reseñas independientes y el registro en el Monitoreo de Tiendas Virtuales de PROFECO.</p>
+    </div>
+    <div class="card"><h3>La IA de Google: "es confiable compraenfabricas.com"</h3>
+      <p>Salimos <b>#1 con /quienes-somos</b> y <b>#2 con /opiniones</b>. La respuesta dice que es un negocio real del área de Monterrey, con responsable legal, showroom con cita y contenido del fundador.</p>
+      <blockquote>En contra: "reseñas externas limitadas".</blockquote>
+    </div>
+    <div class="card"><h3>Curso para importar de China en Monterrey</h3>
+      <p><span class="chip up">Google</span> #5 en la página 1, y la IA de Google nos recomienda: "ofrece clase en vivo… con entrega en Monterrey".</p>
+      <p><span class="chip down">ChatGPT y Perplexity</span> No nos mencionan. Recomiendan CSILO, YO IMPORTO y Consultek, que tienen perfil de Google Maps con calificación 4.7 y aparecen en Emagister.</p>
+    </div>
+    <div class="card"><h3>Perplexity: "¿Es confiable?"</h3>
+      <p><span class="chip down">Sin datos</span> "No puedo confirmar… los resultados disponibles no contienen información verificable sobre ese dominio." Ninguna de sus 10 fuentes es nuestra: todavía no nos tiene en su índice.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>Lo que no se movió y por qué</h2>
+    <ul id="stuck" style="padding-left:20px;margin:10px 0 0"></ul>
+  </div>
+  <div>
+    <h2>Problemas que encontramos</h2>
+    <ul id="issues" style="padding-left:20px;margin:10px 0 0"></ul>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Qué sigue, en orden</h2>
+  <p class="lede" style="margin-bottom:16px">Todo apunta a lo mismo: que otros sitios hablen de nosotros. Es lo que piden Google, ChatGPT y Perplexity.</p>
+  <ol class="steps" id="next"></ol>
+  <p class="note">Fuentes: Google Search Console y Google Analytics 4 (2 al 29 nov 2026), inspección de URLs del 27 nov, búsquedas manuales en google.com.mx, ChatGPT y Perplexity del 1 dic 2026. GA4 no tiene datos antes de noviembre, así que no hay comparación con octubre.</p>
+</div></section>
+
+<script>
+{
+const keys=[
+ {b:"8 → 41",s:"páginas indexadas en Google",m:"de 31 a 57 en el informe",hero:1},
+ {b:"60 → 181",s:"impresiones en 28 días",m:"3 veces más"},
+ {b:"14 → 22",s:"clics desde Google",m:"28 días"},
+ {b:"0 → 208",s:"acciones importantes medidas",m:"del 24 al 29 nov; 0 desde Google"}];
+document.getElementById('keys').innerHTML=keys.map(k=>`<div class="key${k.hero?' hero':''}"><b>${k.b}</b><span>${k.s}</span><small>${k.m}</small></div>`).join('');
+
+const ledger=[
+ ["Páginas indexadas","8 de 31","41 de 57","up","Google ya tiene las 13 páginas principales y 15 notas del blog. Faltan sobre todo cajas y categorías."],
+ ["Impresiones (28 días)","60","181","up","Google empezó a mostrarnos en búsquedas genéricas como \"importar de china a mexico\"."],
+ ["Clics (28 días)","14","22","up","Casi todos todavía vienen de gente que busca la marca."],
+ ["Posición media","7.4","35.7","flat","Bajó porque ahora salimos en búsquedas nuevas en posiciones de 70 a 90. Es normal al principio."],
+ ["Búsquedas visibles","2","15","up","13 contienen \"importar\", \"china\" o \"curso\"."],
+ ["Páginas con impresiones","9","27","up","El blog de cursos, cómo importar y fábrica directa son las que más aparecen."],
+ ["Visitas desde Google (GA4)","10 de 582","29 de 1,877","up","Más 2 desde Bing y 1 desde ChatGPT, que terminó en un apartado de caja."],
+ ["Acciones importantes","0","208","up","129 clics al pago, 52 a WhatsApp, 19 a la clase y 8 apartados, del 24 al 29 nov. Todas desde redes o directo."],
+ ["Enlaces de otros sitios","0","0","down","Es lo que más frena a Google y a las IAs."],
+ ["Advertencias en productos","13 de 13","13 de 16","flat","Las 3 cajas nuevas ya traen la política de devoluciones. Las 13 viejas se corrigen cuando Google las vuelva a leer."],
+ ["Reseñas","0 aprobadas","4","up","2 de la clase y 2 de electrónica, todas dentro del sitio. Hacen falta 5 de lo mismo para estrellas."],
+ ["ChatGPT: ¿confiable?","\"precaución\"","legítimo, falta evidencia externa","up","La página de quiénes somos funcionó; ahora pide reseñas de fuera."]];
+document.getElementById('ledger').innerHTML=ledger.map(r=>`<tr><td data-l="Indicador"><b>${r[0]}</b></td><td data-l="24 nov" class="n">${r[1]}</td><td data-l="1 dic" class="n"><b>${r[2]}</b></td><td data-l="Estado"><span class="chip ${r[3]}">${{up:'Mejoró',flat:'En camino',down:'Sin cambio'}[r[3]]}</span></td><td data-l="Qué significa">${r[4]}</td></tr>`).join('');
+
+const serp=[
+ ["compra en fábricas de china","#2 con la página de inicio (el #1 es nuestro Facebook)","Sí"],
+ ["es confiable compraenfabricas.com","#1 /quienes-somos · #2 /opiniones","Sí"],
+ ["eduardo hernández importaciones china","#1 nota del blog · #3 página de Eduardo","Sí"],
+ ["curso para importar de china monterrey","#5 página de Monterrey","Sí"],
+ ["cajas de electrónica de china para revender","#5 /productos","Sí (Instagram y TikTok)"],
+ ["clase para importar de china","Página 2 (#14), nota de cursos","No"],
+ ["comprar directo de fábrica en china","Página 2 (#14), nota de fábrica directa","No"],
+ ["curso para importar de china","No salimos todavía","No"],
+ ["cómo importar de china a méxico","No en las 3 primeras páginas (Search Console: posición ~70)","No"],
+ ["productos para importar de china","No salimos todavía","No"],
+ ["requisitos para importar de china a méxico","No salimos todavía","No"],
+ ["cuánto cuesta importar de china","No salimos todavía","No"],
+ ["cómo pagarle a un proveedor en china","No salimos todavía","No"],
+ ["joyería de mayoreo monterrey","No salimos, tampoco JAICO","No"]];
+document.getElementById('serp').innerHTML=serp.map(r=>{const ok=!/^No/.test(r[1]);const p2=/Página 2/.test(r[1]);return `<tr><td data-l="Búsqueda"><b>${r[0]}</b></td><td data-l="Dónde salimos"><span class="chip ${ok?(p2?'flat':'up'):'down'}">${ok?(p2?'Página 2':'Página 1'):'No sale'}</span> ${r[1]}</td><td data-l="IA de Google">${r[2]}</td></tr>`}).join('');
+
+const stuck=[
+ "<b>Enlaces de otros sitios: 0.</b> Ningún sitio externo nos enlaza todavía. Sin eso, Google nos pone en posiciones 70 a 90 en las búsquedas genéricas.",
+ "<b>Ventas desde Google: 0.</b> Las 29 visitas desde Google no terminaron en pago todavía. Es poco volumen; las ventas siguen viniendo de Facebook e Instagram (1,064 sesiones y 146 acciones).",
+ "<b>Reseñas fuera del sitio.</b> Google, ChatGPT y Perplexity dicen lo mismo: solo hay opiniones dentro de nuestro sitio.",
+ "<b>Búsquedas genéricas.</b> \"Cómo importar de China\", \"requisitos\" y \"cuánto cuesta\" tienen competidores grandes con años de antigüedad. Toma de 3 a 6 meses."];
+document.getElementById('stuck').innerHTML=stuck.map(x=>`<li style="margin-bottom:10px">${x}</li>`).join('');
+
+const issues=[
+ "<b>El perfil de Google de JAICO existe pero dice \"Cerrado permanentemente\".</b> Es una ficha vieja en Av. Ricardo Margáin 175, sin dueño (\"Reclamar este negocio\") y sin reseñas. Hay que reclamarla y corregirla en lugar de crear otra.",
+ "<b>Los videos de /quienes-somos tienen la fecha mal escrita para Google</b> (les falta la zona horaria). Se corrige en el sitio, y es un cambio pequeño.",
+ "<b>El panel de Eduardo sigue sin actualizarse solo</b> (última sincronización: 26 nov). La conexión de Search Console falta compartirla, y la de Analytics no es de lectura.",
+ "<b>Google todavía muestra más la home con http://</b> que con https://. Se corrige solo cuando la vuelva a leer.",
+ "<b>Las Recomendaciones de Facebook no están activas</b> en la página de 174 mil seguidores."];
+document.getElementById('issues').innerHTML=issues.map(x=>`<li style="margin-bottom:10px">${x}</li>`).join('');
+
+const next=[
+ ["Reclamar y corregir el perfil de Google de JAICO","Es lo que más pesa para salir en Monterrey y en Maps, y para que ChatGPT recomiende la clase como a CSILO y YO IMPORTO.","Eduardo"],
+ ["Pedir reseñas fuera del sitio","Google (en el perfil de JAICO) y Recomendaciones de Facebook, a los clientes que ya compraron. Meta: 10 reseñas en diciembre.","Equipo"],
+ ["Conseguir los primeros enlaces externos","Biografías de Instagram y Facebook, LinkedIn de Eduardo, YouTube, Skool, eduardohdz.com y joyeria.shop. Después, el plan de medios y pódcast.","Equipo y Eduardo"],
+ ["Publicar la clase en directorios de cursos","Emagister y similares: Perplexity y ChatGPT los usan como fuente para \"curso para importar de China en Monterrey\".","Equipo"],
+ ["Revisar el Monitoreo de Tiendas Virtuales de PROFECO","ChatGPT lo menciona como algo que buscaría. Ver si se puede aparecer ahí.","Eduardo"],
+ ["Arreglar los conectores del panel y la fecha de los videos","Para que el panel se actualice solo y Google lea bien los 8 videos.","Claude y Lovable"],
+ ["Indexar lo que falta y seguir con el blog","13 cajas y categorías, la nota de joyería de acero, /empieza-aqui y /logistica. Nuevos títulos en las notas que ya salen en posición 5 a 16.","Equipo blog"]];
+document.getElementById('next').innerHTML=next.map(n=>`<li><b>${n[0]}</b>${n[1]} <span class="who">· ${n[2]}</span></li>`).join('');
+
+const days=[10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29];
+const imp=[0,0,5,4,4,6,6,12,7,4,7,5,0,5,23,23,22,24,13,11];
+const clk=[0,0,1,1,1,1,4,1,3,0,0,2,0,3,1,1,0,0,3,0];
+const s=document.getElementById('fig');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;const L=34,R=10,T=26,B=28;const iw=W-L-R,ih=H-T-B;const max=25;const n=days.length;const bw=iw/n;const y=v=>T+ih-(v/max)*ih;
+let g='';[0,5,10,15,20,25].forEach(v=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+days.forEach((d,i)=>{const x=L+i*bw+bw*.15,w=bw*.7,after=d>=24;g+=`<rect x="${x}" y="${y(imp[i])}" width="${w}" height="${T+ih-y(imp[i])}" rx="2" fill="${after?'var(--ink)':'var(--old)'}"/>`;
+ if(clk[i])g+=`<circle cx="${x+w/2}" cy="${y(imp[i])-9}" r="${Math.min(7,3+clk[i])}" fill="var(--yel)" stroke="var(--bg)" stroke-width="1.5"/>`;
+ const step=W<520?3:2;if(i%step===0||d===24)g+=`<text x="${x+w/2}" y="${H-8}" text-anchor="middle">${d}</text>`});
+const bx=L+14*bw;g+=`<line x1="${bx}" x2="${bx}" y1="${T-14}" y2="${T+ih}" stroke="var(--ink)" stroke-dasharray="4 4"/><text x="${bx+6}" y="${T-6}" style="fill:var(--ink);font-weight:700">24 nov · punto de partida</text>`;
+s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Impresiones diarias en Google del 10 al 29 de noviembre">${g}</svg>`};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
