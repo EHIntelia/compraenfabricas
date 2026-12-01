@@ -8,7 +8,7 @@ Necesito que entres desde mi Chrome (ya tengo sesión iniciada) y cambies los li
 
 ## Qué link poner en cada lugar
 
-Todos llevan a `https://compraenfabricas.com/clase`. Solo cambia lo que va después del `?`. Usa `utm_campaign=organico` en todos: es fijo y no hay que cambiarlo después de cada clase.
+Todos llevan a la página de la clase. **Regla:** si el link va **dentro de un botón** de ManyChat (la persona solo ve el texto del botón), usa el link largo con UTM. Si el link **se ve** (bio, perfil, texto de un mensaje), usa el **link corto** (`/ig`, `/fb`, `/tiktok`, `/yt`, `/wa`): por dentro lleva la misma UTM. Usa `utm_campaign=organico` en todos: es fijo y no hay que cambiarlo después de cada clase.
 
 | Dónde | Link exacto |
 |---|---|
@@ -16,9 +16,11 @@ Todos llevan a `https://compraenfabricas.com/clase`. Solo cambia lo que va despu
 | ManyChat: mensaje que se manda cuando alguien comenta en **Instagram** | `https://compraenfabricas.com/clase?utm_source=instagram&utm_medium=organico&utm_campaign=organico&utm_content=manychat-comenta-ig` |
 | ManyChat: cualquier flujo de **WhatsApp** que mande el link de la clase (por ejemplo `china-bienvenida-v2`) | `https://compraenfabricas.com/clase?utm_source=whatsapp&utm_medium=organico&utm_campaign=organico&utm_content=manychat-NOMBRE-DEL-FLUJO` |
 | ManyChat: cualquier flujo de **Messenger** que mande el link de la clase | `https://compraenfabricas.com/clase?utm_source=messenger&utm_medium=organico&utm_campaign=organico&utm_content=manychat-NOMBRE-DEL-FLUJO` |
-| **Bio de Instagram** (o el link de la bio, si hay varios) | `https://compraenfabricas.com/clase?utm_source=instagram&utm_medium=bio&utm_campaign=organico` |
-| **Página de Facebook**: sitio web del perfil y botón de acción, solo si hoy apuntan a /clase | `https://compraenfabricas.com/clase?utm_source=facebook&utm_medium=bio&utm_campaign=organico` |
-| **Bio de TikTok** | `https://compraenfabricas.com/clase?utm_source=tiktok&utm_medium=bio&utm_campaign=organico` |
+| **Bio de Instagram** (o el link de la bio, si hay varios) | `https://compraenfabricas.com/ig` (link corto; por dentro lleva la UTM) |
+| **Página de Facebook**: sitio web del perfil y botón de acción, solo si hoy apuntan a /clase | `https://compraenfabricas.com/fb` |
+| **Bio de TikTok** | `https://compraenfabricas.com/tiktok` |
+| **Descripción del canal de YouTube** | `https://compraenfabricas.com/yt` |
+| Cualquier mensaje de **WhatsApp** donde el link va **escrito en el texto** (no en un botón) | `https://compraenfabricas.com/wa` |
 
 En `NOMBRE-DEL-FLUJO` pon el nombre del flujo en minúsculas, con guiones y sin acentos (ej. `manychat-china-bienvenida-v2`).
 
