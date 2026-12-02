@@ -2,7 +2,7 @@
 
 > **Antes de correrlo:**
 > 1. El método de pago de Meta ya está listo.
-> 2. Ya corriste el Prompt 1: las audiencias existen.
+> 2. Ya corriste el Prompt 1: las 7 audiencias existen.
 > 3. Descomprimiste `piezas-meta-dic.zip` en **Descargas/piezas-meta-dic/**.
 >
 > Copia todo lo de abajo en tu Claude Code con Chrome, con sesión iniciada en el **Administrador de anuncios de Meta**.
@@ -23,7 +23,7 @@ Necesito que desde mi Chrome (ya tengo sesión iniciada) armes **en borrador, si
 - Evento de conversión: **Iniciar pago** (`InitiateCheckout`). Si Meta ya muestra compras (Purchase) recientes y dejo cambiarlo a Compra, pregúntame antes.
 - Presupuesto **diario $200 MXN**. Inicio: **mañana 2 dic, 6:00 am** (hora de Ciudad de México). Fin: **sábado 12 dic, 10:30 am**.
 - Audiencia: **no** uses Advantage+ audiencia; usa la opción de audiencias propias o "originales".
-  - **Incluir:** `CF · Lista WhatsApp ManyChat`, `CF · Interacción Facebook 365d`, `CF · Interacción Instagram 365d`, `CF · Video 50% 365d`, `CF · Mensajes 365d` (si existe), `CF · Visitantes sitio 180d`, `CF · Visitantes clase 90d`.
+  - **Incluir:** `CF · Lista WhatsApp ManyChat`, `CF · Interacción Facebook 365d`, `CF · Interacción Instagram 365d`, `CF · Video 50% 365d`, `CF · Visitantes sitio 180d`.
   - **Excluir:** `CF · Compradores clase` y `CF · Compra Pixel 180d`.
   - Ubicación: **solo México**. Edad: **21 a 65**. Todos los géneros.
 - Ubicaciones: Advantage+ (automáticas), pero **quita Audience Network**.

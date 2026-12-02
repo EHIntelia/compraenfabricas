@@ -19,7 +19,7 @@ Necesito que desde mi Chrome (ya tengo sesión iniciada) prepares las audiencias
 4. Guarda el archivo en Descargas como `stripe-compradores-clase.csv`.
 
 ## Parte 3 · Crear las audiencias en Meta
-Administrador de anuncios → menú → **Audiencias** → **Crear audiencia** → **Audiencia personalizada**. Crea estas, con el nombre exacto:
+Administrador de anuncios → menú → **Audiencias** → **Crear audiencia** → **Audiencia personalizada**. Son 7: las primeras 5 juntas forman la audiencia **caliente** (gente que ya conoce a Eduardo) y las últimas 2 son para **excluir** a quienes ya compraron. Crea estas, con el nombre exacto:
 
 | Nombre | Fuente | Configuración |
 |---|---|---|
@@ -28,12 +28,10 @@ Administrador de anuncios → menú → **Audiencias** → **Crear audiencia** �
 | `CF · Interacción Facebook 365d` | Página de Facebook | Página "Compra en Fábricas de China" · Todas las personas que interactuaron · 365 días |
 | `CF · Interacción Instagram 365d` | Cuenta profesional de Instagram | Todas las personas que interactuaron · 365 días |
 | `CF · Video 50% 365d` | Video | Personas que vieron al menos el 50 % · todos los videos de la página y de Instagram · 365 días |
-| `CF · Mensajes 365d` | Página de Facebook | Personas que enviaron un mensaje a la página · 365 días |
 | `CF · Visitantes sitio 180d` | Sitio web (Pixel "Compra en fabricas" 2025163421539121) | Todos los visitantes · 180 días |
-| `CF · Visitantes clase 90d` | Sitio web (mismo Pixel) | Personas que visitaron páginas cuya URL **contiene** `/clase` · 90 días |
 | `CF · Compra Pixel 180d` | Sitio web (mismo Pixel) | Evento **Purchase** · 180 días (puede quedar vacía por ahora; es normal) |
 
-Si alguna fuente no aparece (por ejemplo, "Mensajes"), no la inventes: anótala como "no disponible".
+Si alguna fuente no aparece, no la inventes: anótala como "no disponible".
 
 ## Reglas (importante)
 - **Si Meta te pide aceptar los Términos de audiencias personalizadas o de listas de clientes, detente y pregúntame.** Yo los acepto.
