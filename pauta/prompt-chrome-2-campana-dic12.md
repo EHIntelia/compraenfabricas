@@ -3,7 +3,8 @@
 > **Antes de correrlo:**
 > 1. El método de pago de Meta ya está listo.
 > 2. Ya corriste el Prompt 1: las 7 audiencias existen.
-> 3. Descomprimiste `piezas-meta-dic.zip` en **Descargas/piezas-meta-dic/**.
+> 3. Ya corriste el Prompt 3: la respuesta automática a comentarios de Facebook está activa.
+> 4. Descomprimiste `piezas-meta-dic.zip` en **Descargas/piezas-meta-dic/**.
 >
 > Copia todo lo de abajo en tu Claude Code con Chrome, con sesión iniciada en el **Administrador de anuncios de Meta**.
 
