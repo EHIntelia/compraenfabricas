@@ -474,7 +474,7 @@ F_EMPRENDE = f"{BANCO}/archivo-4/grok-image-34e32bf3-efff-4e33-8c7f-0830f0ccbf62
 F_TIENDA = f"{BANCO}/archivo-3/grok-image-795529e4-ab4f-40f5-a04f-9657bd7e09be.jpg"
 F_FABRICA = f"{BANCO}/archivo-3/grok-image-f37e1f30-5fc9-4159-997d-61d41b34efc9.jpg"
 F_REVISA = f"{BANCO}/archivo-4/grok-image-14c4c300-56a5-4d2d-9eb8-a47e7b54c52c.jpg"
-F_CAJAS = f"{BANCO}/archivo-4/grok-image-98b12fbd-fa03-4f5a-bcbf-b0f73b2e8b72.jpg"
+F_CAJAS = f"{BANCO}/archivo-4/grok-image-5acf77fc-d231-4145-8633-ee55cd539e86.jpg"
 IMG = os.path.join(ROOT, "img")
 
 
@@ -514,8 +514,8 @@ def cv3b(f):
   <div style="font-size:28px;font-weight:700;color:#C2410C">"CREO QUE NECESITO MUCHO DINERO"</div>
   <div class="h" style="font-size:64px;margin-top:16px">No necesitas un contenedor</div>
 </div>
-<div style="position:absolute;left:50%;transform:translateX(-50%);top:330px;width:880px;height:520px;border-radius:36px;background:url('{fondo}') center/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)"></div>
-<div style="position:absolute;right:120px;top:600px;transform:rotate(-5deg);background:linear-gradient(135deg,#F97316,#EA580C);color:#fff;border-radius:30px;padding:24px 44px;text-align:center;box-shadow:0 20px 50px rgba(234,88,12,.4)">
+<div style="position:absolute;left:50%;transform:translateX(-50%);top:330px;width:880px;height:520px;border-radius:36px;background:url('{fondo}') 30% 55%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)"></div>
+<div style="position:absolute;right:110px;top:600px;transform:rotate(-5deg);background:linear-gradient(135deg,#F97316,#EA580C);color:#fff;border-radius:30px;padding:24px 44px;text-align:center;box-shadow:0 20px 50px rgba(234,88,12,.4)">
   <div class="h" style="font-size:150px;line-height:.9">$31</div>
   <div style="font-size:28px;font-weight:700;margin-top:6px">por bocina, puesta en México</div>
 </div>
