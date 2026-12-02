@@ -467,16 +467,99 @@ def cv6(f):
   <div class="cta" style="font-size:38px;padding:26px 60px;margin-top:34px">Aparta tu lugar · $990</div>
 </div>""")
 
+
+# ======== v3 (2 dic): carrusel con fotos ========
+BANCO = f"file://{DS}/photos/banco"
+F_EMPRENDE = f"{BANCO}/archivo-4/grok-image-34e32bf3-efff-4e33-8c7f-0830f0ccbf62.jpg"
+F_TIENDA = f"{BANCO}/archivo-3/grok-image-795529e4-ab4f-40f5-a04f-9657bd7e09be.jpg"
+F_FABRICA = f"{BANCO}/archivo-3/grok-image-f37e1f30-5fc9-4159-997d-61d41b34efc9.jpg"
+F_REVISA = f"{BANCO}/archivo-4/grok-image-14c4c300-56a5-4d2d-9eb8-a47e7b54c52c.jpg"
+F_CAJAS = f"{BANCO}/archivo-4/grok-image-98b12fbd-fa03-4f5a-bcbf-b0f73b2e8b72.jpg"
+IMG = os.path.join(ROOT, "img")
+
+
+def _prod(nombre, archivo):
+    ruta = os.path.join(IMG, archivo)
+    if os.path.exists(ruta):
+        return f'<div style="background:#fff;border:2px solid #F3DDCF;border-radius:28px;overflow:hidden;text-align:center"><div style="height:190px;background:url(\'file://{ruta}\') center/cover"></div><div style="padding:14px;font-size:30px;font-weight:700">{nombre}</div></div>'
+    return f'<div style="background:#fff;border:2px solid #F3DDCF;border-radius:28px;padding:30px 18px;font-size:34px;font-weight:700;text-align:center">{nombre}</div>'
+
+
+def cv1b(f):
+    foto = lambda url, et, pos: f'<div style="position:relative;width:440px;height:420px;border-radius:32px;background:url(\'{url}\') {pos}/cover;box-shadow:0 18px 40px rgba(26,26,26,.16)"><span style="position:absolute;left:50%;transform:translateX(-50%);bottom:18px;background:#fff;border-radius:999px;padding:12px 24px;font-size:28px;font-weight:700;white-space:nowrap">{et}</span></div>'
+    return _c(f, 1, f"""
+<div style="position:absolute;left:60px;right:60px;top:135px;text-align:center">
+  <div class="h" style="font-size:74px">¿Quieres poner tu negocio<br><span class="g">o hacer crecer el que tienes?</span></div>
+</div>
+<div style="position:absolute;left:0;right:0;top:370px;display:flex;justify-content:center;gap:28px">{foto(F_EMPRENDE,"Quiero empezar","60% 40%")}{foto(F_TIENDA,"Ya tengo negocio","50% 40%")}</div>
+<div style="position:absolute;left:70px;right:70px;top:830px;text-align:center;font-size:36px;font-weight:700">Todo empieza igual: <span class="g">comprarle directo a la fábrica.</span></div>""", bg="#FFEDD5")
+
+
+def cv2b(f):
+    tiles = "".join(_prod(n, a) for n, a in [("Lentes con IA", "lentes-ia.jpg"), ("Relojes inteligentes", "smartwatch.jpg"), ("Consolas", "consola.jpg"), ("Drones", "dron.jpg")])
+    return _c(f, 2, f"""
+<div style="position:absolute;left:70px;right:70px;top:140px;text-align:center">
+  <div style="font-size:28px;font-weight:700;color:#C2410C">"QUIERO EMPRENDER, PERO NO SÉ QUÉ VENDER"</div>
+  <div class="h" style="font-size:64px;margin-top:16px">Vende lo que <span class="g">todavía no llega a México</span></div>
+</div>
+<div style="position:absolute;left:150px;right:150px;top:360px;display:grid;grid-template-columns:1fr 1fr;gap:18px">{tiles}</div>
+<div style="position:absolute;left:70px;right:70px;top:905px;text-align:center;font-size:26px;color:#6B6B6B">Te enseño a encontrar la fábrica de cada producto.</div>""", bg="#fff")
+
+
+def cv3b(f):
+    bocina = os.path.join(IMG, "bocina.jpg")
+    fondo = f"file://{bocina}" if os.path.exists(bocina) else F_CAJAS
+    return _c(f, 3, f"""
+<div style="position:absolute;left:70px;right:70px;top:140px;text-align:center">
+  <div style="font-size:28px;font-weight:700;color:#C2410C">"CREO QUE NECESITO MUCHO DINERO"</div>
+  <div class="h" style="font-size:64px;margin-top:16px">No necesitas un contenedor</div>
+</div>
+<div style="position:absolute;left:50%;transform:translateX(-50%);top:330px;width:880px;height:520px;border-radius:36px;background:url('{fondo}') center/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)"></div>
+<div style="position:absolute;right:120px;top:600px;transform:rotate(-5deg);background:linear-gradient(135deg,#F97316,#EA580C);color:#fff;border-radius:30px;padding:24px 44px;text-align:center;box-shadow:0 20px 50px rgba(234,88,12,.4)">
+  <div class="h" style="font-size:150px;line-height:.9">$31</div>
+  <div style="font-size:28px;font-weight:700;margin-top:6px">por bocina, puesta en México</div>
+</div>
+<div style="position:absolute;left:90px;right:90px;top:888px;text-align:center;font-size:32px;color:#6B6B6B">Hay fábricas que te venden por caja, no por contenedor.</div>""")
+
+
+def cv4b(f):
+    def caja(t, gris):
+        st = "background:#EEE6E0;color:#8A7F78;text-decoration:line-through" if gris else "background:linear-gradient(90deg,#F97316,#EA580C);color:#fff"
+        return f'<div style="{st};border-radius:16px;padding:14px 20px;font-size:28px;font-weight:700;white-space:nowrap">{t}</div>'
+    fl = '<span style="font-size:32px;color:#C9B8AC;font-weight:700">→</span>'
+    return _c(f, 4, f"""
+<div style="position:absolute;left:70px;right:70px;top:140px;text-align:center">
+  <div style="font-size:28px;font-weight:700;color:#C2410C">"YA TENGO NEGOCIO, PERO COMPRO CARO"</div>
+  <div class="h" style="font-size:64px;margin-top:16px">Que la ganancia <span class="g">se quede contigo</span></div>
+</div>
+<div style="position:absolute;left:50%;transform:translateX(-50%);top:345px;width:900px;height:430px;border-radius:36px;background:url('{F_FABRICA}') center/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)">
+  <span style="position:absolute;left:24px;top:24px;background:#fff;border-radius:999px;padding:12px 24px;font-size:28px;font-weight:700">Fábrica en China</span>
+</div>
+<div style="position:absolute;left:0;right:0;top:820px;display:flex;justify-content:center;align-items:center;gap:12px">{caja("Fábrica",0)}{fl}{caja("Intermediario",1)}{fl}{caja("Revendedor",1)}{fl}{caja("Tu negocio",0)}</div>
+<div style="position:absolute;left:90px;right:90px;top:930px;text-align:center;font-size:30px;color:#6B6B6B">Compra directo y deja de pagarle de más a otros.</div>""", bg="#fff")
+
+
+def cv5b(f):
+    items = ["¿Es fábrica o es otro intermediario?", "¿Cómo le pago sin arriesgar mi dinero?", "¿Cómo llega mi mercancía a México?"]
+    lista = "".join(f'<div style="display:flex;align-items:center;gap:20px;background:#fff;border:2px solid #F3DDCF;border-radius:22px;padding:18px 24px;font-size:31px;font-weight:700;text-align:left"><span style="flex:0 0 50px;height:50px;border-radius:14px;background:linear-gradient(135deg,#F97316,#EA580C);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center">✓</span>{t}</div>' for t in items)
+    return _c(f, 5, f"""
+<div style="position:absolute;left:70px;right:70px;top:140px;text-align:center">
+  <div style="font-size:28px;font-weight:700;color:#C2410C">"ME DA MIEDO QUE ME ESTAFEN"</div>
+  <div class="h" style="font-size:60px;margin-top:16px">Lo que reviso antes <span class="g">de pagarle a un proveedor</span></div>
+</div>
+<div style="position:absolute;left:50%;transform:translateX(-50%);top:345px;width:900px;height:290px;border-radius:32px;background:url('{F_REVISA}') 50% 35%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)"></div>
+<div style="position:absolute;left:110px;right:110px;top:670px;display:flex;flex-direction:column;gap:14px">{lista}</div>""")
+
 PIEZAS = [
     ("meta-caliente-3A-feed", lambda f: e3a2(f, 1080, 1350)),
     ("meta-caliente-3A-story", lambda f: e3a2(f, 1080, 1920)),
     ("meta-caliente-3B-feed", lambda f: e3b2(f, 1080, 1350)),
     ("meta-caliente-3B-story", lambda f: e3b2(f, 1080, 1920)),
-    ("meta-caliente-carrusel-1", cv1),
-    ("meta-caliente-carrusel-2", cv2),
-    ("meta-caliente-carrusel-3", cv3),
-    ("meta-caliente-carrusel-4", cv4),
-    ("meta-caliente-carrusel-5", cv5),
+    ("meta-caliente-carrusel-1", cv1b),
+    ("meta-caliente-carrusel-2", cv2b),
+    ("meta-caliente-carrusel-3", cv3b),
+    ("meta-caliente-carrusel-4", cv4b),
+    ("meta-caliente-carrusel-5", cv5b),
     ("meta-caliente-carrusel-6", cv6),
     ("video-tarjeta-final-1", tarjeta_final),
     ("video-letrero", letrero),
