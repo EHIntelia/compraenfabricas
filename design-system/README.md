@@ -24,13 +24,18 @@ No se copió `uploads/` del artefacto: son los mismos archivos que ya están en 
 
 ## Fotos de producto · `artefacto/assets/photos/productos/`
 
-Fotos tipo catálogo de proveedor (generadas con Grok), 2:3, 1152×1728, fondo liso de color, sin verde (sirven sobre chroma key). Producto genérico, no material de la marca.
+Fotos tipo catálogo de proveedor (generadas con Grok). Las primeras tres son 2:3, 1152×1728; las de tecnología (dic 2026) son 1:1, 1408×1408, fondo liso de color, sin verde (sirven sobre chroma key). Producto genérico, no material de la marca.
 
 | Archivo | Producto | Fondo | Usada en |
 |---|---|---|---|
 | `peluche-oso-mono-rojo.jpg` | Oso de peluche café con moño rojo | durazno `#FEF3E2` | Proveedores China (chroma) · card 1 |
 | `sudadera-roja-capucha.jpg` | Sudadera roja con capucha, sin estampado | rosa `#FFE4E6` | Proveedores China (chroma) · card 3 |
 | `silla-oficina-malla-negra.jpg` | Silla de oficina negra de malla | lila `#E0E7FF` | Proveedores China (chroma) · card 5 |
+| `lentes-ia-fondo-durazno.jpg` | Lentes con IA (cámara en el marco) | durazno claro | Carrusel DIC · tarjeta 2 |
+| `smartwatch-fondo-durazno.jpg` | Reloj inteligente pantalla cuadrada | durazno claro | Carrusel DIC · tarjeta 2 |
+| `consola-fondo-durazno.jpg` | Consola portátil blanca y naranja | durazno claro | Carrusel DIC · tarjeta 2 |
+| `dron-fondo-durazno.jpg` | Dron plegable gris | durazno claro | Carrusel DIC · tarjeta 2 |
+| `bocina-sobre-caja-kraft.jpg` | Bocina gris sobre caja kraft con cinta naranja | escena (bodega) | Carrusel DIC · tarjeta 3 |
 
 ### Prompt base (Grok, formato 2:3 Póster)
 
