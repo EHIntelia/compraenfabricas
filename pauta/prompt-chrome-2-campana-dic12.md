@@ -46,32 +46,44 @@ Para todos:
 - Imágenes, con **personalización por ubicación**: feed → `Descargas/piezas-meta-dic/meta-caliente-3A-feed.png`; historias y reels → `meta-caliente-3A-story.png`.
 - Texto principal:
 ```
-Ves muchos "expertos en China" y no sabes a quién creerle.
+¿Quieres comprar en China pero te da miedo mandar tu dinero y que no llegue nada?
 
-Eduardo tiene 49 años y lleva más de 26 importando de China. Tiene 5 negocios propios y equipo en China. Pasó por dos bancarrotas y se levantó. No te va a vender humo, porque ya le costó caro aprender.
+Es normal. Yo empecé igual: hace 26 años le mandé dinero prestado a un proveedor que no conocía.
 
-En la clase en vivo te enseña su proceso para comprar directo de fábrica y le haces tus preguntas ahí mismo. Pago seguro con tarjeta.
+Hoy le compro directo a las fábricas para mis 5 negocios y he ayudado a más de 300 empresas y emprendedores a hacerlo.
 
-📅 Sábado 12 de diciembre · 11 am (CDMX) · $990 MXN. Toca el botón.
+En mi clase en vivo te enseño:
+✅ Cómo saber si es fábrica de verdad o un intermediario
+✅ Cómo pagar sin arriesgar tu dinero
+✅ Cómo traer tu mercancía a México
+
+Te llevas la grabación y 5 proveedores de regalo.
+
+📅 Sábado 12 de diciembre · 11 am (CDMX) · $990
+👉 Aparta tu lugar en el botón.
 ```
-- Titular: `26 años comprando en China`
-- Descripción: `Clase en vivo · incluye grabación`
+- Titular: `Compra en China sin que te estafen`
+- Descripción: `Clase en vivo · sáb 12 dic`
 - URL: `https://compraenfabricas.com/clase?utm_source=meta&utm_medium=paid&utm_campaign=clase12d&utm_content=DIC-CA-E3A`
 
 ### Anuncio 3 · `DIC-CA-E3B` (imagen)
 - Feed → `meta-caliente-3B-feed.png`; historias y reels → `meta-caliente-3B-story.png`.
 - Texto principal:
 ```
-"Lo veo después" es lo que más negocios ha frenado. Pasa diciembre, pasa enero, y sigues comprándole al intermediario.
+Cuando compras tu mercancía aquí, le pagas de más a alguien.
 
-Eduardo da esta clase en vivo pocas veces. La de diciembre es este sábado.
+Ese alguien es el intermediario: le compra a la fábrica en China y te lo revende más caro.
 
-Te llevas la grabación, plantillas y 5 proveedores de regalo, para que empieces el año ya con un plan.
+Yo llevo 26 años comprándole directo a la fábrica. Este sábado te enseño cómo hacerlo, paso a paso y en vivo.
 
-📅 Sábado 12 de diciembre · 11 am (CDMX) · $990 MXN. Toca el botón.
+📅 Sábado 12 de diciembre · 11 am (CDMX)
+💰 $990 · incluye la grabación y 5 proveedores de regalo
+⚠️ Si no es este sábado, la siguiente clase es hasta el 16 de enero.
+
+👉 Aparta tu lugar en el botón.
 ```
-- Titular: `Este sábado 12 de diciembre`
-- Descripción: `Clase en vivo con Eduardo`
+- Titular: `Deja de comprarle caro al intermediario`
+- Descripción: `Clase en vivo · sáb 12 dic`
 - URL: `https://compraenfabricas.com/clase?utm_source=meta&utm_medium=paid&utm_campaign=clase12d&utm_content=DIC-CA-E3B`
 
 ### Anuncio 4 · `DIC-CA-C` (carrusel, 6 tarjetas)
@@ -79,24 +91,30 @@ Te llevas la grabación, plantillas y 5 proveedores de regalo, para que empieces
 - **Apaga** "Mostrar automáticamente las tarjetas con mejor rendimiento primero" (el orden importa).
 - Texto principal:
 ```
-$990 es dinero, y quieres saber qué te llevas antes de pagar.
+¿Quieres poner tu propio negocio? ¿O ya tienes uno y quieres comprar más barato?
 
-Esto es lo que incluye: clase en vivo con Eduardo (26 años importando), grabación para repasarla, plantillas para tus primeras compras y 5 proveedores de regalo: 2 de electrónica y 3 de surtido general de Yiwu.
+Las dos cosas empiezan igual: comprarle directo a la fábrica en China, sin intermediarios.
 
-Un solo error comprando a ciegas cuesta más que la clase.
+Yo llevo 26 años haciéndolo. En mi clase en vivo te enseño:
+✅ Cómo encontrar la fábrica de lo que quieres vender
+✅ Cómo pagar sin que te estafen
+✅ Cómo traer tu mercancía a México
 
-📅 Sábado 12 de diciembre · 11 am (CDMX) · $990 MXN. Toca el botón.
+Te llevas la grabación y 5 proveedores de regalo.
+
+📅 Sábado 12 de diciembre · 11 am (CDMX) · $990
+👉 Desliza y aparta tu lugar.
 ```
 - Titular y descripción de cada tarjeta:
 
 | Tarjeta | Titular | Descripción |
 |---|---|---|
-| 1 | Clase en vivo · $990 | Este sábado 12 dic |
-| 2 | Clase en vivo con Eduardo | 26 años importando |
-| 3 | Queda grabada | Repásala cuando quieras |
-| 4 | Plantillas incluidas | Para tus primeras compras |
-| 5 | 5 proveedores de regalo | 2 electrónica · 3 Yiwu |
-| 6 | Aparta tu lugar | Sábado 12 dic · 11 am |
+| 1 | Clase en vivo · sáb 12 dic | Para emprender o crecer |
+| 2 | ¿No sabes qué vender? | Lo que aún no llega a México |
+| 3 | Empieza sin contenedor | Hay fábricas que venden por caja |
+| 4 | Compra directo de fábrica | Sin intermediarios |
+| 5 | Compra sin que te estafen | Lo que reviso antes de pagar |
+| 6 | Aparta tu lugar · $990 | Sábado 12 dic · 11 am |
 
 - La misma URL en todas las tarjetas: `https://compraenfabricas.com/clase?utm_source=meta&utm_medium=paid&utm_campaign=clase12d&utm_content=DIC-CA-C`
 

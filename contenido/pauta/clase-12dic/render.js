@@ -7,7 +7,7 @@ const SRC = path.resolve(process.argv[2]), OUT = path.resolve(process.argv[3]);
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await chromium.launch();
   for (const f of fs.readdirSync(SRC).filter(n => n.endsWith('.html')).sort()) {
-    const page = await browser.newPage({ viewport: { width: 1080, height: 2000 }, deviceScaleFactor: 1 });
+    const page = await browser.newPage({ viewport: { width: 1080, height: 2000 }, deviceScaleFactor: Number(process.env.ESCALA || 2) });
     await page.goto('file://' + path.join(SRC, f));
     await page.waitForLoadState('networkidle');
     const el = await page.$('.p');
