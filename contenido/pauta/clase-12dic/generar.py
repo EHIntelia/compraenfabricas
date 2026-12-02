@@ -572,11 +572,12 @@ def e3b3(f, w, h):
     return doc(w, h, f"""
 {_logo_c(top)}
 <div style="position:absolute;left:60px;right:60px;top:{top+95}px;text-align:center">
-  <div class="h" style="font-size:{90 if st else 78}px">Deja de comprarle<br><span class="g">caro al intermediario</span></div>
-  <div style="font-size:{36 if st else 32}px;color:#6B6B6B;margin-top:18px">Aprende a comprar directo de fábrica en China</div>
+  <div class="h" style="font-size:{64 if st else 58}px">Tu proveedor le compra a China.</div>
+  <div class="h g" style="font-size:{96 if st else 86}px;margin-top:6px">Tú también puedes.</div>
+  <div style="font-size:{34 if st else 30}px;color:#6B6B6B;margin-top:16px">Aprende a comprarle directo a la fábrica, sin pagar de más</div>
 </div>
 <div style="position:absolute;left:60px;right:60px;top:{ph_top}px;height:{ph_h}px;border-radius:34px;background:url('{F_TIENDA2}') 50% 40%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)">
-  <div style="position:absolute;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.94);border-radius:20px;padding:14px 10px;display:flex;justify-content:center;align-items:center;gap:8px">{paso("Fábrica")}{fl}{paso("Intermediario",True)}{fl}{paso("Revendedor",True)}{fl}{paso("Tú pagas de más",final=True)}</div>
+  <div style="position:absolute;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.94);border-radius:20px;padding:14px 10px;display:flex;justify-content:center;align-items:center;gap:8px">{paso("Fábrica en China")}{fl}{paso("Mayorista",True)}{fl}{paso("Tu proveedor",True)}{fl}{paso("Tú pagas más",final=True)}</div>
 </div>
 <div class="card" style="position:absolute;left:50%;transform:translateX(-50%);top:{ph_top+ph_h+30}px;width:900px;text-align:center;padding:{30 if st else 24}px 30px;box-shadow:0 18px 44px rgba(26,26,26,.10)">
   <div style="font-size:{26 if st else 24}px;font-weight:700;color:#C2410C;letter-spacing:.08em">CLASE EN VIVO CON EDUARDO</div>

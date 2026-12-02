@@ -70,9 +70,9 @@ Te llevas la grabación y 5 proveedores de regalo.
 - Feed → `meta-caliente-3B-feed.png`; historias y reels → `meta-caliente-3B-story.png`.
 - Texto principal:
 ```
-Cuando compras tu mercancía aquí, le pagas de más a alguien.
+Mucho de lo que vendes viene de China.
 
-Ese alguien es el intermediario: le compra a la fábrica en China y te lo revende más caro.
+Tu proveedor lo compra allá, le sube el precio y te lo vende a ti. Y muchas veces a él también se lo vendió alguien más.
 
 Yo llevo 26 años comprándole directo a la fábrica. Este sábado te enseño cómo hacerlo, paso a paso y en vivo.
 
@@ -82,7 +82,7 @@ Yo llevo 26 años comprándole directo a la fábrica. Este sábado te enseño c�
 
 👉 Aparta tu lugar en el botón.
 ```
-- Titular: `Deja de comprarle caro al intermediario`
+- Titular: `Cómprale directo a la fábrica`
 - Descripción: `Clase en vivo · sáb 12 dic`
 - URL: `https://compraenfabricas.com/clase?utm_source=meta&utm_medium=paid&utm_campaign=clase12d&utm_content=DIC-CA-E3B`
 
