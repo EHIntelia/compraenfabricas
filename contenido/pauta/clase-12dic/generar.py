@@ -550,11 +550,49 @@ def cv5b(f):
 <div style="position:absolute;left:50%;transform:translateX(-50%);top:345px;width:900px;height:290px;border-radius:32px;background:url('{F_REVISA}') 50% 35%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)"></div>
 <div style="position:absolute;left:110px;right:110px;top:670px;display:flex;flex-direction:column;gap:14px">{lista}</div>""")
 
+
+# ======== v4: 3B con foto de tienda ========
+F_TIENDA2 = f"{BANCO}/archivo-3/grok-image-c99c9f34-d5b4-4a42-8116-f71c3e589d8a.jpg"
+
+
+def e3b3(f, w, h):
+    st = h == 1920
+    top = 260 if st else 60
+    ph_top = top + (390 if st else 360)
+    ph_h = 480 if st else 470
+    def paso(t, tachado=False, final=False):
+        if final:
+            est = "background:#FFEDD5;color:#C2410C;border:2px solid #F97316"
+        elif tachado:
+            est = "background:#EEE6E0;color:#8A7F78;text-decoration:line-through"
+        else:
+            est = "background:#fff;color:#1A1A1A;border:2px solid #F3DDCF"
+        return f'<span style="{est};border-radius:14px;padding:10px 16px;font-size:{26 if st else 24}px;font-weight:700;white-space:nowrap">{t}</span>'
+    fl = '<span style="font-size:28px;color:#8A7F78;font-weight:700">→</span>'
+    return doc(w, h, f"""
+{_logo_c(top)}
+<div style="position:absolute;left:60px;right:60px;top:{top+95}px;text-align:center">
+  <div class="h" style="font-size:{90 if st else 78}px">Deja de comprarle<br><span class="g">caro al intermediario</span></div>
+  <div style="font-size:{36 if st else 32}px;color:#6B6B6B;margin-top:18px">Aprende a comprar directo de fábrica en China</div>
+</div>
+<div style="position:absolute;left:60px;right:60px;top:{ph_top}px;height:{ph_h}px;border-radius:34px;background:url('{F_TIENDA2}') 50% 40%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)">
+  <div style="position:absolute;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.94);border-radius:20px;padding:14px 10px;display:flex;justify-content:center;align-items:center;gap:8px">{paso("Fábrica")}{fl}{paso("Intermediario",True)}{fl}{paso("Revendedor",True)}{fl}{paso("Tú pagas de más",final=True)}</div>
+</div>
+<div class="card" style="position:absolute;left:50%;transform:translateX(-50%);top:{ph_top+ph_h+30}px;width:900px;text-align:center;padding:{30 if st else 24}px 30px;box-shadow:0 18px 44px rgba(26,26,26,.10)">
+  <div style="font-size:{26 if st else 24}px;font-weight:700;color:#C2410C;letter-spacing:.08em">CLASE EN VIVO CON EDUARDO</div>
+  <div class="h" style="font-size:{58 if st else 52}px;margin-top:8px;white-space:nowrap">Sábado {f['dia']} de {f['larga'].split(' de ')[-1]} · 11 am</div>
+  <div style="font-size:{28 if st else 25}px;color:#6B6B6B;margin-top:8px">Incluye grabación + 5 proveedores de regalo</div>
+</div>
+<div style="position:absolute;left:60px;right:60px;bottom:{380 if st else 50}px;text-align:center">
+  <div class="cta" style="font-size:{38 if st else 34}px;padding:{26 if st else 22}px 64px">Aparta tu lugar · $990</div>
+  <div style="font-size:{24 if st else 22}px;color:#6B6B6B;margin-top:14px">{'La siguiente clase es hasta el 16 de enero' if f['dia']=='12' else 'Cupo en vivo'}</div>
+</div>""")
+
 PIEZAS = [
     ("meta-caliente-3A-feed", lambda f: e3a2(f, 1080, 1350)),
     ("meta-caliente-3A-story", lambda f: e3a2(f, 1080, 1920)),
-    ("meta-caliente-3B-feed", lambda f: e3b2(f, 1080, 1350)),
-    ("meta-caliente-3B-story", lambda f: e3b2(f, 1080, 1920)),
+    ("meta-caliente-3B-feed", lambda f: e3b3(f, 1080, 1350)),
+    ("meta-caliente-3B-story", lambda f: e3b3(f, 1080, 1920)),
     ("meta-caliente-carrusel-1", cv1b),
     ("meta-caliente-carrusel-2", cv2b),
     ("meta-caliente-carrusel-3", cv3b),
