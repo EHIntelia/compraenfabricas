@@ -572,9 +572,9 @@ def e3b3(f, w, h):
     return doc(w, h, f"""
 {_logo_c(top)}
 <div style="position:absolute;left:60px;right:60px;top:{top+95}px;text-align:center">
-  <div class="h" style="font-size:{64 if st else 58}px">Tu proveedor le compra a China.</div>
-  <div class="h g" style="font-size:{96 if st else 86}px;margin-top:6px">Tú también puedes.</div>
-  <div style="font-size:{34 if st else 30}px;color:#6B6B6B;margin-top:16px">Aprende a comprarle directo a la fábrica, sin pagar de más</div>
+  <div class="h" style="font-size:64px;white-space:nowrap">Lo que vendes viene de China.</div>
+  <div class="h g" style="font-size:{100 if st else 90}px;margin-top:6px">Cómpralo directo.</div>
+  <div style="font-size:{36 if st else 32}px;color:#6B6B6B;margin-top:16px">Te enseño cómo hacerlo, paso a paso.</div>
 </div>
 <div style="position:absolute;left:60px;right:60px;top:{ph_top}px;height:{ph_h}px;border-radius:34px;background:url('{F_TIENDA2}') 50% 40%/cover;box-shadow:0 18px 44px rgba(26,26,26,.16)">
   <div style="position:absolute;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.94);border-radius:20px;padding:14px 10px;display:flex;justify-content:center;align-items:center;gap:8px">{paso("Fábrica en China")}{fl}{paso("Mayorista",True)}{fl}{paso("Tu proveedor",True)}{fl}{paso("Tú pagas más",final=True)}</div>
