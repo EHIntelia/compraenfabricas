@@ -24,6 +24,9 @@ Opcional en el JSON:
 - Con **una sola opción de envío** el apartado se llama "Tu envío" y la columna "Monto".
 - `titulo`: el encabezado es "Acuerdo de compra" (así se llama el documento; no usar "nota de compra").
 - `politicas`: por defecto el acuerdo lleva la sección 5 "Políticas de envío y devoluciones" con las políticas de compraenfabricas.com/politicas-envio-devoluciones. Si cambian en la página, actualiza `POLITICAS` en `generar.py`.
+- `recoger`: `{"lugar": "...", "texto": "..."}` para entregas en bodega (Monterrey): quita la sección de envío y la fila del envío, la sección 2 se llama "Tu entrega" y las políticas, "Políticas de entrega y devoluciones".
+- `anticipo_pagado`: monto que el cliente ya pagó; agrega "Anticipo recibido" y "Resta por pagar" bajo el total.
+- `politicas`: lista de `["Título", "Texto"]` para cambiar las políticas en un caso especial (por ejemplo, entrega en bodega).
 - Sello: sale siempre. Usa `assets/sello-oficial.png` si existe; si no, el sello naranja del design system (`design-system/artefacto/assets/sellos/sello-directo-de-fabrica.png`).
 - `apartado`: `{"porcentaje": 20, "monto": 315, "dias": 7}` agrega el pago para apartar y el resto + envío, con el plazo para liquidar.
 

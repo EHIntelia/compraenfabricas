@@ -44,7 +44,12 @@ def m(x):
 def generar(d):
     p = d["producto"]
     total_merc = round(p["piezas"] * p["precio_pieza"], 2)
+    recoger = d.get("recoger")  # entrega en bodega: sin envío
+    if recoger:
+        d.setdefault("envio", {"opciones": [{"nombre": "Monto", "precio": 0}]})
+        d["envio"]["opciones"] = [{"nombre": "Monto", "precio": 0}]
     ops = [dict(o, total=round(total_merc + o["precio"], 2)) for o in d["envio"]["opciones"]]
+    pagado = d.get("anticipo_pagado")
     cell = f"border:1px solid {BORDE};padding:7px 9px;font-size:10pt"
     logo, foto = b64("assets/logo-horizontal.png"), b64(p.get("foto", ""))
     sello = b64("assets/sello-oficial.png") or b64(SELLO_DS)
@@ -72,14 +77,23 @@ def generar(d):
     cliente_linea = " · ".join([c["nombre"]] + ([f"Tel.: {c['telefono']}"] if c.get("telefono") else [])
                                + ([f"Correo: {c['correo']}"] if c.get("correo") else []))
     pols = d.get("politicas", POLITICAS)
-    bloque_politicas = ("" if not pols else h2("Políticas de envío y devoluciones", 5)
+    bloque_politicas = ("" if not pols else h2("Políticas de entrega y devoluciones" if d.get("recoger") else "Políticas de envío y devoluciones", 5)
         + "<ul style='margin:0;padding-left:18px;font-size:9pt;line-height:1.45'>"
         + "".join(f"<li style='margin:0 0 3px'><b>{t}:</b> {x}</li>" for t, x in pols)
         + f"</ul><p style='font-size:8.5pt;color:{GR};margin:3px 0 0'>Políticas completas: compraenfabricas.com/politicas-envio-devoluciones</p>")
     ne = d["envio"].get("nota")
     nota_envio = f"<p style='font-size:9pt;color:{GR};margin:4px 0 0'>{ne}</p>" if ne else ""
     ap = d.get("apartado")
-    if ap:
+    if pagado:
+        resta = round(ops[0]["total"] - pagado, 2)
+        celda = f"{cell};text-align:right"
+        cuando = "antes de recoger tu caja" if recoger else "antes del envío"
+        bloque_pago = (f"<table style='width:100%;border-collapse:collapse;margin-top:8px;background:{CREMA}'>"
+            f"<tr><td style='{cell}'><b>Anticipo recibido</b></td><td style='{celda}'>−&nbsp;{m(pagado)}</td></tr>"
+            f"<tr><td style='{cell}'><b>Resta por pagar</b>, {cuando}</td><td style='{celda}'><b style='font-size:13pt;color:{R}'>{m(resta)}</b></td></tr></table>"
+            f"<p style='font-size:9pt;color:{GR};margin:4px 0 0'>Ya recibimos tu anticipo de {m(pagado)}. Liquida el resto ({m(resta)}) {cuando}.</p>")
+        instruccion_pago = f"Haz tu transferencia por el resto ({m(resta)}) y mándanos tu comprobante por WhatsApp."
+    elif ap:
         total = ops[0]["total"]
         resto = round(total - ap["monto"], 2)
         celda = f"{cell};text-align:right"
@@ -93,6 +107,16 @@ def generar(d):
         bloque_pago = f"<p style='font-size:9pt;color:{GR};margin:4px 0 0'>Se paga en una sola exhibición, antes del envío.</p>"
         instruccion_pago = ("Haz tu transferencia por el total de la opción que elijas y mándanos tu comprobante por WhatsApp."
                             if len(ops) > 1 else "Haz tu transferencia por el total y mándanos tu comprobante por WhatsApp.")
+    if recoger:
+        seccion_entrega = (h2("Tu entrega", 2) + f"<p style='margin:0 0 4px'>{recoger['texto']}</p>"
+            + (f"<p style='font-size:9pt;color:{GR};margin:0'>{recoger['nota']}</p>" if recoger.get("nota") else ""))
+        fila_envio = ""
+        importante = "el pago se hace antes de entregarte tu mercancía. Al recogerla, revísala ahí mismo en la bodega."
+    else:
+        seccion_entrega = (h2("Elige tu envío" if len(ops) > 1 else "Tu envío", 2) + f"<p style='margin:0 0 6px'>{d['envio']['texto']}</p>"
+            + f"<table style='width:100%;border-collapse:collapse'><tr>{envio_cards}</tr></table>{nota_envio}")
+        fila_envio = fila(d['envio'].get('concepto', 'Envío con seguro'), [m(o['precio']) for o in ops])
+        importante = "el pago se hace antes de enviar tu mercancía. La mercancía siempre viaja con seguro. Una vez que sale, la entrega y el rastreo los hace la paquetería según sus políticas."
     blank = "______________________"
     return f"""<html><head><meta charset="utf-8"></head><body style="font-family:Arial;color:{K};font-size:10.5pt">
 <table style='width:100%'><tr><td style='width:170px'>{f"<img src='{logo}' style='width:160px'>" if logo else ""}</td>
@@ -100,20 +124,18 @@ def generar(d):
 <td style='text-align:right;font-size:9.5pt;color:{GR};vertical-align:bottom'>Orden <b style='color:{K}'>{d['orden']}</b><br>{d['fecha']}</td></tr></table>
 <div style='height:4px;background:{GRAD};border-radius:2px;margin:10px 0 12px'></div>
 <p style='margin:0 0 4px'><b>Cliente:</b> {cliente_linea}</p>
-<p style='margin:0'><b>Entrega en:</b> {c['direccion']}</p>
+<p style='margin:0'><b>Entrega en:</b> {c.get('direccion') or (recoger or {}).get('lugar', '')}</p>
 {h2("Tu pedido", 1)}
 <table style='width:100%;border-collapse:collapse;background:{CREMA}'><tr>{foto_td}
 <td style='{cell}'><b style='font-size:11.5pt'>{p['piezas']} {p['nombre']}</b><br><span style='color:{GR};font-size:9pt'>{p['descripcion']}</span></td>
 <td style='{cell};text-align:right;white-space:nowrap'>{p['piezas']} × {m(p['precio_pieza'])}<br><b style='font-size:14pt;color:{R}'>{m(total_merc)}</b></td></tr></table>
 <p style='font-size:9pt;color:{GR};margin:4px 0 0'>{p['nota']}</p>
-{h2("Elige tu envío" if len(ops) > 1 else "Tu envío", 2)}
-<p style='margin:0 0 6px'>{d['envio']['texto']}</p>
-<table style='width:100%;border-collapse:collapse'><tr>{envio_cards}</tr></table>{nota_envio}
+{seccion_entrega}
 {h2("Cuánto pagas", 3)}
 <table style='width:100%;border-collapse:collapse'>
 <tr style='background:{K};color:#fff'><td style='{cell};border-color:{K}'><b>Concepto</b></td>{cab}</tr>
 {fila(f"{p['piezas']} {p['nombre']}", [m(total_merc)] * len(ops))}
-{fila(d['envio'].get('concepto', 'Envío con seguro'), [m(o['precio']) for o in ops])}
+{fila_envio}
 <tr style='background:{GRAD};color:#fff'><td style='{cell};border-color:{O}'><b>Total a pagar</b></td>{tot}</tr></table>
 {bloque_pago}
 {h2("Datos para tu pago", 4)}
@@ -124,7 +146,7 @@ def generar(d):
 <tr><td style='{cell}'><b>Concepto</b></td><td style='{cell}'>{d['orden']} {c['nombre']}</td></tr></table>
 <p style='font-size:9pt;color:{GR};margin:4px 0 0'>{instruccion_pago}</p>
 {bloque_politicas}
-<p style='font-size:9pt;margin:10px 0 0;background:{DUR};border-left:5px solid {O};border-radius:12px;padding:8px 10px'><b style='color:{R}'>Importante:</b> el pago se hace antes de enviar tu mercancía. La mercancía siempre viaja con seguro. Una vez que sale, la entrega y el rastreo los hace la paquetería según sus políticas.</p>
+<p style='font-size:9pt;margin:10px 0 0;background:{DUR};border-left:5px solid {O};border-radius:12px;padding:8px 10px'><b style='color:{R}'>Importante:</b> {importante}</p>
 <div style='page-break-inside:avoid;margin-top:4px'><table style='width:100%'><tr>
 <td style='width:50%;text-align:center;vertical-align:bottom;padding-top:30px'>{blank}<br>{c['nombre']}<br>Cliente</td>
 <td style='width:50%;text-align:center;vertical-align:bottom'><div style='position:relative;height:130px'>{sello_img}
