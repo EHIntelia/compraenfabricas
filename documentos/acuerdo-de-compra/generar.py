@@ -33,7 +33,6 @@ POLITICAS = [
     ("Envío", "Enviamos por DHL Express con la mercancía asegurada, una guía por caja. El costo depende del peso y del destino y te lo confirmamos antes de tu pago final. Normalmente llega al día hábil siguiente; en zonas con cobertura extendida de DHL puede tardar días adicionales. Te compartimos la guía de rastreo y, una vez que la caja sale, el traslado y la entrega se rigen por las políticas de DHL."),
     ("Cancelaciones", "El anticipo no es reembolsable si cambias de opinión: queda como crédito a tu favor, sin fecha límite, para cualquier caja disponible, la clase en vivo, la validación de proveedores, la asesoría o joyería JAICO."),
     ("Si nosotros no cumplimos", "Si no podemos entregarte la mercancía que apartaste (por ejemplo, por un error nuestro de inventario), te devolvemos el 100% de lo que pagaste."),
-    ("Piezas dañadas o faltantes", "Avísanos dentro de las 48 horas siguientes a recibir tu paquete, con fotos o un video de la caja al abrirla. No reponemos piezas: te devolvemos en efectivo el valor de cada pieza afectada según su precio por pieza."),
 ]
 
 
