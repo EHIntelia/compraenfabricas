@@ -46,3 +46,4 @@ Opcional en el JSON:
 - `ejemplo/acuerdo-ejemplo.pdf`: cómo se ve con los datos de ejemplo.
 - `clientes/`: copias de acuerdos reales **sin datos privados** (teléfono, dirección y cuenta ocultos, nombre abreviado, sin sello). El acuerdo completo de cada cliente está en Drive, en su carpeta dentro de "Compra en China".
   - `CF-2026-007_acuerdo_sin_datos_privados.pdf`: Rocío R., 93 lentes YJ12, envío DHL Express a Zacatecas.
+  - `CF-2026-012_acuerdo_sin_datos_privados.pdf`: Daniel M., 89 cámaras D8, sin envío (recoge en bodega de Monterrey), anticipo de $1,000.
