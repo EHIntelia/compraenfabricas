@@ -17,7 +17,8 @@ Registro de cada caja vendida: acuerdo de compra (PDF), ficha de la venta y el S
 | 7-dic-2026 | CF-2026-012 | CF-018 D8 Dashcam (89 pzs; la caja queda vendida completa, 1 pieza se dio de muestra) | Daniel Martínez · **venta FRÍA** | 89 | 89 × $300 = **$26,700** | — |
 | 7-dic-2026 | CF-2026-013 | SAG20 lentes deportivos Bluetooth (60 pzs, resto de la caja de 100) | Sergio Hinojosa · **venta CALIENTE** | 60 | 60 × $243 = **$14,580** | — |
 
-**Ventas frías y calientes:** desde el 3-dic-2026 el panel marca cada venta como fría o caliente (campo `ventas.temperatura`); el 8-dic-2026 quedaron clasificadas todas.
-- **Calientes (cajas):** BW11s, TK30, X90, R36S, G28, D14, DJ05, BR-016, BR-018, F2, YSF-502, YSF-501, K9, 5in1, W11 Pro, RM28, ZP1, S100, F51, WK104, S2 Max, walkie-talkie, CH-M814 y SAG11; y Sergio Hinojosa (SAG20).
-- **Frías:** Ricardo Ayala (CF-022 y CF-008), Jorge Ruiz, Fermín Trejo, Daniel Martínez y Rocío Ríos (YJ12), más todas las ventas de la clase, proveedores, validación de proveedor, ADN de tu negocio y Skool.
-- Pendiente: identificar la venta de Carlos Guerrero (fría).
+**Ventas frías y calientes:** desde el 3-dic-2026 el panel marca cada venta como fría o caliente (campo `ventas.temperatura`). Regla (8-dic-2026): **toda venta con acuerdo de compra es fría**, salvo la de Sergio Hinojosa.
+- **Frías (con acuerdo):** CF-2026-003 Carlos Guerrero (YSF-501) · CF-2026-005 cliente ···1743 (RM28 + D14) · CF-2026-006 Hugo Limas (walkie-talkie, CH-M814, SAG11, S2 Max) · CF-2026-007 Rocío Ríos (YJ12) · CF-2026-009 Ricardo Ayala (CH-M802 + Q8) · CF-2026-010 Jorge Ruiz · CF-2026-011 Fermín Trejo · CF-2026-012 Daniel Martínez. CF-2026-008 (Martín Castillo) quedó cancelada.
+- **Frías (sin acuerdo):** todas las ventas de la clase, proveedores, validación de proveedor, ADN de tu negocio y Skool.
+- **Calientes:** CF-2026-013 Sergio Hinojosa (SAG20) y las cajas sin acuerdo: BW11s, TK30, X90, R36S, G28, DJ05, BR-016, BR-018, F2, YSF-502, K9, 5in1, W11 Pro, ZP1, S100, F51 y WK104.
+- Acuerdos y recibos: en Drive, una carpeta por cliente ("Carlos Guerrero CF-2026-003", "Hugo Limas CF-2026-006", etc.).
