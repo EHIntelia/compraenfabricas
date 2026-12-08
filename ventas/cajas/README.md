@@ -17,4 +17,7 @@ Registro de cada caja vendida: acuerdo de compra (PDF), ficha de la venta y el S
 | 7-dic-2026 | CF-2026-012 | CF-018 D8 Dashcam (89 pzs; la caja queda vendida completa, 1 pieza se dio de muestra) | Daniel Martínez · **venta FRÍA** | 89 | 89 × $300 = **$26,700** | — |
 | 7-dic-2026 | CF-2026-013 | SAG20 lentes deportivos Bluetooth (60 pzs, resto de la caja de 100) | Sergio Hinojosa · **venta CALIENTE** | 60 | 60 × $243 = **$14,580** | — |
 
-**Ventas frías y calientes:** desde el 3-dic-2026 el panel marca cada venta como fría o caliente (campo `ventas.temperatura`). Calientes: BW11s, TK30, X90, R36S, G28, D14, DJ05, BR-016, BR-018, F2, YSF-502, K9, 5in1, W11 Pro, RM28, ZP1, S100 y F51. Frías: Ricardo Ayala (CF-022 y CF-008), Jorge Ruiz, Fermín Trejo y Daniel Martínez. Caliente también: Sergio Hinojosa (SAG20). Falta clasificar WK104, S2 Max, walkie-talkie, CH-M814, YSF-501, SAG11 y YJ12, y saber cuál fue la venta de Carlos Guerrero (fría).
+**Ventas frías y calientes:** desde el 3-dic-2026 el panel marca cada venta como fría o caliente (campo `ventas.temperatura`); el 8-dic-2026 quedaron clasificadas todas.
+- **Calientes (cajas):** BW11s, TK30, X90, R36S, G28, D14, DJ05, BR-016, BR-018, F2, YSF-502, YSF-501, K9, 5in1, W11 Pro, RM28, ZP1, S100, F51, WK104, S2 Max, walkie-talkie, CH-M814 y SAG11; y Sergio Hinojosa (SAG20).
+- **Frías:** Ricardo Ayala (CF-022 y CF-008), Jorge Ruiz, Fermín Trejo, Daniel Martínez y Rocío Ríos (YJ12), más todas las ventas de la clase, proveedores, validación de proveedor, ADN de tu negocio y Skool.
+- Pendiente: identificar la venta de Carlos Guerrero (fría).
