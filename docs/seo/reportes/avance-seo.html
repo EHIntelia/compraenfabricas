@@ -58,6 +58,18 @@ ol.steps li{margin-bottom:12px}
 ol.steps b{display:block}
 .who{font-size:13px;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
+.logros{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.logros{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.logro{border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:10px;align-content:start}
+.logro.top1{border-color:var(--yel);box-shadow:inset 6px 0 0 var(--yel)}
+.logro .fig2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.logro .fig2 b{font-size:clamp(26px,3vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.logro .fig2 span{font-size:15px;font-weight:700}
+.logro dl{margin:0;display:grid;gap:8px}
+.logro dt{font-size:13px;font-weight:700;color:var(--mute)}
+.logro dd{margin:0;font-size:15px}
+.steps3{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:700}
+.steps3 span{padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}}
 </style>
 
@@ -74,6 +86,12 @@ ol.steps b{display:block}
     <div class="fig" id="fig"></div>
     <div class="legend"><span><i style="background:var(--old)"></i>Antes del 24 nov</span><span><i style="background:var(--mid)"></i>24 al 30 nov</span><span><i style="background:var(--ink)"></i>Diciembre</span><span><i style="background:var(--yel);border-radius:50%"></i>Días con clics</span></div>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Los logros, explicados</h2>
+  <p class="lede" style="margin-bottom:18px">Qué mide cada número, por qué subió y qué viene después. En SEO casi siempre pasa primero que Google te muestra más (impresiones), luego que te muestra más arriba (posición) y al final que la gente entra y compra.</p>
+  <div class="logros" id="logros"></div>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -141,6 +159,41 @@ const keys=[
  {b:"14 → 34",s:"clics desde Google",m:"28 días"},
  {b:"0 → 1",s:"acción importante desde Google",m:"un clic a la clase; 464 en total desde redes y directo"}];
 document.getElementById('keys').innerHTML=keys.map(k=>`<div class="key${k.hero?' hero':''}"><b>${k.b}</b><span>${k.s}</span><small>${k.m}</small></div>`).join('');
+
+const logros=[
+ {t:"Impresiones",n:"60 → 181 → 423",s:"veces que Google nos mostró en 28 días",top:1,
+  que:"Una impresión es cada vez que el sitio aparece en los resultados de Google cuando alguien busca algo, aunque no le dé clic. Es la primera señal de que Google ya nos considera una respuesta para esa búsqueda.",
+  por:"Google empezó a mostrar las notas del blog y las páginas nuevas en búsquedas como \"importar de china a mexico\". Lo logramos con títulos y descripciones claros, el mapa del sitio, la indexación pedida a mano de unas 30 páginas y páginas nuevas pensadas en lo que busca la gente (curso, Monterrey, preguntas frecuentes, quiénes somos).",
+  sig:"Subir de posición en esas búsquedas. Hoy muchas impresiones son en la página 3 a 7 de Google, donde casi nadie da clic."},
+ {t:"Búsquedas donde aparecemos",n:"2 → 15 → 41",s:"búsquedas distintas en Search Console",
+  que:"Son las frases exactas que la gente escribió en Google y por las que salió el sitio. Al inicio solo aparecíamos cuando buscaban la marca.",
+  por:"Hoy aparecemos en 26 búsquedas nuevas, casi todas variantes de \"importar de China\", \"cómo traer productos de China\" y \"yiwu\" (gracias a la nota de Yiwu). Una nueva ya trae clics: \"curso importar de china para pequeños importadores\", con 3 clics de 4 veces que salió.",
+  sig:"Que cada nota del blog cubra a fondo su tema, para ganar más de estas búsquedas."},
+ {t:"Clics desde Google",n:"14 → 22 → 34",s:"personas que entraron desde Google en 28 días",
+  que:"Un clic es cuando alguien ve el sitio en Google y entra. Es el paso que convierte la impresión en una visita real.",
+  por:"Además de la marca, ya traen clics la nota de cursos (7 clics), /productos (4), la home en https (4) y por primera vez la página del curso, /escuela y /empieza-aqui.",
+  sig:"Los clics crecen cuando subimos a la página 1. Por eso la siguiente meta es la posición, no solo aparecer."},
+ {t:"La primera acción importante desde Google",n:"0 → 1",s:"clic a la clase de alguien que llegó desde Google",
+  que:"Google Analytics registró a una persona que buscó algo en Google, entró al sitio por la página de inicio y le dio clic al botón para ir a la clase. Esa acción se llama \"clic_tomar_clase\".",
+  por:"Es la primera vez que una visita que llegó buscando en Google hace algo que lleva a una venta. Ojo: es un clic hacia la página de la clase, no un pago confirmado.",
+  sig:"En el mismo periodo hubo 315 clics al pago, 89 a WhatsApp y 17 apartados, todos desde redes, anuncios o directo. Google todavía trae pocas visitas, pero ya empezaron a convertir."},
+ {t:"Una visita desde ChatGPT apartó una caja",n:"1",s:"sesión que llegó desde chatgpt.com",
+  que:"Analytics registró una visita que llegó desde chatgpt.com: alguien le preguntó algo a ChatGPT, entró por un enlace que le dio y le dio clic a \"apartar caja\".",
+  por:"Es pequeño, pero confirma que las IAs ya pueden mandar clientes. Por eso trabajamos /quienes-somos, las políticas y Bing: ChatGPT busca con Bing.",
+  sig:"Reseñas fuera del sitio y enlaces de otros sitios, para que ChatGPT nos recomiende con más confianza."},
+ {t:"Posiciones: salimos en 10 de 14 búsquedas clave",n:"7 → 10",s:"5 en la página 1",
+  que:"Buscamos a mano las 14 frases más importantes del negocio en Google México y anotamos en qué lugar salimos.",
+  por:"Ya somos #1 en \"compra en fábricas de china\" (antes #2), #3 en \"curso para importar de china monterrey\" (antes #5), y #1 y #2 en \"es confiable compraenfabricas.com\". Entramos por primera vez en \"curso para importar de china\" (#12), \"cuánto cuesta importar de china\" (#18) y \"cómo importar de china a méxico\" (#20).",
+  sig:"Pasar de la página 2 a la 1 en \"curso para importar de china\". La página del curso reforzada el 2 dic todavía no la vuelve a leer Google."},
+ {t:"ChatGPT ya no recomienda \"precaución\"",n:"precaución → sin evidencia de estafa",s:"respuesta a \"¿es confiable?\"",
+  que:"Le preguntamos a ChatGPT si compraenfabricas.com es confiable, igual que lo haría un cliente antes de comprar.",
+  por:"La página /quienes-somos (responsable legal, ubicación, videos de Eduardo en China), las políticas públicas, el sello de pago seguro y las opiniones cambiaron su respuesta. Ahora enumera todo eso como señales positivas y dice \"no encontré evidencia para calificarla como una estafa\".",
+  sig:"Lo que le falta: reseñas independientes (Facebook, Trustpilot) y menciones en medios."},
+ {t:"Bing, panel y medición",n:"43 páginas en Bing",s:"y el panel se actualiza solo",
+  que:"Bing es el buscador que usan ChatGPT y Perplexity. El panel de Eduardo muestra Search Console todos los días sin hacer nada.",
+  por:"Se dio de alta el sitio en Bing Webmaster, se conectó Search Console al panel y se marcaron en Analytics los 5 eventos clave (pago, WhatsApp, clase, apartado y reseña), que antes medían 0.",
+  sig:"Conectar Analytics al panel para ver ahí mismo las visitas y acciones que vienen de Google."}];
+document.getElementById('logros').innerHTML=logros.map(l=>`<article class="logro${l.top?' top1':''}"><h3 style="margin:0;font-size:18px">${l.t}</h3><div class="fig2"><b>${l.n}</b><span>${l.s}</span></div><dl><div><dt>Qué es</dt><dd>${l.que}</dd></div><div><dt>Por qué mejoró</dt><dd>${l.por}</dd></div><div><dt>Qué sigue</dt><dd>${l.sig}</dd></div></dl></article>`).join('');
 
 const ledger=[
  ["Impresiones (28 días)","60","181","423","up","Google nos muestra cada vez en más búsquedas de \"importar de China\"."],
