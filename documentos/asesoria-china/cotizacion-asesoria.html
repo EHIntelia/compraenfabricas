@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cotización · Asesoría de importación desde China · Compra en fábricas</title>
+<style>
+  /* Identidad Compra en fábricas: solo naranjas, crema, tarjetas blancas, Arial. */
+  :root{
+    --naranja:#F97316; --naranja-600:#EA580C; --naranja-700:#C2410C; --naranja-800:#9A3412;
+    --tinta:#1A1A1A; --gris:#6B6B6B; --durazno:#FFEDD5; --crema:#FFF8F5; --borde:#D9CFC7;
+    --grad:linear-gradient(90deg,#F97316,#EA580C);
+  }
+  @page{ size:317.04pt 564pt; margin:0 }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  html,body{ background:var(--crema); font-family:Arial,"Helvetica Neue",Helvetica,sans-serif; color:var(--tinta);
+    -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  .hoja{ width:317.04pt; height:564pt; padding:30px 26px 22px; position:relative; overflow:hidden;
+    display:flex; flex-direction:column; page-break-after:always; background:var(--crema) }
+  .hoja:last-child{ page-break-after:auto }
+  .barra{ position:absolute; top:0; left:0; right:0; height:5px; background:var(--grad) }
+  .logo{ height:38px; width:auto; display:block; align-self:flex-start }
+  .badge{ display:inline-flex; align-items:center; gap:6px; align-self:flex-start; border-radius:999px;
+    font-size:9.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:6px 11px;
+    background:var(--durazno); color:var(--naranja-700) }
+  .badge.solido{ background:var(--grad); color:#fff }
+  .badge.oscuro{ background:var(--tinta); color:#fff }
+  .grad{ color:var(--naranja-600) }
+  h1{ font-size:33px; line-height:1.05; font-weight:900; letter-spacing:-.02em }
+  h2{ font-size:31px; line-height:1.08; font-weight:900; letter-spacing:-.02em }
+  .lead{ font-size:13.5px; line-height:1.55; color:var(--tinta) }
+  .gris{ color:var(--gris) }
+  .puntos{ list-style:none; display:flex; flex-direction:column; gap:20px }
+  .puntos li{ display:flex; gap:11px; align-items:flex-start; font-size:15px; line-height:1.45 }
+  .puntos li::before{ content:"✓"; flex:none; width:20px; height:20px; border-radius:10px; background:var(--grad);
+    color:#fff; font-size:11px; font-weight:700; line-height:20px; text-align:center; margin-top:-1px }
+  .tarjeta{ background:#fff; border:1px solid var(--borde); border-radius:24px; padding:22px 20px 18px;
+    box-shadow:0 6px 20px rgba(26,26,26,.08); display:flex; flex-direction:column; flex:1; margin-top:14px }
+  .tarjeta.destacada{ border:2px solid var(--naranja); box-shadow:0 16px 40px rgba(234,88,12,.16) }
+  .num{ font-size:56px; font-weight:900; letter-spacing:-.02em; line-height:1 }
+  .fila-top{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px }
+  .sub{ font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--naranja-700); margin:12px 0 20px }
+  .formato{ font-size:13px; font-weight:700; background:var(--durazno); border-radius:12px; padding:11px 13px;
+    border-left:4px solid var(--naranja); margin-bottom:26px; color:var(--tinta) }
+  .precio{ margin-top:auto; border-top:1px solid var(--borde); padding-top:14px; display:flex; justify-content:space-between; align-items:flex-end; gap:8px }
+  .etq{ font-size:9.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--gris); margin-bottom:2px }
+  .monto{ font-size:46px; font-weight:900; letter-spacing:-.03em; line-height:1; color:var(--naranja-600); white-space:nowrap }
+  .monto small{ font-size:12px; font-weight:700; color:var(--gris); letter-spacing:0; margin-left:4px }
+  .nota-precio{ font-size:10.5px; line-height:1.35; color:var(--gris); text-align:right; max-width:92px }
+  .nota-precio b{ color:var(--tinta) }
+  .aviso{ font-size:11.5px; line-height:1.45; color:var(--naranja-800); background:var(--durazno); border-radius:12px;
+    padding:11px 13px; margin-top:26px }
+  .pie{ display:flex; justify-content:space-between; align-items:center; font-size:9px; letter-spacing:.08em;
+    text-transform:uppercase; color:var(--gris); margin-top:14px; padding-top:10px; border-top:1px solid var(--borde) }
+  .pie b{ color:var(--tinta) }
+  .stats{ display:flex; gap:8px; margin-top:20px }
+  .stat{ flex:1; background:#fff; border:1px solid var(--borde); border-radius:16px; padding:11px 10px }
+  .stat b{ display:block; font-size:21px; font-weight:900; color:var(--naranja-600); letter-spacing:-.02em }
+  .stat span{ font-size:10px; line-height:1.3; color:var(--gris) }
+  .foto{ position:relative; margin-top:16px; border-radius:20px; overflow:hidden; height:215px }
+  .foto img{ width:100%; height:100%; object-fit:cover; object-position:50% 25%; display:block }
+  .foto span{ position:absolute; left:10px; bottom:10px; background:rgba(26,26,26,.78); color:#fff; font-size:9.5px; font-weight:700; border-radius:999px; padding:5px 10px }
+  .portada-pie{ margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid var(--borde); padding-top:12px }
+  .linea{ width:150px; border-bottom:1px solid var(--tinta); height:20px }
+  .pasos{ display:flex; flex-direction:column; gap:18px; margin-top:24px }
+  .paso{ display:flex; gap:11px; align-items:flex-start; font-size:14px; line-height:1.4 }
+  .paso i{ flex:none; font-style:normal; width:24px; height:24px; border-radius:12px; background:var(--grad); color:#fff;
+    font-size:11px; font-weight:700; line-height:24px; text-align:center }
+  .condiciones{ background:#fff; border:1px solid var(--borde); border-radius:16px; padding:16px; margin-top:24px }
+  .condiciones .puntos{ gap:13px } .condiciones .puntos li{ font-size:13px }
+  .cta-caja{ background:var(--tinta); color:#fff; border-radius:24px; padding:18px 18px 16px; margin-top:auto }
+  .cta-caja h3{ font-size:19px; line-height:1.1; font-weight:900; letter-spacing:-.02em; margin:10px 0 10px }
+  .contacto{ font-size:11.5px; line-height:1.6; color:#e9e3de }
+  .contacto b{ color:#fff }
+  .boton{ display:block; text-align:center; background:var(--grad); color:#fff; font-weight:700; font-size:12px;
+    border-radius:999px; padding:11px 10px; margin-top:12px; box-shadow:0 8px 24px rgba(234,88,12,.35); text-decoration:none }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<section class="hoja">
+  <div class="barra"></div>
+  <img class="logo" src="../../design-system/artefacto/assets/logo-horizontal.png" alt="Compra en fábricas">
+  <div style="margin-top:40px" class="badge">Asesoría personalizada con Eduardo</div>
+  <h1 style="margin-top:14px">Importa desde China <span class="grad">sin intermediarios.</span></h1>
+  <p class="lead" style="margin-top:14px">Asesoría con Eduardo Hernández para encontrar tu proveedor, pagar seguro a China y traer tu mercancía. Elige el nivel según tu momento.</p>
+  <div class="stats">
+    <div class="stat"><b>+25</b><span>años importando desde China</span></div>
+    <div class="stat"><b>+300</b><span>empresas asesoradas</span></div>
+  </div>
+  <div class="foto"><img src="assets/eduardo.jpg" alt="Eduardo Hernández"><span>Eduardo Hernández · fundador de Compra en fábricas</span></div>
+  <p style="font-size:12px;color:var(--gris);margin-top:10px">Proveedores verificados · Pago seguro · Logística puerta a puerta</p>
+  <div class="portada-pie">
+    <div><div class="etq">Preparado para</div><div class="linea"></div></div>
+    <div style="text-align:right"><div class="etq">Vigencia</div><div style="font-size:15px;font-weight:900">15 días</div></div>
+  </div>
+</section>
+
+<!-- 2 · Nivel 1 -->
+<section class="hoja">
+  <div class="barra"></div>
+  <div class="badge">Nivel 1 de 4</div>
+  <div class="tarjeta">
+    <div class="fila-top"><span class="num grad">01</span><span class="badge">Tu primer paso</span></div>
+    <h2>Sesión diagnóstico</h2>
+    <div class="sub">Primera lectura experta</div>
+    <div class="formato">1 sesión por Zoom · 45 minutos</div>
+    <ul class="puntos">
+      <li><span>Revisamos tu <b>idea o producto</b> para importar.</span></li>
+      <li><span>Detectamos <b>qué necesitas</b> para empezar bien.</span></li>
+      <li><span>Sales con los <b>siguientes pasos</b> claros.</span></li>
+    </ul>
+    <div class="precio">
+      <div><div class="etq">Inversión</div><div class="monto">$2,500<small>MXN</small></div></div>
+      <div class="nota-precio">Primera lectura experta de tu proyecto.</div>
+    </div>
+  </div>
+  <div class="pie"><span><b>Compra en fábricas</b> · Eduardo Hernández</span><b>2 / 6</b></div>
+</section>
+
+<!-- 3 · Nivel 2 -->
+<section class="hoja">
+  <div class="barra"></div>
+  <div class="badge">Nivel 2 de 4</div>
+  <div class="tarjeta destacada">
+    <div class="fila-top"><span class="num grad">02</span><span class="badge solido">★ El más pedido</span></div>
+    <h2>Asesoría de importación</h2>
+    <div class="sub">3 sesiones personalizadas</div>
+    <div class="formato">Por Zoom · directo con Eduardo</div>
+    <ul class="puntos">
+      <li><span>Tu <b>producto y proveedor ideal</b> (validación).</span></li>
+      <li><span><b>Pago seguro</b> a China y negociación.</span></li>
+      <li><span>Logística <b>puerta a puerta</b> y plan para vender.</span></li>
+    </ul>
+    <div class="aviso">¿Prefieres que lo hagamos por ti? También validamos, pagamos y traemos tu mercancía (se cotiza aparte).</div>
+    <div class="precio">
+      <div><div class="etq">Inversión</div><div class="monto">$12,000<small>MXN</small></div></div>
+      <div class="nota-precio"><b>3 sesiones</b> incluidas.</div>
+    </div>
+  </div>
+  <div class="pie"><span><b>Compra en fábricas</b> · Eduardo Hernández</span><b>3 / 6</b></div>
+</section>
+
+<!-- 4 · Nivel 3 -->
+<section class="hoja">
+  <div class="barra"></div>
+  <div class="badge">Nivel 3 de 4</div>
+  <div class="tarjeta">
+    <div class="fila-top"><span class="num grad">03</span><span class="badge solido">Presencial</span></div>
+    <h2>Inmersión presencial</h2>
+    <div class="sub">Un día completo contigo</div>
+    <div class="formato">1 día en las oficinas de tu empresa</div>
+    <ul class="puntos">
+      <li><span>Día completo contigo y <b>tu equipo</b>.</span></li>
+      <li><span>Dejamos <b>montada tu operación</b> de importación.</span></li>
+      <li><span>Del proveedor al producto <b>en tu puerta</b>, paso a paso.</span></li>
+    </ul>
+    <div class="aviso">Viáticos (transporte, hospedaje y alimentos) se cotizan por separado.</div>
+    <div class="precio">
+      <div><div class="etq">Inversión</div><div class="monto">$25,000<small>MXN</small></div></div>
+      <div class="nota-precio"><b>+ viáticos</b> según ubicación.</div>
+    </div>
+  </div>
+  <div class="pie"><span><b>Compra en fábricas</b> · Eduardo Hernández</span><b>4 / 6</b></div>
+</section>
+
+<!-- 5 · Nivel 4 -->
+<section class="hoja">
+  <div class="barra"></div>
+  <div class="badge">Nivel 4 de 4</div>
+  <div class="tarjeta destacada">
+    <div class="fila-top"><span class="num grad">04</span><span class="badge oscuro">Premium · 6 meses</span></div>
+    <h2>Acompañamiento</h2>
+    <div class="sub">Programa integral · 6 meses</div>
+    <div class="formato">Presencial + remoto</div>
+    <ul class="puntos">
+      <li><span><b>Todo lo del Nivel 3</b>, y además:</span></li>
+      <li><span><b>4 visitas presenciales.</b></span></li>
+      <li><span>Seguimiento por <b>mensaje y llamadas</b>.</span></li>
+      <li><span>Zoom <b>cada 15 días</b> durante 6 meses.</span></li>
+    </ul>
+    <div class="precio">
+      <div><div class="etq">Inversión</div><div class="monto">$100,000<small>MXN</small></div></div>
+      <div class="nota-precio"><b>+ viáticos</b>. Hasta <b>3 pagos</b>.</div>
+    </div>
+  </div>
+  <div class="pie"><span><b>Compra en fábricas</b> · Eduardo Hernández</span><b>5 / 6</b></div>
+</section>
+
+<!-- 6 · Cierre -->
+<section class="hoja">
+  <div class="barra"></div>
+  <div class="badge">Empecemos</div>
+  <h2 style="margin-top:12px">Tres pasos para <span class="grad">arrancar.</span></h2>
+  <div class="pasos">
+    <div class="paso"><i>1</i><span><b>Elige tu nivel</b> según tu momento.</span></div>
+    <div class="paso"><i>2</i><span><b>Agendamos</b> y confirmas con el anticipo.</span></div>
+    <div class="paso"><i>3</i><span><b>Empiezas a importar</b> con Eduardo de tu lado.</span></div>
+  </div>
+  <div class="condiciones">
+    <ul class="puntos">
+      <li><span>Pago: <b>transferencia o tarjeta</b>. Nivel 4 hasta <b>3 pagos</b>.</span></li>
+      <li><span>Precios en <b>pesos mexicanos</b>. Viáticos aparte en niveles 3 y 4.</span></li>
+      <li><span>Cotización válida por <b>15 días</b>.</span></li>
+    </ul>
+  </div>
+  <div class="cta-caja">
+    <span class="badge solido">¿List@ para importar?</span>
+    <h3>Tu proveedor en China <span class="grad">te espera.</span></h3>
+    <div class="contacto"><b>compraenfabricas.com</b><br>WhatsApp · +52 81 2018 1761</div>
+    <a class="boton" href="https://wa.me/5218120181761?text=Hola%2C%20me%20interesa%20la%20asesor%C3%ADa%20de%20China">Me interesa la asesoría de China →</a>
+  </div>
+  <div class="pie"><span><b>Compra en fábricas</b> · Eduardo Hernández</span><b>6 / 6</b></div>
+</section>
+
+</body>
+</html>
