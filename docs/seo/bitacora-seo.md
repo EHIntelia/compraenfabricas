@@ -27,6 +27,16 @@ Lo que se ha hecho, por fecha, para mostrarlo en la sección SEO del panel de Ed
 | 25 nov 2026 | Contenido | Pedido al blog: nuevos títulos para las 3 notas que ya salen en posiciones 5 a 16 | docs/seo/pedido-blog-ctr.md |
 | 25 nov 2026 | Local | Paso a paso del perfil de Google de JAICO, con la dirección oculta | docs/seo/perfil-google-jaico.md |
 | 21–26 nov 2026 | Técnico | Indexación pedida a mano para unas 30 páginas, y aviso a IndexNow (Bing) de cada página nueva | docs/seo/registro-indexacion.md |
+| 1 dic 2026 | Técnico | Fecha de los 8 videos corregida (uploadDate con zona horaria) | Falta que Search Console vuelva a revisar los videos |
+| 2 dic 2026 | Contenido | Página del curso reforzada: temario, en vivo contra grabado, 9 preguntas y enlaces internos | — |
+| dic 2026 | Técnico | Alta del sitio en Bing Webmaster | 64 páginas en Bing (28 dic) |
+| dic 2026 | Confianza | Biografías con enlace al sitio: Instagram, TikTok, Facebook, YouTube Compra en Fábricas y eduardohdz.com | Google ve 128 enlaces externos (28 dic) |
+| dic 2026 | Medición | Panel SEO de Eduardo con Search Console diario e inspección semanal del sitemap | — |
+| 9 dic 2026 | Medición | Revisión 2 | 34 clics · 423 impresiones · primera acción importante desde Google |
+| 11 dic 2026 | Medición | Primera venta que llegó desde Google: clase en vivo | $990 |
+| 22 dic 2026 | Medición | Revisión 3 | 936 impresiones · posición 28.4 · advertencia de devoluciones en 0 · 5 búsquedas en #1 |
+| 28 dic 2026 | Contenido | Notas de aranceles y joyería actualizadas por el equipo del blog | docs/seo/pedido-blog-aranceles.md |
+| 28 dic 2026 | Medición | Reporte general desde el inicio | 52 clics y 1,319 impresiones desde el 11 nov (antes 0) · docs/seo/reportes/reporte-general-seo.html |
 
 ## Puntos de partida (para medir la mejora)
 Datos de Search Console y GA4 del 24 nov 2026:
