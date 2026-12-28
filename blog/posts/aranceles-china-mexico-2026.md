@@ -1,11 +1,11 @@
 ---
-title: "Aranceles a China 2026: qué subió y cuánto pagas al importar a México"
+title: "Aranceles a China 2026: tasas, ejemplo y qué viene en 2027"
 slug: aranceles-china-mexico-2026
-meta_title: "Aranceles a China 2026: qué subió y cuánto pagas"
-meta_description: "Aranceles a China 2026 en México: 1,463 fracciones subieron hasta 50%, 185 más en abril y 33.5% en paquetería. Qué cambió y cómo calcular lo que pagas."
+meta_title: "Aranceles a China 2026: tasas, ejemplo y qué viene en 2027"
+meta_description: "Aranceles a China 2026: qué productos pagan más en México, cuánto pagas por paquetería y un ejemplo con números. Revisado en diciembre con datos del DOF."
 excerpt: "Desde el 1 de enero de 2026 México subió los aranceles a 1,463 fracciones y en abril a 185 más. Te explico qué productos de China pagan más, cuánto y cómo saber el arancel exacto de lo que quieres traer."
 category: como-importar
-tags: [aranceles a china 2026, arancel china mexico, ligie 2026, fraccion arancelaria, impuestos de importacion]
+tags: [aranceles a china 2026, aranceles a china 2027, arancel china mexico, ligie 2026, fraccion arancelaria, impuestos de importacion]
 focus_keyword: "aranceles a China 2026"
 featured: false
 cover_image: /blog/aranceles-china-mexico-2026/aranceles-a-china-2026-mexico.webp
@@ -26,6 +26,8 @@ faq:
     a: "Depende de la fracción arancelaria. El decreto publicado en el DOF el 29 de diciembre de 2025 subió 1,463 fracciones a tasas de 5% a 50%, y la mayoría quedaron en 25% o 35%. Si tu producto no está en esa lista, conserva la tasa que ya tenía."
   - q: "¿Desde cuándo aplican los nuevos aranceles a China?"
     a: "Desde el 1 de enero de 2026 para las 1,463 fracciones del decreto de diciembre de 2025. Un segundo decreto, publicado el 23 de abril de 2026, subió otras 185 fracciones de 5% a 35% a partir del 24 de abril."
+  - q: "¿Cambian los aranceles a China en 2027?"
+    a: "Al 28 de diciembre de 2026 no hay cambios publicados para 2027. El decreto de diciembre de 2025 no fija fecha de término, así que sus tasas siguen vigentes mientras no se publique otro decreto. La tasa de 33.5% para paquetería está en las Reglas de Comercio Exterior para 2026, que vencen el 31 de diciembre; las de 2027 todavía no se publican."
   - q: "¿Los aranceles de 2026 aplican solo a China?"
     a: "Suben la tasa general de la Tarifa. Los productos de países con tratado de libre comercio que cumplen sus reglas de origen conservan su trato preferencial. China no tiene tratado con México, así que paga la tasa general."
   - q: "¿Qué productos de China pagan más arancel en 2026?"
@@ -37,10 +39,15 @@ faq:
 ---
 
 :::respuesta
-Los **aranceles a China 2026** subieron para **1,463 fracciones** desde el 1 de enero, con tasas de **5% a 50%** (la mayoría en 25% o 35%), y para **185 fracciones más** desde el 24 de abril, de 5% a 35%. Los paquetes de mensajería pagan una tasa global de **33.5%**. Lo que pagas depende de tu fracción arancelaria.
+En diciembre de 2026, los **aranceles a China** en México van de **5% a 50%** para los productos que subieron, según su fracción arancelaria, y la mayoría paga **25% o 35%**. Los paquetes de mensajería pagan una tasa global de **33.5%**. Aquí ves qué subió, cuánto pagas por paquetería y cómo calcular tu caso.
 :::
 
-*Actualizado: noviembre de 2026. Revisamos esta nota cada mes contra el Diario Oficial.*
+*Actualizado: 28 de diciembre de 2026. Revisamos esta nota cada mes contra el Diario Oficial.*
+
+> **Lo que cambió en la última revisión (28 de diciembre de 2026): sin cambios en las tasas desde el 21 de noviembre de 2026.**
+> - No se publicó ningún decreto nuevo que modifique la Tarifa. El último de 2026 en la lista de la Secretaría de Economía es del 13 de octubre.
+> - Las modificaciones a las Reglas de Comercio Exterior del 23 de noviembre y del 7 de diciembre no cambiaron la tasa de 33.5% para paquetería.
+> - Para 2027 no hay cambios publicados todavía. Te lo explico en [qué cambia en 2027](#que-cambia-en-2027).
 
 Si en 2026 te cotizaron un producto de China y la cuenta final no te cuadró, no fue tu imaginación. México subió los aranceles a cientos de productos que llegan de países sin tratado comercial, y China es el principal de ellos. En más de 26 años importando de China he visto subir y bajar aranceles varias veces, y siempre pasa lo mismo: a quien importa para revender, ese solo número le puede convertir un buen negocio en uno que no deja.
 
@@ -124,7 +131,7 @@ Los envíos de China por **mensajería y paquetería** no pagan arancel por frac
 
 Para comparar: los envíos de Estados Unidos o Canadá que cumplen el T-MEC entran sin impuestos hasta 50 dólares, pagan 17% de 50 a 117 dólares y 19% arriba de 117 dólares. China no tiene esos tramos: paga 33.5% desde el primer dólar.
 
-Las modificaciones a esas reglas publicadas en 2026 (mayo y septiembre) no cambiaron la tasa de 33.5%.
+Las cuatro modificaciones a esas reglas publicadas en 2026 (mayo, septiembre, noviembre y diciembre) no cambiaron la tasa de 33.5%. Ojo: estas reglas están vigentes hasta el 31 de diciembre de 2026, y las de 2027 todavía no se publican.
 
 **Qué significa para ti:** traer mercancía para revender en paquetes sueltos sale caro. Para volumen, casi siempre conviene una importación formal o consolidada, donde pagas el arancel de tu fracción y el IVA, y no una tasa global de 33.5% por paquete.
 
@@ -149,6 +156,16 @@ Te pongo un **ejemplo hipotético** para que veas el efecto. Supón un pedido co
 
 En este ejemplo, pasar de 15% a 35% sube **$5,336 pesos** lo que pagas en la aduana, porque el IVA también se calcula sobre el arancel. Las tasas de 15% y 35% y el valor de $23,000 son números para el ejemplo; el IVA de 16% es la tasa real. Para simplificar, la tabla no incluye el derecho de trámite aduanero ni los honorarios del agente.
 
+## ¿Qué cambia en 2027?
+
+Revisé el Diario Oficial y la Secretaría de Economía al **28 de diciembre de 2026**, y **no hay cambios anunciados para 2027**. Esto es lo que está publicado:
+
+- **Las tasas de 2026 siguen.** El decreto de diciembre de 2025 dice que entró en vigor el 1 de enero de 2026 y no fija fecha de término. Las 1,463 fracciones y las 185 de abril conservan su tasa mientras no se publique otro decreto.
+- **La tasa de paquetería está pendiente.** La tasa global de 33.5% está en las Reglas Generales de Comercio Exterior para 2026, que dicen que están vigentes hasta el 31 de diciembre de 2026. Las reglas para 2027 todavía no se publican, así que no te puedo confirmar la tasa de 2027.
+- **El caso de los autos.** La exención de la fracción 9803.00.01 de octubre dura cinco años, así que sigue en 2027.
+
+En cuanto se publique algo nuevo para 2027 actualizo esta nota. Mientras, haz tus cuentas con las tasas vigentes y revisa la de tu fracción el día que vayas a comprar.
+
 ## ¿Qué puedes hacer si tu producto subió de arancel?
 
 - **Recalcula antes de pedir.** Si con el arancel nuevo el margen ya no da, mejor saberlo antes de pagarle a la fábrica.
@@ -161,8 +178,8 @@ Si además te falta el padrón o no sabes qué papeles necesitas, revisa los [re
 
 ## Aprende a hacer la cuenta antes de comprar
 
-Los aranceles cambian; lo que no cambia es la forma de hacer la cuenta antes de comprar. Entra a la [clase en vivo con Eduardo](/clase): ahí te enseño a clasificar tu producto, calcular tu costo puesto en México y decidir si conviene traerlo, con números reales y resolviendo tus dudas en el momento.
+Los aranceles cambian; lo que no cambia es la forma de hacer la cuenta antes de comprar. En el [curso para importar de China](/curso-para-importar-de-china) te enseño a hacerla paso a paso. Y en la [clase en vivo con Eduardo](/clase) te enseño a clasificar tu producto, calcular tu costo puesto en México y decidir si conviene traerlo, con números reales y resolviendo tus dudas en el momento.
 
 Como siempre te digo: si puedes hacerlo solo, hazlo solo. Nosotros estamos para acelerarte, no para amarrarte.
 
-**Fuentes (consultadas el 21 de noviembre de 2026):** DOF, [Decreto por el que se reforman diversas fracciones arancelarias de la Tarifa de la LIGIE](https://dof.gob.mx/nota_detalle.php?codigo=5777376&fecha=29%2F12%2F2025) (29 de diciembre de 2025); DOF, [decreto de modificación de 185 fracciones](https://dof.gob.mx/nota_detalle.php?codigo=5785818&fecha=23/04/2026) (23 de abril de 2026); DOF, [decreto sobre la fracción 9803.00.01](https://dof.gob.mx/nota_detalle.php?codigo=5800977&fecha=13/10/2026) (13 de octubre de 2026); Secretaría de Economía, [Modificaciones a la TIGIE 2026](https://www.snice.gob.mx/cs/avi/snice/ligie.info22.mod26.html); SAT, [Reglas Generales de Comercio Exterior para 2026](https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/rgce/ReglasGeneralesComercioExteriorpara2026.pdf), regla 3.7.35. El conteo de fracciones por tasa sale de la tabla del decreto de diciembre de 2025.
+**Fuentes (revisadas el 28 de diciembre de 2026):** DOF, [Decreto por el que se reforman diversas fracciones arancelarias de la Tarifa de la LIGIE](https://dof.gob.mx/nota_detalle.php?codigo=5777376&fecha=29%2F12%2F2025) (29 de diciembre de 2025); DOF, [decreto de modificación de 185 fracciones](https://dof.gob.mx/nota_detalle.php?codigo=5785818&fecha=23/04/2026) (23 de abril de 2026); DOF, [decreto sobre la fracción 9803.00.01](https://dof.gob.mx/nota_detalle.php?codigo=5800977&fecha=13/10/2026) (13 de octubre de 2026); Secretaría de Economía, [Modificaciones a la TIGIE 2026](https://www.snice.gob.mx/cs/avi/snice/ligie.info22.mod26.html); SAT, [Reglas Generales de Comercio Exterior para 2026](https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/rgce/ReglasGeneralesComercioExteriorpara2026.pdf), regla 3.7.35, [publicadas en el DOF](https://dof.gob.mx/nota_detalle.php?codigo=5777199&fecha=27/12/2025) el 27 de diciembre de 2025; DOF, [Tercera Resolución de Modificaciones a las RGCE para 2026](https://dof.gob.mx/nota_detalle.php?codigo=5804604&fecha=23/11/2026) (23 de noviembre de 2026) y [Cuarta Resolución](https://dof.gob.mx/nota_detalle.php?codigo=5806775&fecha=07/12/2026) (7 de diciembre de 2026). El conteo de fracciones por tasa sale de la tabla del decreto de diciembre de 2025.
