@@ -126,4 +126,4 @@ Tienes dos caminos:
 
 **Camino 2: comprarla a quien ya la trae directo de fábrica.** Te saltas la importación y empiezas a vender en días. Es justo lo que hacemos en JAICO y Xijiao Shops: traemos joyería fabricada en China y la vendemos al mayoreo a negocios y emprendedoras en México.
 
-Si quieres ver el catálogo y los precios de mayoreo, regístrate en el [catálogo de joyería al mayoreo de JAICO](https://info.joyeria.shop/) o entra a [vende joyería](/joyeria). Y si quieres conocer al que está detrás, aquí te cuento [quién es Eduardo Hernández](/blog/eduardo-hernandez-importaciones-china).
+Si quieres ver el catálogo y los precios de mayoreo, regístrate en el [catálogo de joyería al mayoreo de JAICO](https://jaico.mx/) o entra a [vende joyería](/joyeria). Y si quieres conocer al que está detrás, aquí te cuento [quién es Eduardo Hernández](/blog/eduardo-hernandez-importaciones-china).

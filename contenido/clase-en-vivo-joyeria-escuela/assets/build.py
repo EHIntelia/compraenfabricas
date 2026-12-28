@@ -13,7 +13,7 @@ IC = os.path.join(HERE, "icons")
 BG = "0D0D0D"; CARD = "1A1A1A"; TIP = "222222"; REDCARD = "A0121D"; DARKRED = "241012"
 RED = "C41424"; GOLD = "D4A547"; GRAY = "B5B5B5"; FOOT = "666666"; PINK = "F3D9DB"; WHITE = "FFFFFF"
 H = "Arial"; B = "Calibri"
-JAICO_URL = "https://info.joyeria.shop/"
+JAICO_URL = "https://jaico.mx/"
 SKOOL_URL = "https://www.skool.com/emprende-importando-4690/about"
 FOOTER = "COMPRA EN FÁBRICAS DE CHINA  ·  EDUARDO HERNÁNDEZ"
 
@@ -358,7 +358,7 @@ for i, (h, t) in enumerate(pts):
     text(s, 74, y, 420, 40, [[(h + ": ", {"bold": True, "color": GOLD}), (t, {})]], B, 14, anchor="m")
 qr_card(s, 528, 100, 156, "qr_jaico.png")
 text(s, 516, 264, 180, 18, "ESCANEA Y VE EL CATÁLOGO", H, 11.5, GOLD, bold=True, align="c")
-text(s, 516, 282, 180, 16, "info.joyeria.shop", B, 13, GRAY, align="c")
+text(s, 516, 282, 180, 16, "jaico.mx", B, 13, GRAY, align="c")
 rect(s, 36, 330, 648, 41, REDCARD)
 text(s, 36, 330, 648, 41, "Tú pones las ganas de vender. Nosotros ponemos el producto, el precio y el margen.", B, 15, bold=True, align="c", anchor="m")
 
@@ -465,7 +465,7 @@ s = new_slide()
 text(s, 36, 40, 648, 90, [[("Puedes hacerlo todo ", {}), ("tú solo", {"color": GOLD}), (".", {})],
                           [("O empezar hoy ", {}), ("con ventaja", {"color": RED}), (".", {})]], H, 34, WHITE, bold=True, align="c")
 text(s, 36, 128, 648, 20, "Lo único que no puedes hacer" + E + " es quedarte donde estás.", B, 15, GRAY, italic=True, align="c")
-for i, (fill, lab, h, t, qr) in enumerate([(REDCARD, "VENDE JOYERÍA", "JAICO", "info.joyeria.shop", "qr_jaico.png"),
+for i, (fill, lab, h, t, qr) in enumerate([(REDCARD, "VENDE JOYERÍA", "JAICO", "jaico.mx", "qr_jaico.png"),
                                             (CARD, "APRENDE CONMIGO", "ESCUELA", "Entra gratis en Skool", "qr_skool.png")]):
     x = 76 + i * 296
     rect(s, x, 162, 272, 206, fill)

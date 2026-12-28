@@ -20,7 +20,7 @@ Presentación de la clase en vivo "Compra e importa directo de China" y su hoja 
 
 ## Datos usados
 
-- **JAICO:** https://info.joyeria.shop/ (QR en láminas 15 y 22 y en la hoja de trabajo).
+- **JAICO:** https://jaico.mx/ (QR en láminas 15 y 22 y en la hoja de trabajo).
 - **Escuela en Skool:** https://www.skool.com/emprende-importando-4690/about (QR en láminas 17 y 22 y en la hoja de trabajo).
 - **Precios de la Escuela:**
   - Entrada gratis.
