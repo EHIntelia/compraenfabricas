@@ -328,3 +328,25 @@ Las 2 fotos de la nota de Eduardo solo existían en Lovable (`public/blog/eduard
 | eduardo-hernandez-fundador.webp | 22508 | 1024×571 | 3609ad613e87de0e92163e06b2c53bf5af79530d8481219866337fbd1ddc3475 |
 
 Cómo se sacaron: el agente de Lovable las subió en base64 en el commit 82f91bb3 y las borró en 643f49a4. No se cambió nada en el sitio publicado.
+
+## Nota D (aranceles) actualizada antes de enero (28 dic 2026)
+
+Pedido: `blog/pedidos/pedido-blog-aranceles.md`. Datos de Search Console del 23 nov al 20 dic: 88 impresiones, posición 5.2 y 0 clics. Google mostraba la primera frase como descripción.
+
+**Revisión de fuentes oficiales al 28 dic 2026.** El agente de Lovable leyó el DOF, el SNICE y el SAT, porque este sandbox no llega a gob.mx.
+- **Tarifa:** no hay decretos nuevos desde el 21 de noviembre. En el SNICE, las modificaciones de 2026 siguen siendo solo 2: la del 23 de abril y la del 13 de octubre. La página mod27 da 404. Con esto queda cerrado el pendiente de la "modificación del 26/03/2026", porque no aparece en el SNICE.
+- **Vigencia:** los transitorios del decreto del 29/12/2025 no fijan fecha de término.
+- **RGCE 2026:** la 3.7.35 sigue en 33.5%. La Tercera Resolución (23/11) y la Cuarta (07/12) no la cambiaron. Estas reglas dicen que están vigentes hasta el 31/12/2026, y las RGCE 2027 todavía no se publican.
+- **Otras publicaciones del periodo**, que no cambian tasas: NICO (24/11), acuerdo de reglas y criterios de la SE (24/11), precios estimados (25/11), vehículos usados (27/11), ACE 55 con Argentina (28/12) y 4 resoluciones de cuotas compensatorias (vajillas de cerámica y lámina rolada en frío de China, más aceros de Vietnam y Malasia).
+
+**Cambios en la nota:**
+- Título y meta title: "Aranceles a China 2026: tasas, ejemplo y qué viene en 2027" (58). Es la opción del pedido para cuando no hay cambios publicados en 2027.
+- Descripción (153): "Aranceles a China 2026: qué productos pagan más en México, cuánto pagas por paquetería y un ejemplo con números. Revisado en diciembre con datos del DOF."
+- Primera frase con la fecha y las tasas, para que sirva como descripción en Google.
+- Cuadro "Lo que cambió en la última revisión" en una cita, que se ve con el borde naranja. No usé :::consejo porque sale con la etiqueta "Consejo de Eduardo".
+- Sección nueva "¿Qué cambia en 2027?" y una FAQ nueva, "¿Cambian los aranceles a China en 2027?". Las dos dicen que no hay cambios publicados y aclaran que la tasa de paquetería de 2027 sigue pendiente.
+- "Actualizado: 28 de diciembre de 2026", y updated_at = now(), que sale en dateModified. Las fuentes van con fecha de revisión del 28 de diciembre y suman la Tercera y la Cuarta Resolución y las RGCE en el DOF.
+- Enlace nuevo a /curso-para-importar-de-china. El de /blog/cuanto-cuesta-importar-de-china ya existía.
+- Se cargó con UPDATE (`out/aranceles-dic2026-update.sql`), sin tocar published_at. La md5 de la base es 4d2ff005677710f2066135a104b70c14 y coincide con el repo.
+
+**Pendiente:** revisar el DOF del 29 al 31 de diciembre por si salen las RGCE 2027 y su regla de paquetería. Si salen, actualizar la sección de 2027, la FAQ y el cuadro. Hacer una revisión completa a mediados de enero de 2027. Pedir la indexación en Search Console.
