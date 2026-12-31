@@ -350,3 +350,8 @@ Pedido: `blog/pedidos/pedido-blog-aranceles.md`. Datos de Search Console del 23 
 - Se cargó con UPDATE (`out/aranceles-dic2026-update.sql`), sin tocar published_at. La md5 de la base es 4d2ff005677710f2066135a104b70c14 y coincide con el repo.
 
 **Pendiente:** revisar el DOF del 29 al 31 de diciembre por si salen las RGCE 2027 y su regla de paquetería. Si salen, actualizar la sección de 2027, la FAQ y el cuadro. Hacer una revisión completa a mediados de enero de 2027. Pedir la indexación en Search Console.
+
+**Revisión del 31 dic 2026 (recordatorio programado):** el agente de Lovable revisó las ediciones matutina y vespertina del DOF del 29, 30 y 31 de diciembre.
+- **RGCE 2027:** salieron el 29 de diciembre en el DOF (código 5809155). Su regla 3.7.35 mantiene la tasa global de 33.5% y están vigentes del 1 de enero al 31 de diciembre de 2027. La Primera Resolución de Modificaciones, del 31 de diciembre (código 5809989), solo reforma la regla 3.7.37, la del embargo precautorio por subvaluación.
+- **Tarifa de la LIGIE:** no hay modificaciones. En el SNICE, la lista mod26 sigue con 2 entradas y mod27 da 404. Los acuerdos de la SE del 29 de diciembre (regla 2.2.2 BIS, Regla 8a.) y del 30 de diciembre (NOM de acero y cemento) no cambian tasas.
+- **Nota:** se actualizaron "Actualizado: 31 de diciembre", el cuadro de la última revisión, el párrafo de paquetería, la sección de 2027, la FAQ de 2027 y las fuentes. El título no cambió: no hubo cambios de tasas para 2027, así que se queda la versión del pedido para ese caso. Se cargó con replace() sobre el contenido, condicionado a la md5 anterior (`out/aranceles-31dic2026-update.sql`). La md5 de la base es fe59d220ca48e8445be4d68599695d9f y coincide con el repo.
